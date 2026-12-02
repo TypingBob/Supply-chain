@@ -1,5 +1,5 @@
 component_id,component_name,treatment,reason
 RAW-AIR,Ambient air resource,on-site utility (zero transport),Air separation happens at the industrial-gas plant itself; no shipment
 RAW-WATER,Freshwater resource,on-site utility (zero transport),Water is drawn locally at each consuming plant; no shipment
-REVIEW:polyol,Polyol formulation for polyurethane,placeholder site added (Covestro Dormagen),No source names the specific CMP-pad polyol supplier; a major polyether polyol plant is used
-REVIEW:anthraquinone,Anthraquinone working carrier,placeholder site added (Ningbo Inno Pharmchem),Producers publish no plant list; a self-described Chinese 2-EAQ manufacturer is used
+REVIEW:polyol,Polyol formulation for polyurethane,"site added (Anderson Development, Adrian MI)",Andur prepolymers named for CMP pads in patent US8551201
+REVIEW:anthraquinone,Anthraquinone working carrier,on-site consumable (zero transport),"The anthraquinone working solution is recycled inside each hydrogen peroxide plant (e.g. Solvay-Shinkong Tainan, added as an H2O2 site); no shipment modelled"

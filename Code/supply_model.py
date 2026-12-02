@@ -45,8 +45,17 @@ import travel_times as tt
 ROOT = Path(__file__).resolve().parent.parent
 IN_DIR = ROOT / "update"
 ADD_DIR = ROOT / "Data" / "additions"
-# Inputs drawn on site at every consuming plant (no shipment): see Data/additions/unmodelled_inputs.csv
-ON_SITE_UTILITIES = {"RAW-AIR", "RAW-WATER"}
+# Inputs drawn or recycled on site at every consuming plant (no shipment), read from
+# Data/additions/unmodelled_inputs.csv rows whose treatment starts with "on-site".
+def _on_site_inputs() -> set[str]:
+    path = ADD_DIR / "unmodelled_inputs.csv"
+    if not path.exists():
+        return {"RAW-AIR", "RAW-WATER"}
+    with open(path, encoding="utf-8") as f:
+        return {r["component_id"] for r in csv.DictReader(f) if r["treatment"].startswith("on-site")}
+
+
+ON_SITE_UTILITIES = _on_site_inputs()
 GRAPH_DIR = ROOT / "Data" / "master_graph"
 OR_NODE_TYPES = {"material_category", "material_family"}
 

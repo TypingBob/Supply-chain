@@ -38,15 +38,16 @@ Sites in the raw-material extraction and metals-refining tiers ship by sea only.
 
 - `raw_material_sites.csv`: 26 producer sites for 11 inputs that had no site: iron ore, cobalt ore,
   nickel ore, potash, coking coal, dolomite/magnesite, arsenic ore, EUV mask blanks,
-  polyisocyanate (MDI), polyol and anthraquinone (the last two are placeholder sites). Each row has company, coordinates (with a precision note, as most are
+  polyisocyanate (MDI), polyol (Anderson Development, Adrian MI: Andur CMP-pad prepolymers)
+  and electronic-grade hydrogen peroxide (Solvay-Shinkong JV, Tainan). Each row has company, coordinates (with a precision note, as most are
   town proxies, not mine gates), the producer evidence and figure, and source ids.
 - `raw_material_nearest_hubs.csv`: 3 nearest airports and seaports per added site, from the
   OurAirports and World Port Index snapshots in tianliu11/gpu-supply-chain-database
   (`python Code/nearest_hubs_for_additions.py <that repo>/data/raw`).
 - `manufacturing_time_overrides.csv`: TSMC Fab 18 wafer fabrication set to 84 / 112 / 140 days
   (12-20 weeks; SIA 2021), replacing the 10-day general tier value.
-- `unmodelled_inputs.csv`: air and water are treated as on-site utilities; polyol
-  (Covestro Dormagen) and anthraquinone (Ningbo Inno Pharmchem) use placeholder sites.
+- `unmodelled_inputs.csv`: air, water and the anthraquinone working solution (recycled
+  inside each hydrogen peroxide plant) are on-site inputs with no shipment.
   Every BOM input now has a site or an on-site treatment.
 
 **Outputs:** `Data/master_graph/` (nodes, core edges, gzipped air and sea hub edges,

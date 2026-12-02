@@ -1125,10 +1125,10 @@ ADD_SITE:wanhua_ningbo__DELIVERED,ADD_SITE:wanhua_ningbo,facility,Wanhua Chemica
 ADD_SITE:wanhua_ningbo__READY_TO_SHIP,ADD_SITE:wanhua_ningbo,facility,Wanhua Chemical Ningbo MDI complex,Wanhua Chemical,China,29.8603,121.6245,READY_TO_SHIP
 ADD_SITE:covestro_brunsbuettel__DELIVERED,ADD_SITE:covestro_brunsbuettel,facility,Covestro Brunsbuettel MDI plant,Covestro,Germany,53.89638889,9.13861111,DELIVERED
 ADD_SITE:covestro_brunsbuettel__READY_TO_SHIP,ADD_SITE:covestro_brunsbuettel,facility,Covestro Brunsbuettel MDI plant,Covestro,Germany,53.89638889,9.13861111,READY_TO_SHIP
-ADD_SITE:covestro_dormagen__DELIVERED,ADD_SITE:covestro_dormagen,facility,Covestro Dormagen polyether polyol plant,Covestro,Germany,51.1,6.81666667,DELIVERED
-ADD_SITE:covestro_dormagen__READY_TO_SHIP,ADD_SITE:covestro_dormagen,facility,Covestro Dormagen polyether polyol plant,Covestro,Germany,51.1,6.81666667,READY_TO_SHIP
-ADD_SITE:nbinno_ningbo__DELIVERED,ADD_SITE:nbinno_ningbo,facility,Ningbo Inno Pharmchem 2-ethylanthraquinone supply,Ningbo Inno Pharmchem,China,29.8603,121.6245,DELIVERED
-ADD_SITE:nbinno_ningbo__READY_TO_SHIP,ADD_SITE:nbinno_ningbo,facility,Ningbo Inno Pharmchem 2-ethylanthraquinone supply,Ningbo Inno Pharmchem,China,29.8603,121.6245,READY_TO_SHIP
+ADD_SITE:anderson_adrian__DELIVERED,ADD_SITE:anderson_adrian,facility,Anderson Development Company Adrian plant (Andur prepolymers),Anderson Development Company,United States,41.89638889,-84.03777778,DELIVERED
+ADD_SITE:anderson_adrian__READY_TO_SHIP,ADD_SITE:anderson_adrian,facility,Anderson Development Company Adrian plant (Andur prepolymers),Anderson Development Company,United States,41.89638889,-84.03777778,READY_TO_SHIP
+ADD_SITE:shinsol_tainan__DELIVERED,ADD_SITE:shinsol_tainan,facility,Shinsol Advanced Chemicals electronic-grade hydrogen peroxide plant (Solvay-Shinkong JV),Shinsol Advanced Chemicals (Solvay / Shinkong),Taiwan,22.99,120.185,DELIVERED
+ADD_SITE:shinsol_tainan__READY_TO_SHIP,ADD_SITE:shinsol_tainan,facility,Shinsol Advanced Chemicals electronic-grade hydrogen peroxide plant (Solvay-Shinkong JV),Shinsol Advanced Chemicals (Solvay / Shinkong),Taiwan,22.99,120.185,READY_TO_SHIP
 AIRPORT:AYBK__DELIVERED,AIRPORT:AYBK,commercial_airport,Buka Airport,,PG,-5.422299,154.672698,DELIVERED
 AIRPORT:AYBK__READY_TO_SENT_OUT,AIRPORT:AYBK,commercial_airport,Buka Airport,,PG,-5.422299,154.672698,READY_TO_SENT_OUT
 AIRPORT:AYKV__DELIVERED,AIRPORT:AYKV,commercial_airport,Kavieng Airport,,PG,-2.579400063,150.8079987,DELIVERED
@@ -3139,6 +3139,12 @@ AIRPORT:ZSNB__DELIVERED,AIRPORT:ZSNB,commercial_airport,Ningbo Lishe Internation
 AIRPORT:ZSNB__READY_TO_SENT_OUT,AIRPORT:ZSNB,commercial_airport,Ningbo Lishe International Airport,,CN,29.82670021057129,121.46199798583984,READY_TO_SENT_OUT
 AIRPORT:ZSZS__DELIVERED,AIRPORT:ZSZS,commercial_airport,Zhoushan Putuoshan International Airport,,CN,29.933874,122.362307,DELIVERED
 AIRPORT:ZSZS__READY_TO_SENT_OUT,AIRPORT:ZSZS,commercial_airport,Zhoushan Putuoshan International Airport,,CN,29.933874,122.362307,READY_TO_SENT_OUT
+AIRPORT:KTOL__DELIVERED,AIRPORT:KTOL,commercial_airport,Eugene F. Kranz Toledo Express Airport,,US,41.5868,-83.8078,DELIVERED
+AIRPORT:KTOL__READY_TO_SENT_OUT,AIRPORT:KTOL,commercial_airport,Eugene F. Kranz Toledo Express Airport,,US,41.5868,-83.8078,READY_TO_SENT_OUT
+AIRPORT:KDTW__DELIVERED,AIRPORT:KDTW,commercial_airport,Detroit Metropolitan Wayne County Airport,,US,42.21377,-83.353786,DELIVERED
+AIRPORT:KDTW__READY_TO_SENT_OUT,AIRPORT:KDTW,commercial_airport,Detroit Metropolitan Wayne County Airport,,US,42.21377,-83.353786,READY_TO_SENT_OUT
+AIRPORT:CYQG__DELIVERED,AIRPORT:CYQG,commercial_airport,Windsor International Airport,,CA,42.2756,-82.955597,DELIVERED
+AIRPORT:CYQG__READY_TO_SENT_OUT,AIRPORT:CYQG,commercial_airport,Windsor International Airport,,CA,42.2756,-82.955597,READY_TO_SENT_OUT
 PORT:12500__DELIVERED,PORT:12500,port,CAMETA,,BR,-2.25000000038402,-49.5000000002961,DELIVERED
 PORT:12500__READY_TO_SENT_OUT,PORT:12500,port,CAMETA,,BR,-2.25000000038402,-49.5000000002961,READY_TO_SENT_OUT
 PORT:12491__DELIVERED,PORT:12491,port,VILA DO CONDE,,BR,-1.55000000007311,-48.7500000002508,DELIVERED
@@ -3223,3 +3229,9 @@ PORT:30710__DELIVERED,PORT:30710,port,BRUNSBUTTEL ELBAHAFEN,,DE,53.883333333472,
 PORT:30710__READY_TO_SENT_OUT,PORT:30710,port,BRUNSBUTTEL ELBAHAFEN,,DE,53.883333333472,9.1666666666217,READY_TO_SENT_OUT
 PORT:30740__DELIVERED,PORT:30740,port,NEUHAUS,,DE,53.8000000000239,9.03333333304073,DELIVERED
 PORT:30740__READY_TO_SENT_OUT,PORT:30740,port,NEUHAUS,,DE,53.8000000000239,9.03333333304073,READY_TO_SENT_OUT
+PORT:3560__DELIVERED,PORT:3560,port,TOLEDO,,US,41.7000000002866,-83.4666666662603,DELIVERED
+PORT:3560__READY_TO_SENT_OUT,PORT:3560,port,TOLEDO,,US,41.7000000002866,-83.4666666662603,READY_TO_SENT_OUT
+PORT:3570__DELIVERED,PORT:3570,port,MONROE,,US,41.8833333334271,-83.3333333335777,DELIVERED
+PORT:3570__READY_TO_SENT_OUT,PORT:3570,port,MONROE,,US,41.8833333334271,-83.3333333335777,READY_TO_SENT_OUT
+PORT:3580__DELIVERED,PORT:3580,port,TRENTON,,US,42.1333333330777,-83.1666666666015,DELIVERED
+PORT:3580__READY_TO_SENT_OUT,PORT:3580,port,TRENTON,,US,42.1333333330777,-83.1666666666015,READY_TO_SENT_OUT
