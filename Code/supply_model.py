@@ -44,6 +44,9 @@ import travel_times as tt
 
 ROOT = Path(__file__).resolve().parent.parent
 IN_DIR = ROOT / "update"
+ADD_DIR = ROOT / "Data" / "additions"
+# Inputs drawn on site at every consuming plant (no shipment): see Data/additions/unmodelled_inputs.csv
+ON_SITE_UTILITIES = {"RAW-AIR", "RAW-WATER"}
 GRAPH_DIR = ROOT / "Data" / "master_graph"
 OR_NODE_TYPES = {"material_category", "material_family"}
 
@@ -195,6 +198,14 @@ class BomModel:
                 for part in row["component_categories"].split(";"):
                     for cid in by_name.get(norm(part), ()):
                         sites[cid].add(fi)
+        added = ADD_DIR / "raw_material_sites.csv"
+        if added.exists():
+            with open(added, encoding="utf-8") as fh:
+                for row in csv.DictReader(fh):
+                    fi = self.fac_index.get(row["facility_id"])
+                    if fi is not None:
+                        for cid in row["canonical_component_node_ids"].split(";"):
+                            sites[cid.strip()].add(fi)
         return {c: sorted(s) for c, s in sites.items() if s}
 
     # ------------------------------------------------------------------ lead time
@@ -231,7 +242,7 @@ class BomModel:
         def combine(c: str) -> np.ndarray:
             ins = self.inputs.get(c, [])
             if not ins:
-                if c not in self.sites:
+                if c not in self.sites and c not in ON_SITE_UTILITIES:
                     self.unmodelled_leaves.add(c)
                 return np.zeros(n_sites)
             vecs = [arrive(i) for i in ins]

@@ -42,14 +42,23 @@ import travel_times as tt
 
 ROOT = Path(__file__).resolve().parent.parent
 IN_DIR = ROOT / "update"
+ADD_DIR = ROOT / "Data" / "additions"   # researched sites and overrides, each with sources
 OUT_DIR = ROOT / "Data" / "master_graph"
+
+# Tier values used by manufacturing_time_edges.json (days), reused for added sites.
+TIER_DAYS = {
+    "frontend_semiconductor_wafer_fab": 45.0, "backend_packaging_and_substrates": 21.0,
+    "metals_refining_and_alloy_processing": 14.0, "specialty_chemicals_and_materials": 12.0,
+    "pcb_and_electronics_assembly": 10.0, "general_industrial_manufacturing": 10.0,
+    "thermal_electromechanical_components": 8.0, "raw_material_extraction_and_prep": 7.0,
+}
 
 HUB_PREFIX = {"commercial_airport": "AIRPORT", "port": "PORT"}
 LONG_ROAD_FLAG_KM = 800.0
 
 EDGE_FIELDS = [
     "edge_id", "edge_type", "source_node", "target_node", "mode",
-    "distance_km", "distance_method", "weight_days", "min_days", "max_days",
+    "distance_km", "distance_method", "weight_days", "min_days", "max_days", "weight_source",
 ]
 
 
@@ -68,7 +77,21 @@ def load_facilities() -> dict[str, dict]:
             fid = row["facility_id"]
             if fid not in fac:
                 fac[fid] = row
+    added = ADD_DIR / "raw_material_sites.csv"
+    if added.exists():
+        with open(added, encoding="utf-8") as f:
+            for row in csv.DictReader(f):
+                fac.setdefault(row["facility_id"], row)
     return fac
+
+
+def hub_rows():
+    """Nearest-hub rows from Robby's file plus the researched additions."""
+    files = [IN_DIR / "full_supply_chain_nearest_hubs_updated.csv", ADD_DIR / "raw_material_nearest_hubs.csv"]
+    for path in files:
+        if path.exists():
+            with open(path, encoding="utf-8") as f:
+                yield from csv.DictReader(f)
 
 
 def load_hubs() -> dict[str, dict]:
@@ -81,6 +104,15 @@ def load_hubs() -> dict[str, dict]:
             "hub_key": hid, "hub_id": e["hub_id"], "hub_type": e["hub_type"], "hub_name": e["hub_name"],
             "country": e.get("country_or_code"), "lat": float(e["latitude"]), "lon": float(e["longitude"]),
         }
+    # hubs that only the added sites use
+    for r in hub_rows():
+        hid = f"{HUB_PREFIX[r['hub_type']]}:{r['hub_id']}"
+        if hid not in hubs:
+            hubs[hid] = {
+                "hub_key": hid, "hub_id": r["hub_id"], "hub_type": r["hub_type"], "hub_name": r["hub_name"],
+                "country": r["hub_country_code_or_name"], "lat": float(r["hub_latitude"]),
+                "lon": float(r["hub_longitude"]),
+            }
     return hubs
 
 
@@ -88,7 +120,29 @@ def load_manufacturing() -> dict[str, dict]:
     data = json.load(open(IN_DIR / "manufacturing_time_edges.json", encoding="utf-8"))
     mfg = {}
     for e in data["edges"]:
-        mfg.setdefault(e["facility_id"], e)
+        mfg.setdefault(e["facility_id"], dict(e))
+    lo_m, _, hi_m = tt.a("manufacturing_range_multiplier")
+    for e in mfg.values():
+        w = float(e["weight_days"])
+        e["range"] = (round(w * lo_m, 3), w, round(w * hi_m, 3))
+        e["mfg_source"] = "manufacturing_time_edges.json tier value"
+    added = ADD_DIR / "raw_material_sites.csv"
+    if added.exists():
+        with open(added, encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                w = TIER_DAYS[r["mfg_process_tier"]]
+                mfg[r["facility_id"]] = {"weight_days": w, "mfg_process_tier": r["mfg_process_tier"],
+                                         "range": (round(w * lo_m, 3), w, round(w * hi_m, 3)),
+                                         "mfg_source": "tier value applied to researched site"}
+    overrides = ADD_DIR / "manufacturing_time_overrides.csv"
+    if overrides.exists():
+        with open(overrides, encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                mfg[r["facility_id"]] = {
+                    "weight_days": float(r["likely_days"]), "mfg_process_tier": r["mfg_process_tier"],
+                    "range": (float(r["min_days"]), float(r["likely_days"]), float(r["max_days"])),
+                    "mfg_source": f"override: {r['source_ids']}",
+                }
     return mfg
 
 
@@ -148,17 +202,16 @@ def build() -> dict:
     core: list[dict] = []
 
     # ---------------- manufacturing ----------------
-    lo_m, _, hi_m = tt.a("manufacturing_range_multiplier")
     for fid in facilities:
         e = mfg.get(fid)
         if e is None:
             continue
-        w = float(e["weight_days"])
+        lo, w, hi = e["range"]
         core.append({
             "edge_id": f"MFG_{fid}", "edge_type": "manufacturing_time",
             "source_node": f"{fid}__DELIVERED", "target_node": f"{fid}__READY_TO_SHIP", "mode": "",
             "distance_km": "", "distance_method": e.get("mfg_process_tier", ""),
-            "weight_days": w, "min_days": round(w * lo_m, 3), "max_days": round(w * hi_m, 3),
+            "weight_days": w, "min_days": lo, "max_days": hi, "weight_source": e["mfg_source"],
         })
 
     # ---------------- hub dwell ----------------
@@ -173,27 +226,26 @@ def build() -> dict:
     # ---------------- road: facility <-> nearest hubs ----------------
     long_road = 0
     seen = set()
-    with open(IN_DIR / "full_supply_chain_nearest_hubs_updated.csv", encoding="utf-8") as f:
-        for r in csv.DictReader(f):
-            fid = r["facility_id"]
-            hid = f"{HUB_PREFIX[r['hub_type']]}:{r['hub_id']}"
-            if fid not in facilities or hid not in hubs or (fid, hid) in seen:
-                continue
-            seen.add((fid, hid))
-            fac = facilities[fid]
-            gc = float(tt.haversine_km(float(fac["latitude"]), float(fac["longitude"]),
-                                       hubs[hid]["lat"], hubs[hid]["lon"]))
-            lo, mid, hi = (round(float(x), 3) for x in tt.road_leg_days(gc))
-            method = "great_circle_x_road_detour"
-            if gc > LONG_ROAD_FLAG_KM:
-                long_road += 1
-                method += ";long_road_leg_check"
-            base = {"mode": "road", "distance_km": round(gc * tt.a("road_detour_factor")[1], 1),
-                    "distance_method": method, "weight_days": mid, "min_days": lo, "max_days": hi}
-            core.append({"edge_id": f"OUT_{fid}_{hid}", "edge_type": "facility_to_hub_outbound",
-                         "source_node": f"{fid}__READY_TO_SHIP", "target_node": f"{hid}__DELIVERED", **base})
-            core.append({"edge_id": f"IN_{hid}_{fid}", "edge_type": "hub_to_facility_delivery",
-                         "source_node": f"{hid}__READY_TO_SENT_OUT", "target_node": f"{fid}__DELIVERED", **base})
+    for r in hub_rows():
+        fid = r["facility_id"]
+        hid = f"{HUB_PREFIX[r['hub_type']]}:{r['hub_id']}"
+        if fid not in facilities or hid not in hubs or (fid, hid) in seen:
+            continue
+        seen.add((fid, hid))
+        fac = facilities[fid]
+        gc = float(tt.haversine_km(float(fac["latitude"]), float(fac["longitude"]),
+                                   hubs[hid]["lat"], hubs[hid]["lon"]))
+        lo, mid, hi = (round(float(x), 3) for x in tt.road_leg_days(gc))
+        method = "great_circle_x_road_detour"
+        if gc > LONG_ROAD_FLAG_KM:
+            long_road += 1
+            method += ";long_road_leg_check"
+        base = {"mode": "road", "distance_km": round(gc * tt.a("road_detour_factor")[1], 1),
+                "distance_method": method, "weight_days": mid, "min_days": lo, "max_days": hi}
+        core.append({"edge_id": f"OUT_{fid}_{hid}", "edge_type": "facility_to_hub_outbound",
+                     "source_node": f"{fid}__READY_TO_SHIP", "target_node": f"{hid}__DELIVERED", **base})
+        core.append({"edge_id": f"IN_{hid}_{fid}", "edge_type": "hub_to_facility_delivery",
+                     "source_node": f"{hid}__READY_TO_SENT_OUT", "target_node": f"{fid}__DELIVERED", **base})
 
     _write_csv(OUT_DIR / "edges_core.csv", core, EDGE_FIELDS)
 
@@ -265,7 +317,9 @@ def build() -> dict:
         "road_legs_over_800km_gc_flagged": long_road,
         "allowed_movements": ["facility->hub (road)", "hub->hub same type (air or sea)", "hub->facility (road)"],
         "inputs": ["update/full_supply_chain_facilities.csv", "update/full_supply_chain_nearest_hubs_updated.csv",
-                   "update/manufacturing_time_edges.json", "update/customs_dwell_time_edges.json"],
+                   "update/manufacturing_time_edges.json", "update/customs_dwell_time_edges.json",
+                   "Data/additions/raw_material_sites.csv", "Data/additions/raw_material_nearest_hubs.csv",
+                   "Data/additions/manufacturing_time_overrides.csv"],
     }
     json.dump(meta, open(OUT_DIR / "metadata.json", "w"), indent=2)
     return meta

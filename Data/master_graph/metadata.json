@@ -2,24 +2,24 @@
   "description": "Master supply-chain state graph with weighted travel edges (days).",
   "time_unit": "days",
   "weights": "weight_days = likely; min_days/max_days bound a triangular distribution for Monte Carlo.",
-  "nodes": 2998,
-  "facilities": 539,
+  "nodes": 3220,
+  "facilities": 563,
   "facilities_without_manufacturing_time": 0,
-  "airports": 477,
-  "seaports": 483,
+  "airports": 522,
+  "seaports": 525,
   "edges_by_type": {
-    "hub_to_hub_air": 227052,
-    "hub_to_hub_sea": 232806,
-    "manufacturing_time": 539,
-    "customs_and_dwell_time": 960,
-    "facility_to_hub_outbound": 3075,
-    "hub_to_facility_delivery": 3075
+    "hub_to_hub_air": 271962,
+    "hub_to_hub_sea": 275100,
+    "manufacturing_time": 563,
+    "customs_and_dwell_time": 1047,
+    "facility_to_hub_outbound": 3219,
+    "hub_to_facility_delivery": 3219
   },
-  "edges_total": 467507,
+  "edges_total": 555110,
   "sea_distance_methods": {
-    "searoute": 232806
+    "searoute": 275100
   },
-  "road_legs_over_800km_gc_flagged": 49,
+  "road_legs_over_800km_gc_flagged": 70,
   "allowed_movements": [
     "facility->hub (road)",
     "hub->hub same type (air or sea)",
@@ -29,6 +29,9 @@
     "update/full_supply_chain_facilities.csv",
     "update/full_supply_chain_nearest_hubs_updated.csv",
     "update/manufacturing_time_edges.json",
-    "update/customs_dwell_time_edges.json"
+    "update/customs_dwell_time_edges.json",
+    "Data/additions/raw_material_sites.csv",
+    "Data/additions/raw_material_nearest_hubs.csv",
+    "Data/additions/manufacturing_time_overrides.csv"
   ]
 }

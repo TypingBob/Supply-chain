@@ -1,39 +1,39 @@
 {
   "bom": {
     "components": 305,
-    "components_with_sites": 179,
-    "sited_links_after_bridging": 624
+    "components_with_sites": 188,
+    "sited_links_after_bridging": 678
   },
   "transport": {
-    "sea_only_shipping_sites": 135,
-    "site_pairs": 289982,
+    "sea_only_shipping_sites": 156,
+    "site_pairs": 316406,
     "unreachable_pairs": 0,
-    "days_median": 5.1,
-    "days_p95": 40.48,
-    "dijkstra_seconds": 0.46
+    "days_median": 5.12,
+    "days_p95": 41.53,
+    "dijkstra_seconds": 0.75
   },
   "route_example": {
-    "from": "IBIDEN Ono plant",
-    "to": "Graphite India Satpur electrode factory",
-    "days_scipy": 4.898,
-    "days_networkx": 4.898,
+    "from": "AGC Electronics EUV mask blank plant",
+    "to": "Carmeuse Annville operation",
+    "days_scipy": 5.121,
+    "days_networkx": 5.121,
     "route": [
-      "IBIDEN Ono plant [READY_TO_SHIP]",
-      "Nagoya Airport / JASDF Komaki Air Base [DELIVERED]",
-      "Nagoya Airport / JASDF Komaki Air Base [READY_TO_SENT_OUT]",
-      "Nashik International Airport [DELIVERED]",
-      "Nashik International Airport [READY_TO_SENT_OUT]",
-      "Graphite India Satpur electrode factory [DELIVERED]"
+      "AGC Electronics EUV mask blank plant [READY_TO_SHIP]",
+      "Fukushima Airport [DELIVERED]",
+      "Fukushima Airport [READY_TO_SENT_OUT]",
+      "Harrisburg International Airport [DELIVERED]",
+      "Harrisburg International Airport [READY_TO_SENT_OUT]",
+      "Carmeuse Annville operation [DELIVERED]"
     ]
   },
   "baseline": {
-    "gpu_lead_time_days": 194.36,
+    "gpu_lead_time_days": 296.36,
     "critical_path": [
       {
         "component": "0",
         "name": "Discrete graphics card",
         "site": "PUBLIC_SITE:6c6083f949bf",
-        "ready_day": 194.36,
+        "ready_day": 296.36,
         "mfg_days": 10.0,
         "inbound_transport_days": 2.05
       },
@@ -41,7 +41,7 @@
         "component": "1",
         "name": "Populated graphics-card PCB assembly",
         "site": "PUBLIC_SITE:659e894449a0",
-        "ready_day": 182.31,
+        "ready_day": 284.31,
         "mfg_days": 10.0,
         "inbound_transport_days": 4.66
       },
@@ -49,7 +49,7 @@
         "component": "1.2",
         "name": "Packaged and tested GPU device",
         "site": "PUBLIC_SITE:2f4651488486",
-        "ready_day": 167.65,
+        "ready_day": 269.65,
         "mfg_days": 21.0,
         "inbound_transport_days": 4.6
       },
@@ -57,7 +57,7 @@
         "component": "LD:assembly_packaging_testing",
         "name": "GPU package assembly and test",
         "site": "PUBLIC_SITE:47c1c83edf48",
-        "ready_day": 142.05,
+        "ready_day": 244.05,
         "mfg_days": 21.0,
         "inbound_transport_days": 4.54
       },
@@ -65,8 +65,8 @@
         "component": "LD:logic_die_fabricated",
         "name": "Fabricated bare GPU die",
         "site": "PUBLIC_SITE:5e13562482aa",
-        "ready_day": 116.51,
-        "mfg_days": 10.0
+        "ready_day": 218.51,
+        "mfg_days": 112.0
       },
       {
         "component": "LD:fabrication",
@@ -132,18 +132,7 @@
       }
     ],
     "unmodelled_leaves": [
-      "RAW-AIR",
-      "RAW-ARSENOPYRITE",
-      "RAW-COAL-CARBON",
-      "RAW-COBALT-ORE",
-      "RAW-DOLOMITE-MAGNESITE",
-      "RAW-IRON-ORE",
-      "RAW-NICKEL-ORE",
-      "RAW-POTASH-SYLVITE",
-      "RAW-WATER",
       "REVIEW:anthraquinone",
-      "REVIEW:euv_blank",
-      "REVIEW:polyisocyanate",
       "REVIEW:polyol"
     ]
   },
@@ -215,19 +204,23 @@
       "Minsur Pisco smelter and refinery",
       "Linde Phoenix existing on-site gas complex"
     ],
-    "seconds": 2.2
+    "seconds": 3.2
   },
   "min_node_cut_or_view": {
-    "graph_nodes": 461,
-    "graph_edges": 5288,
-    "cut_size": 35,
+    "graph_nodes": 485,
+    "graph_edges": 5575,
+    "cut_size": 45,
     "cut_components": [
       [
-        "RAW-PGM-ORE",
+        "RAW-NATURAL-GAS",
         4
       ],
       [
-        "RAW-NATURAL-GAS",
+        "RAW-COBALT-ORE",
+        4
+      ],
+      [
+        "RAW-PGM-ORE",
         4
       ],
       [
@@ -239,7 +232,7 @@
         3
       ],
       [
-        "RAW-GOLD-ORE",
+        "RAW-LIMESTONE",
         2
       ],
       [
@@ -247,30 +240,26 @@
         2
       ],
       [
+        "RAW-COAL-CARBON",
+        2
+      ],
+      [
         "RAW-CRUDE-OIL",
         2
       ],
       [
-        "RAW-LIMESTONE",
+        "RAW-GOLD-ORE",
         2
-      ],
-      [
-        "RAW-RARE-EARTH-ORE",
-        1
-      ],
-      [
-        "PM-TIO2",
-        1
       ]
     ],
     "note": "Max-flow cut treats inputs as alternatives (OR); the single-site test above is AND-aware."
   },
   "monte_carlo": {
     "runs": 200,
-    "seconds_per_run": 0.53,
-    "mean_days": 196.97,
-    "p5_days": 187.93,
-    "p95_days": 206.34
+    "seconds_per_run": 0.79,
+    "mean_days": 295.73,
+    "p5_days": 277.15,
+    "p95_days": 317.15
   },
   "scenario_taiwan_offline": {
     "sites_removed": 25,

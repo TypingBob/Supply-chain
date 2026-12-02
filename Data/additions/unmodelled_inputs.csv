@@ -1,0 +1,5 @@
+component_id,component_name,treatment,reason
+RAW-AIR,Ambient air resource,on-site utility (zero transport),Air separation happens at the industrial-gas plant itself; no shipment
+RAW-WATER,Freshwater resource,on-site utility (zero transport),Water is drawn locally at each consuming plant; no shipment
+REVIEW:polyol,Polyol formulation for polyurethane,still unmodelled,No public source found naming a specific polyol plant for CMP pad grades
+REVIEW:anthraquinone,Anthraquinone working carrier,still unmodelled,Solvay supplies AQ/EQ to its 17 hydrogen peroxide plants but publishes no production site

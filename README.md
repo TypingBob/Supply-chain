@@ -34,6 +34,20 @@ Monte Carlo; parameters and citations in `Data/master_graph/travel_time_assumpti
 
 Sites in the raw-material extraction and metals-refining tiers ship by sea only.
 
+**Researched additions** (`Data/additions/`, every row cites a source in `raw_material_sources.csv`):
+
+- `raw_material_sites.csv`: 24 producer sites for 9 inputs that had no site: iron ore, cobalt ore,
+  nickel ore, potash, coking coal, dolomite/magnesite, arsenic ore, EUV mask blanks and
+  polyisocyanate (MDI). Each row has company, coordinates (with a precision note, as most are
+  town proxies, not mine gates), the producer evidence and figure, and source ids.
+- `raw_material_nearest_hubs.csv`: 3 nearest airports and seaports per added site, from the
+  OurAirports and World Port Index snapshots in tianliu11/gpu-supply-chain-database
+  (`python Code/nearest_hubs_for_additions.py <that repo>/data/raw`).
+- `manufacturing_time_overrides.csv`: TSMC Fab 18 wafer fabrication set to 84 / 112 / 140 days
+  (12-20 weeks; SIA 2021), replacing the 10-day general tier value.
+- `unmodelled_inputs.csv`: air and water are treated as on-site utilities; polyol and
+  anthraquinone remain without a named public production site.
+
 **Outputs:** `Data/master_graph/` (nodes, core edges, gzipped air and sea hub edges,
 sea-distance cache, assumptions, metadata) and `Data/analysis/readiness_check.json`.
 
