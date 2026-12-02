@@ -1,0 +1,34 @@
+{
+  "description": "Master supply-chain state graph with weighted travel edges (days).",
+  "time_unit": "days",
+  "weights": "weight_days = likely; min_days/max_days bound a triangular distribution for Monte Carlo.",
+  "nodes": 2998,
+  "facilities": 539,
+  "facilities_without_manufacturing_time": 0,
+  "airports": 477,
+  "seaports": 483,
+  "edges_by_type": {
+    "hub_to_hub_air": 227052,
+    "hub_to_hub_sea": 232806,
+    "manufacturing_time": 539,
+    "customs_and_dwell_time": 960,
+    "facility_to_hub_outbound": 3075,
+    "hub_to_facility_delivery": 3075
+  },
+  "edges_total": 467507,
+  "sea_distance_methods": {
+    "searoute": 232806
+  },
+  "road_legs_over_800km_gc_flagged": 49,
+  "allowed_movements": [
+    "facility->hub (road)",
+    "hub->hub same type (air or sea)",
+    "hub->facility (road)"
+  ],
+  "inputs": [
+    "update/full_supply_chain_facilities.csv",
+    "update/full_supply_chain_nearest_hubs_updated.csv",
+    "update/manufacturing_time_edges.json",
+    "update/customs_dwell_time_edges.json"
+  ]
+}

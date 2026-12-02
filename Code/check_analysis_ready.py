@@ -49,6 +49,7 @@ def main(runs: int, seed: int) -> dict:
     dt = time.time() - t
     off = T[~np.eye(len(T), dtype=bool)]
     report["transport"] = {
+        "sea_only_shipping_sites": int(tg.sea_only.sum()),
         "site_pairs": int(off.size),
         "unreachable_pairs": int(np.isinf(off).sum()),
         "days_median": round(float(np.median(off[np.isfinite(off)])), 2),
@@ -101,8 +102,12 @@ def main(runs: int, seed: int) -> dict:
     S = bom.site_supply_graph()
     raw = [n for n in S if S.in_degree(n) == 0]
     S.add_edges_from(("SOURCE", n) for n in raw)
-    sink = ("0", "ASSEMBLY")
-    cut = nx.minimum_node_cut(S, "SOURCE", sink) if sink in S else set()
+    sink = "SINK"
+    # cut between the suppliers and final assembly: assembly sites are merged into the sink
+    roots = [n for n in list(S) if isinstance(n, tuple) and n[0] == "0"]
+    S.add_edges_from([(p, sink) for r in roots for p in S.predecessors(r)])
+    S.remove_nodes_from(roots)
+    cut = nx.minimum_node_cut(S, "SOURCE", sink)
     report["min_node_cut_or_view"] = {
         "graph_nodes": S.number_of_nodes(), "graph_edges": S.number_of_edges(),
         "cut_size": len(cut), "cut_components": Counter(c for c, _ in cut).most_common(10),

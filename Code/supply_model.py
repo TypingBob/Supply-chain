@@ -47,6 +47,10 @@ IN_DIR = ROOT / "update"
 GRAPH_DIR = ROOT / "Data" / "master_graph"
 OR_NODE_TYPES = {"material_category", "material_family"}
 
+# Shipments from sites in these manufacturing tiers may not fly: ore, concentrates and
+# refined metals move by road and sea. Everything else uses the faster of air or sea.
+SEA_ONLY_TIERS = {"raw_material_extraction_and_prep", "metals_refining_and_alloy_processing"}
+
 
 def _read_csv(path: Path) -> list[dict]:
     opener = gzip.open if path.suffix == ".gz" else open
@@ -67,11 +71,13 @@ class TransportGraph:
             edges += _read_csv(graph_dir / name)
 
         self.mfg_days: dict[str, tuple[float, float, float]] = {}
+        self.tier: dict[str, str] = {}
         transport = []
         for e in edges:
             if e["edge_type"] == "manufacturing_time":
                 fid = e["source_node"].rsplit("__", 1)[0]
                 self.mfg_days[fid] = (float(e["min_days"]), float(e["weight_days"]), float(e["max_days"]))
+                self.tier[fid] = e["distance_method"]  # build script stores the tier here
             else:
                 transport.append(e)
 
@@ -82,11 +88,13 @@ class TransportGraph:
         self.mid = np.array([float(e["weight_days"]) for e in transport])
         self.hi = np.array([float(e["max_days"]) for e in transport])
         self.edge_type = np.array([e["edge_type"] for e in transport])
+        self.mode = np.array([e["mode"] for e in transport])
 
         self.facilities = sorted({n["entity_id"] for n in nodes if n["entity_category"] == "facility"})
         self.fac_index = {f: i for i, f in enumerate(self.facilities)}
         self._src_idx = np.array([self.index[f"{f}__READY_TO_SHIP"] for f in self.facilities])
         self._dst_idx = np.array([self.index[f"{f}__DELIVERED"] for f in self.facilities])
+        self.sea_only = np.array([self.tier.get(f) in SEA_ONLY_TIERS for f in self.facilities])
         self._pred = None
 
     def matrix(self, weights: np.ndarray, keep: np.ndarray | None = None) -> csr_matrix:
@@ -96,15 +104,26 @@ class TransportGraph:
         return csr_matrix((weights[mask] + 1e-9, (self.src[mask], self.dst[mask])), shape=(n, n))
 
     def site_travel_matrix(self, weights: np.ndarray | None = None, keep: np.ndarray | None = None,
-                           return_predecessors: bool = False) -> np.ndarray:
+                           return_predecessors: bool = False, mode_policy: bool = True) -> np.ndarray:
+        """
+        T[i, j] = fastest days from site i to site j. With mode_policy, sites in
+        SEA_ONLY_TIERS cannot use air legs.
+        """
         w = self.mid if weights is None else weights
-        res = dijkstra(self.matrix(w, keep), directed=True, indices=self._src_idx,
+        keep_all = np.ones(len(w), bool) if keep is None else keep
+        res = dijkstra(self.matrix(w, keep_all), directed=True, indices=self._src_idx,
                        return_predecessors=return_predecessors)
+        dist, pred = res if return_predecessors else (res, None)
+        if mode_policy and self.sea_only.any():
+            rows = np.where(self.sea_only)[0]
+            res2 = dijkstra(self.matrix(w, keep_all & (self.mode != "air")), directed=True,
+                            indices=self._src_idx[rows], return_predecessors=return_predecessors)
+            if return_predecessors:
+                dist[rows], pred[rows] = res2
+            else:
+                dist[rows] = res2
         if return_predecessors:
-            dist, pred = res
             self._pred = pred
-        else:
-            dist = res
         T = dist[:, self._dst_idx]
         np.fill_diagonal(T, 0.0)  # same site: no transport
         return T
