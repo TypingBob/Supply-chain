@@ -1125,6 +1125,10 @@ ADD_SITE:wanhua_ningbo__DELIVERED,ADD_SITE:wanhua_ningbo,facility,Wanhua Chemica
 ADD_SITE:wanhua_ningbo__READY_TO_SHIP,ADD_SITE:wanhua_ningbo,facility,Wanhua Chemical Ningbo MDI complex,Wanhua Chemical,China,29.8603,121.6245,READY_TO_SHIP
 ADD_SITE:covestro_brunsbuettel__DELIVERED,ADD_SITE:covestro_brunsbuettel,facility,Covestro Brunsbuettel MDI plant,Covestro,Germany,53.89638889,9.13861111,DELIVERED
 ADD_SITE:covestro_brunsbuettel__READY_TO_SHIP,ADD_SITE:covestro_brunsbuettel,facility,Covestro Brunsbuettel MDI plant,Covestro,Germany,53.89638889,9.13861111,READY_TO_SHIP
+ADD_SITE:covestro_dormagen__DELIVERED,ADD_SITE:covestro_dormagen,facility,Covestro Dormagen polyether polyol plant,Covestro,Germany,51.1,6.81666667,DELIVERED
+ADD_SITE:covestro_dormagen__READY_TO_SHIP,ADD_SITE:covestro_dormagen,facility,Covestro Dormagen polyether polyol plant,Covestro,Germany,51.1,6.81666667,READY_TO_SHIP
+ADD_SITE:nbinno_ningbo__DELIVERED,ADD_SITE:nbinno_ningbo,facility,Ningbo Inno Pharmchem 2-ethylanthraquinone supply,Ningbo Inno Pharmchem,China,29.8603,121.6245,DELIVERED
+ADD_SITE:nbinno_ningbo__READY_TO_SHIP,ADD_SITE:nbinno_ningbo,facility,Ningbo Inno Pharmchem 2-ethylanthraquinone supply,Ningbo Inno Pharmchem,China,29.8603,121.6245,READY_TO_SHIP
 AIRPORT:AYBK__DELIVERED,AIRPORT:AYBK,commercial_airport,Buka Airport,,PG,-5.422299,154.672698,DELIVERED
 AIRPORT:AYBK__READY_TO_SENT_OUT,AIRPORT:AYBK,commercial_airport,Buka Airport,,PG,-5.422299,154.672698,READY_TO_SENT_OUT
 AIRPORT:AYKV__DELIVERED,AIRPORT:AYKV,commercial_airport,Kavieng Airport,,PG,-2.579400063,150.8079987,DELIVERED

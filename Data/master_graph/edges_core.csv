@@ -562,6 +562,8 @@ MFG_ADD_SITE:managem_bou_azzer,manufacturing_time,ADD_SITE:managem_bou_azzer__DE
 MFG_ADD_SITE:agc_koriyama,manufacturing_time,ADD_SITE:agc_koriyama__DELIVERED,ADD_SITE:agc_koriyama__READY_TO_SHIP,,,specialty_chemicals_and_materials,12.0,9.0,18.0,tier value applied to researched site
 MFG_ADD_SITE:wanhua_ningbo,manufacturing_time,ADD_SITE:wanhua_ningbo__DELIVERED,ADD_SITE:wanhua_ningbo__READY_TO_SHIP,,,specialty_chemicals_and_materials,12.0,9.0,18.0,tier value applied to researched site
 MFG_ADD_SITE:covestro_brunsbuettel,manufacturing_time,ADD_SITE:covestro_brunsbuettel__DELIVERED,ADD_SITE:covestro_brunsbuettel__READY_TO_SHIP,,,specialty_chemicals_and_materials,12.0,9.0,18.0,tier value applied to researched site
+MFG_ADD_SITE:covestro_dormagen,manufacturing_time,ADD_SITE:covestro_dormagen__DELIVERED,ADD_SITE:covestro_dormagen__READY_TO_SHIP,,,specialty_chemicals_and_materials,12.0,9.0,18.0,tier value applied to researched site
+MFG_ADD_SITE:nbinno_ningbo,manufacturing_time,ADD_SITE:nbinno_ningbo__DELIVERED,ADD_SITE:nbinno_ningbo__READY_TO_SHIP,,,specialty_chemicals_and_materials,12.0,9.0,18.0,tier value applied to researched site
 DWELL_AIRPORT:AYBK,customs_and_dwell_time,AIRPORT:AYBK__DELIVERED,AIRPORT:AYBK__READY_TO_SENT_OUT,,,,1.5,0.5,3.0,
 DWELL_AIRPORT:AYKV,customs_and_dwell_time,AIRPORT:AYKV__DELIVERED,AIRPORT:AYKV__READY_TO_SENT_OUT,,,,1.5,0.5,3.0,
 DWELL_AIRPORT:AYTK,customs_and_dwell_time,AIRPORT:AYTK__DELIVERED,AIRPORT:AYTK__READY_TO_SENT_OUT,,,,1.5,0.5,3.0,
@@ -7903,6 +7905,18 @@ OUT_ADD_SITE:covestro_brunsbuettel_AIRPORT:EDDH,facility_to_hub_outbound,ADD_SIT
 IN_AIRPORT:EDDH_ADD_SITE:covestro_brunsbuettel,hub_to_facility_delivery,AIRPORT:EDDH__READY_TO_SENT_OUT,ADD_SITE:covestro_brunsbuettel__DELIVERED,road,82.2,great_circle_x_road_detour,0.307,0.143,0.588,
 OUT_ADD_SITE:covestro_brunsbuettel_AIRPORT:EDDW,facility_to_hub_outbound,ADD_SITE:covestro_brunsbuettel__READY_TO_SHIP,AIRPORT:EDDW__DELIVERED,road,126.4,great_circle_x_road_detour,0.338,0.167,0.635,
 IN_AIRPORT:EDDW_ADD_SITE:covestro_brunsbuettel,hub_to_facility_delivery,AIRPORT:EDDW__READY_TO_SENT_OUT,ADD_SITE:covestro_brunsbuettel__DELIVERED,road,126.4,great_circle_x_road_detour,0.338,0.167,0.635,
+OUT_ADD_SITE:covestro_dormagen_AIRPORT:EDDL,facility_to_hub_outbound,ADD_SITE:covestro_dormagen__READY_TO_SHIP,AIRPORT:EDDL__DELIVERED,road,27.8,great_circle_x_road_detour,0.269,0.115,0.53,
+IN_AIRPORT:EDDL_ADD_SITE:covestro_dormagen,hub_to_facility_delivery,AIRPORT:EDDL__READY_TO_SENT_OUT,ADD_SITE:covestro_dormagen__DELIVERED,road,27.8,great_circle_x_road_detour,0.269,0.115,0.53,
+OUT_ADD_SITE:covestro_dormagen_AIRPORT:EDDK,facility_to_hub_outbound,ADD_SITE:covestro_dormagen__READY_TO_SHIP,AIRPORT:EDDK__DELIVERED,road,45.0,great_circle_x_road_detour,0.281,0.124,0.548,
+IN_AIRPORT:EDDK_ADD_SITE:covestro_dormagen,hub_to_facility_delivery,AIRPORT:EDDK__READY_TO_SENT_OUT,ADD_SITE:covestro_dormagen__DELIVERED,road,45.0,great_circle_x_road_detour,0.281,0.124,0.548,
+OUT_ADD_SITE:covestro_dormagen_AIRPORT:EDLW,facility_to_hub_outbound,ADD_SITE:covestro_dormagen__READY_TO_SHIP,AIRPORT:EDLW__DELIVERED,road,93.9,great_circle_x_road_detour,0.315,0.149,0.6,
+IN_AIRPORT:EDLW_ADD_SITE:covestro_dormagen,hub_to_facility_delivery,AIRPORT:EDLW__READY_TO_SENT_OUT,ADD_SITE:covestro_dormagen__DELIVERED,road,93.9,great_circle_x_road_detour,0.315,0.149,0.6,
+OUT_ADD_SITE:nbinno_ningbo_AIRPORT:ZSNB,facility_to_hub_outbound,ADD_SITE:nbinno_ningbo__READY_TO_SHIP,AIRPORT:ZSNB__DELIVERED,road,20.9,great_circle_x_road_detour,0.265,0.111,0.522,
+IN_AIRPORT:ZSNB_ADD_SITE:nbinno_ningbo,hub_to_facility_delivery,AIRPORT:ZSNB__READY_TO_SENT_OUT,ADD_SITE:nbinno_ningbo__DELIVERED,road,20.9,great_circle_x_road_detour,0.265,0.111,0.522,
+OUT_ADD_SITE:nbinno_ningbo_AIRPORT:ZSZS,facility_to_hub_outbound,ADD_SITE:nbinno_ningbo__READY_TO_SHIP,AIRPORT:ZSZS__DELIVERED,road,93.1,great_circle_x_road_detour,0.315,0.149,0.599,
+IN_AIRPORT:ZSZS_ADD_SITE:nbinno_ningbo,hub_to_facility_delivery,AIRPORT:ZSZS__READY_TO_SENT_OUT,ADD_SITE:nbinno_ningbo__DELIVERED,road,93.1,great_circle_x_road_detour,0.315,0.149,0.599,
+OUT_ADD_SITE:nbinno_ningbo_AIRPORT:ZSHC,facility_to_hub_outbound,ADD_SITE:nbinno_ningbo__READY_TO_SHIP,AIRPORT:ZSHC__DELIVERED,road,159.2,great_circle_x_road_detour,0.361,0.184,0.67,
+IN_AIRPORT:ZSHC_ADD_SITE:nbinno_ningbo,hub_to_facility_delivery,AIRPORT:ZSHC__READY_TO_SENT_OUT,ADD_SITE:nbinno_ningbo__DELIVERED,road,159.2,great_circle_x_road_detour,0.361,0.184,0.67,
 OUT_ADD_SITE:vale_serra_norte_PORT:12500,facility_to_hub_outbound,ADD_SITE:vale_serra_norte__READY_TO_SHIP,PORT:12500__DELIVERED,road,554.9,great_circle_x_road_detour,0.635,0.392,1.718,
 IN_PORT:12500_ADD_SITE:vale_serra_norte,hub_to_facility_delivery,PORT:12500__READY_TO_SENT_OUT,ADD_SITE:vale_serra_norte__DELIVERED,road,554.9,great_circle_x_road_detour,0.635,0.392,1.718,
 OUT_ADD_SITE:vale_serra_norte_PORT:12491,facility_to_hub_outbound,ADD_SITE:vale_serra_norte__READY_TO_SHIP,PORT:12491__DELIVERED,road,673.9,great_circle_x_road_detour,1.301,0.455,1.845,
@@ -8047,3 +8061,15 @@ OUT_ADD_SITE:covestro_brunsbuettel_PORT:30710,facility_to_hub_outbound,ADD_SITE:
 IN_PORT:30710_ADD_SITE:covestro_brunsbuettel,hub_to_facility_delivery,PORT:30710__READY_TO_SENT_OUT,ADD_SITE:covestro_brunsbuettel__DELIVERED,road,3.0,great_circle_x_road_detour,0.252,0.102,0.503,
 OUT_ADD_SITE:covestro_brunsbuettel_PORT:30740,facility_to_hub_outbound,ADD_SITE:covestro_brunsbuettel__READY_TO_SHIP,PORT:30740__DELIVERED,road,16.6,great_circle_x_road_detour,0.262,0.109,0.518,
 IN_PORT:30740_ADD_SITE:covestro_brunsbuettel,hub_to_facility_delivery,PORT:30740__READY_TO_SENT_OUT,ADD_SITE:covestro_brunsbuettel__DELIVERED,road,16.6,great_circle_x_road_detour,0.262,0.109,0.518,
+OUT_ADD_SITE:covestro_dormagen_PORT:31250,facility_to_hub_outbound,ADD_SITE:covestro_dormagen__READY_TO_SHIP,PORT:31250__DELIVERED,road,219.7,great_circle_x_road_detour,0.403,0.216,0.735,
+IN_PORT:31250_ADD_SITE:covestro_dormagen,hub_to_facility_delivery,PORT:31250__READY_TO_SENT_OUT,ADD_SITE:covestro_dormagen__DELIVERED,road,219.7,great_circle_x_road_detour,0.403,0.216,0.735,
+OUT_ADD_SITE:covestro_dormagen_PORT:31150,facility_to_hub_outbound,ADD_SITE:covestro_dormagen__READY_TO_SHIP,PORT:31150__DELIVERED,road,220.9,great_circle_x_road_detour,0.403,0.216,0.736,
+IN_PORT:31150_ADD_SITE:covestro_dormagen,hub_to_facility_delivery,PORT:31150__READY_TO_SENT_OUT,ADD_SITE:covestro_dormagen__DELIVERED,road,220.9,great_circle_x_road_detour,0.403,0.216,0.736,
+OUT_ADD_SITE:covestro_dormagen_PORT:31260,facility_to_hub_outbound,ADD_SITE:covestro_dormagen__READY_TO_SHIP,PORT:31260__DELIVERED,road,227.0,great_circle_x_road_detour,0.408,0.22,0.743,
+IN_PORT:31260_ADD_SITE:covestro_dormagen,hub_to_facility_delivery,PORT:31260__READY_TO_SENT_OUT,ADD_SITE:covestro_dormagen__DELIVERED,road,227.0,great_circle_x_road_detour,0.408,0.22,0.743,
+OUT_ADD_SITE:nbinno_ningbo_PORT:59940,facility_to_hub_outbound,ADD_SITE:nbinno_ningbo__READY_TO_SHIP,PORT:59940__DELIVERED,road,9.9,great_circle_x_road_detour,0.257,0.105,0.511,
+IN_PORT:59940_ADD_SITE:nbinno_ningbo,hub_to_facility_delivery,PORT:59940__READY_TO_SENT_OUT,ADD_SITE:nbinno_ningbo__DELIVERED,road,9.9,great_circle_x_road_detour,0.257,0.105,0.511,
+OUT_ADD_SITE:nbinno_ningbo_PORT:59950,facility_to_hub_outbound,ADD_SITE:nbinno_ningbo__READY_TO_SHIP,PORT:59950__DELIVERED,road,16.1,great_circle_x_road_detour,0.261,0.108,0.517,
+IN_PORT:59950_ADD_SITE:nbinno_ningbo,hub_to_facility_delivery,PORT:59950__READY_TO_SENT_OUT,ADD_SITE:nbinno_ningbo__DELIVERED,road,16.1,great_circle_x_road_detour,0.261,0.108,0.517,
+OUT_ADD_SITE:nbinno_ningbo_PORT:59960,facility_to_hub_outbound,ADD_SITE:nbinno_ningbo__READY_TO_SHIP,PORT:59960__DELIVERED,road,62.9,great_circle_x_road_detour,0.294,0.133,0.567,
+IN_PORT:59960_ADD_SITE:nbinno_ningbo,hub_to_facility_delivery,PORT:59960__READY_TO_SENT_OUT,ADD_SITE:nbinno_ningbo__DELIVERED,road,62.9,great_circle_x_road_detour,0.294,0.133,0.567,
