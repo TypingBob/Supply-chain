@@ -1,0 +1,30 @@
+{
+  "state": {
+    "nodes": 3236,
+    "edges": 561436,
+    "wcc_nodes": 3236,
+    "wcc_edges": 561436,
+    "scc_nodes": 3236,
+    "scc_edges": 561436,
+    "avg_clustering": 0.0,
+    "triangles": 0,
+    "closed_triangle_fraction": 0.0,
+    "diameter": 4,
+    "effective_diameter_90": 3.392797648325337,
+    "directed_diameter": 7
+  },
+  "entity": {
+    "nodes": 1618,
+    "edges": 559818,
+    "wcc_nodes": 1618,
+    "wcc_edges": 559818,
+    "scc_nodes": 1618,
+    "scc_edges": 559818,
+    "avg_clustering": 0.7830457709660054,
+    "triangles": 48376398,
+    "closed_triangle_fraction": 0.9883840696992185,
+    "diameter": 3,
+    "effective_diameter_90": 2.6964926730578265,
+    "directed_diameter": 3
+  }
+}
