@@ -1,0 +1,1054 @@
+hub_id,name,kind,country,sites_served,buildable,lead_time_days,added_days,supply_links_broken,supply_link_mean_added_days,supply_link_max_added_days,sites_isolated,components_unproducible
+AIRPORT:AYBK,Buka Airport,airport,PG,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:AYKV,Kavieng Airport,airport,PG,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:AYTK,Tokua Airport,airport,PG,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:CN-0154,Jiaxing Nanhu Airport,airport,CN,16,True,296.359000051,0.0,0,0.002770517395628903,12.423000002000002,0,0
+AIRPORT:CN-0476,Bengbu Tenghu Airport,airport,CN,6,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:CYBF,Bonnyville Airport,airport,CA,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:CYBR,Brandon Municipal Airport,airport,CA,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:CYDN,Dauphin Barker Airport,airport,CA,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:CYEG,Edmonton International Airport,airport,CA,1,True,296.359000051,0.0,0,0.00042707404103479036,0.10400000000000009,0,0
+AIRPORT:CYHM,John C. Munro Hamilton International Airport,airport,CA,6,True,296.359000051,0.0,0,6.311329170383594e-05,0.03200000000000003,0,0
+AIRPORT:CYHU,Montréal / Saint-Hubert Metropolitan Airport,airport,CA,3,True,296.359000051,0.0,0,8.920606601247902e-07,0.0019999999999997797,0,0
+AIRPORT:CYKF,Region of Waterloo International Airport,airport,CA,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:CYLS,Barrie-Lake Simcoe Regional Airport,airport,CA,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:CYMX,Montreal Mirabel International Airport,airport,CA,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:CYOW,Ottawa Macdonald-Cartier International Airport,airport,CA,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:CYQB,Quebec Jean Lesage International Airport,airport,CA,1,True,296.359000051,0.0,0,0.0007723015165031202,0.03500000000000014,0,0
+AIRPORT:CYQG,Windsor International Airport,airport,CA,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:CYQL,Lethbridge County Airport,airport,CA,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:CYQR,Regina International Airport,airport,CA,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:CYSN,Niagara District Airport,airport,CA,2,True,296.359000051,0.0,0,1.5611061552188781e-06,0.002000000000000668,0,0
+AIRPORT:CYTZ,Billy Bishop Toronto City Airport,airport,CA,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:CYUL,Montreal / Pierre Elliott Trudeau International Airport,airport,CA,3,True,296.359000051,0.0,0,1.0704727921498671e-05,0.02400000000000002,0,0
+AIRPORT:CYVV,Wiarton Airport,airport,CA,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:CYXC,Cranbrook/Canadian Rockies International Airport,airport,CA,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:CYXU,London International Airport,airport,CA,5,True,296.359000051,0.0,0,0.00011909009812667119,0.04999999999999982,0,0
+AIRPORT:CYYZ,Toronto Pearson International Airport,airport,CA,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:CYZU,Whitecourt Airport,airport,CA,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:EBAW,Antwerp International Airport (Deurne),airport,BE,3,True,296.359000051,0.0,0,0.0001514272970561991,0.03000000000000025,0,0
+AIRPORT:EBBR,Brussels Airport,airport,BE,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:EDDC,Dresden Airport,airport,DE,4,True,296.359000051,0.0,0,0.00033719892952720714,0.09600000000000009,0,0
+AIRPORT:EDDF,Frankfurt Main Airport,airport,DE,4,True,296.359000051,0.0,0,3.2337198929526123e-05,0.005000000000000782,0,0
+AIRPORT:EDDH,Hamburg Helmut Schmidt Airport,airport,DE,5,True,296.359000051,0.0,0,0.0002334968777876893,0.03599999999999959,0,0
+AIRPORT:EDDK,Cologne Bonn Airport,airport,DE,3,True,296.369000051,0.009999999999990905,0,3.278322925958951e-05,0.009999999999999787,0,0
+AIRPORT:EDDL,Düsseldorf Airport,airport,DE,3,True,296.359000051,0.0,0,9.366636931311288e-06,0.02200000000000024,0,0
+AIRPORT:EDDM,Munich Airport,airport,DE,5,True,296.359000051,0.0,0,3.835860838537113e-05,0.013999999999999346,0,0
+AIRPORT:EDDN,Nuremberg Airport,airport,DE,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:EDDP,Leipzig/Halle Airport,airport,DE,2,True,296.359000051,0.0,0,4.237288135593249e-05,0.10000000000000142,0,0
+AIRPORT:EDDS,Stuttgart Airport,airport,DE,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:EDDW,Bremen Airport,airport,DE,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:EDFH,Frankfurt-Hahn Airport,airport,DE,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:EDFM,Mannheim-City Airport,airport,DE,5,True,296.359000051,0.0,0,0.0004892952720785002,0.051000000000000156,0,0
+AIRPORT:EDHL,Lübeck Blankensee Airport,airport,DE,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:EDJA,Memmingen Allgau Airport,airport,DE,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:EDLP,Paderborn Lippstadt Airport,airport,DE,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:EDLW,Dortmund Airport,airport,DE,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:EDSB,Karlsruhe Baden-Baden Airport,airport,DE,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:EDVK,Kassel Airport,airport,DE,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:EETN,Lennart Meri Tallinn Airport,airport,EE,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:EFHK,Helsinki Vantaa Airport,airport,FI,1,True,296.359000051,0.0,0,0.0005367975022301519,0.0890000000000013,0,0
+AIRPORT:EFKE,Kemi-Tornio Airport,airport,FI,1,True,296.359000051,0.0,0,2.8991971454058656e-05,0.0649999999999995,0,0
+AIRPORT:EFKS,Kuusamo Airport,airport,FI,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:EFRO,Rovaniemi Airport,airport,FI,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:EFTP,Tampere-Pirkkala Airport,airport,FI,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:EGCC,Manchester Airport,airport,GB,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:EGFF,Cardiff International Airport,airport,GB,3,True,296.359000051,0.0,0,4.0588760035682114e-05,0.0389999999999997,0,0
+AIRPORT:EGGD,Bristol Airport,airport,GB,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:EGGP,Liverpool John Lennon Airport,airport,GB,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:EGGW,London Luton Airport,airport,GB,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:EGLL,London Heathrow Airport,airport,GB,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:EGNJ,Humberside Airport,airport,GB,2,True,296.359000051,0.0,0,0.00026962533452274783,0.08700000000000063,0,0
+AIRPORT:EGNM,Leeds Bradford Airport,airport,GB,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:EGNT,Newcastle International Airport,airport,GB,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:EGNV,Teesside International Airport,airport,GB,1,True,296.359000051,0.0,0,1.917930419268497e-05,0.03000000000000025,0,0
+AIRPORT:EGNX,East Midlands Airport,airport,GB,3,True,296.359000051,0.0,0,4.304192685102618e-05,0.0259999999999998,0,0
+AIRPORT:EGSS,London Stansted Airport,airport,GB,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:EGTE,Exeter International Airport,airport,GB,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:EHBK,Maastricht Aachen Airport,airport,NL,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:EHEH,Eindhoven Airport,airport,NL,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:EHGG,Groningen Airport Eelde,airport,NL,1,True,296.359000051,0.0,0,0.00037756467439785857,0.09000000000000075,0,0
+AIRPORT:EICK,Cork International Airport,airport,IE,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:EIKY,Kerry Airport,airport,IE,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:EINN,Shannon Airport,airport,IE,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:ENKR,"Kirkenes Airport, Høybuktmoen",airport,NO,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:ESPA,Luleå Airport,airport,SE,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:ETMN,Sea-Airport Cuxhaven/Nordholz / Nordholz Naval Airbase,airport,DE,5,True,296.359000051,0.0,0,1.3826940231935635e-05,0.030999999999999694,0,0
+AIRPORT:FALA,Lanseria International Airport,airport,ZA,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:FALE,King Shaka International Airport,airport,ZA,1,True,296.359000051,0.0,0,5.2854594112399074e-05,0.017000000000000348,0,0
+AIRPORT:FAMG,Margate Airport,airport,ZA,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:FAMM,George Dick Montshioa Airport,airport,ZA,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:FAOR,O.R. Tambo International Airport,airport,ZA,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:FAPM,Pietermaritzburg Airport,airport,ZA,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:FLSK,Simon Mwansa Kapwepwe International Airport,airport,ZM,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:FQNC,Nacala International Airport,airport,MZ,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:FQNP,Nampula Airport,airport,MZ,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:FQPB,Pemba Airport,airport,MZ,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:FZQA,Lubumbashi International Airport,airport,CD,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:FZQM,Kolwezi Airport,airport,CD,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:GMAZ,Zagora Airport,airport,MA,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:GMMX,Marrakesh Menara Airport,airport,MA,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:GMMZ,Ouarzazate International Airport,airport,MA,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:HEAL,El Alamein International Airport,airport,EG,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:HEBA,Alexandria International Airport,airport,EG,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:HECA,Cairo International Airport,airport,EG,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:HECP,Capital International Airport,airport,EG,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:HEPS,Port Said International Airport,airport,EG,1,True,296.359000051,0.0,0,0.00041101694915254275,0.10400000000000098,0,0
+AIRPORT:HESX,Sphinx International Airport,airport,EG,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:HETB,Taba International Airport,airport,EG,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:IN-0276,Navi Mumbai International Airport,airport,IN,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:IN-0393,Maa Mahamaya Airport,airport,IN,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:K61B,Boulder City Municipal Airport,airport,US,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KABE,Lehigh Valley International Airport,airport,US,4,True,296.359000051,0.0,0,0.00024286351471900018,0.038000000000001144,0,0
+AIRPORT:KACT,Waco Regional Airport,airport,US,2,True,296.359000051,0.0,0,0.00033764495985727174,0.02400000000000091,0,0
+AIRPORT:KALB,Albany International Airport,airport,US,2,True,296.359000051,0.0,0,0.00025223015165031187,0.060999999999999055,0,0
+AIRPORT:KAMA,Rick Husband Amarillo International Airport,airport,US,1,True,296.359000051,0.0,0,1.7395182872435194e-05,0.011999999999999567,0,0
+AIRPORT:KART,Watertown International Airport,airport,US,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KASE,Aspen-Pitkin County Airport (Sardy Field),airport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KAVL,Asheville Regional Airport,airport,US,4,True,296.359000051,0.0,0,4.4603033006247435e-06,0.002000000000000668,0,0
+AIRPORT:KBED,Laurence G Hanscom Field,airport,US,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KBGM,Greater Binghamton/Edwin A Link field,airport,US,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KBIL,Billings Logan International Airport,airport,US,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KBJC,Rocky Mountain Metropolitan Airport,airport,US,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KBLV,Scott AFB/Midamerica Airport,airport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KBOI,Boise Air Terminal/Gowen Field,airport,US,1,True,296.359000051,0.0,0,0.00013492417484388928,0.1299999999999999,0,0
+AIRPORT:KBPT,Jack Brooks Regional Airport,airport,US,7,True,296.359000051,0.0,0,0.0029661016953612855,12.212000002,0,0
+AIRPORT:KBTR,Baton Rouge Metropolitan Airport,airport,US,5,True,296.359000051,0.0,0,0.0029157002676181857,0.0519999999999996,0,0
+AIRPORT:KBTV,Patrick Leahy Burlington International Airport,airport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KBUF,Buffalo Niagara International Airport,airport,US,3,True,296.359000051,0.0,0,6.355932203389755e-05,0.014000000000000234,0,0
+AIRPORT:KBUR,Hollywood Burbank/Bob Hope Airport,airport,US,4,True,296.359000051,0.0,0,4.9955396966993204e-05,0.02400000000000002,0,0
+AIRPORT:KBZN,Bozeman Yellowstone International Airport,airport,US,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KCAE,Columbia Metropolitan Airport,airport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KCHA,Chattanooga Metropolitan Airport (Lovell Field),airport,US,1,True,296.359000051,0.0,0,0.0011590098126672546,0.04600000000000026,0,0
+AIRPORT:KCLL,Easterwood Field,airport,US,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KCLT,Charlotte Douglas International Airport,airport,US,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KCOD,Yellowstone Regional Airport,airport,US,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KCOS,City of Colorado Springs Municipal Airport,airport,US,2,True,296.359000051,0.0,0,0.000469223907225689,0.11099999999999977,0,0
+AIRPORT:KCRQ,McClellan-Palomar Airport,airport,US,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KDAL,Dallas Love Field,airport,US,2,True,296.359000051,0.0,0,0.00012578055307761128,0.015000000000000568,0,0
+AIRPORT:KDDC,Dodge City Regional Airport,airport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KDEN,Denver International Airport,airport,US,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KDFW,Dallas Fort Worth International Airport,airport,US,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KDTW,Detroit Metropolitan Wayne County Airport,airport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KEGE,Eagle County Regional Airport,airport,US,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KELM,Elmira Corning Regional Airport,airport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KEUG,Eugene Airport,airport,US,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KEWB,New Bedford Regional Airport,airport,US,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KFLO,Florence Regional Airport,airport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KFNT,Bishop International Airport,airport,US,5,True,296.359000051,0.0,0,4.460303300623951e-07,0.0019999999999997797,0,0
+AIRPORT:KFTW,Fort Worth Meacham International Airport,airport,US,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KGCK,Garden City Regional Airport,airport,US,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KGEG,Spokane International Airport,airport,US,3,True,296.359000051,0.0,0,0.0005044603033006267,0.07800000000000029,0,0
+AIRPORT:KGPI,Glacier Park International Airport,airport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KGPT,Gulfport Biloxi International Airport,airport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KGRK,Killeen Regional Airport / Robert Gray Army Airfield,airport,US,2,True,296.359000051,0.0,0,0.00019603033006244513,0.04500000000000082,0,0
+AIRPORT:KGSO,Piedmont Triad International Airport,airport,US,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KGSP,Greenville-Spartanburg International Airport,airport,US,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KGYY,Gary/Chicago International Airport,airport,US,9,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KHHR,Jack Northrop Field Hawthorne Municipal Airport,airport,US,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KHII,Lake Havasu City Airport,airport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KHOU,William P. Hobby Airport,airport,US,9,True,296.38900005100004,0.03000000000002956,0,0.001947814451382698,0.06800000000000006,0,0
+AIRPORT:KHPN,Westchester County Airport,airport,US,4,True,296.359000051,0.0,0,2.007136485280877e-06,0.006999999999999673,0,0
+AIRPORT:KHVN,Tweed New Haven Airport,airport,US,3,True,296.359000051,0.0,0,0.00011039250669045577,0.040000000000000924,0,0
+AIRPORT:KIAG,Niagara Falls International Airport,airport,US,3,True,296.36500005100004,0.006000000000028649,0,0.00012109723461195196,0.007000000000000117,0,0
+AIRPORT:KIAH,George Bush Intercontinental Airport,airport,US,10,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KILG,Wilmington Airport,airport,US,4,True,296.359000051,0.0,0,0.00045874219446921655,0.06600000000000028,0,0
+AIRPORT:KITH,Ithaca Tompkins Regional Airport,airport,US,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KIWA,Mesa Gateway Airport,airport,US,11,True,296.359000051,0.0,0,2.2301516503268314e-07,0.0010000000000012221,0,0
+AIRPORT:KJQF,Concord-Padgett Regional Airport,airport,US,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KLAL,Lakeland Linder International Airport,airport,US,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KLAN,Capital Region International Airport,airport,US,3,True,296.359000051,0.0,0,1.3380909901873835e-06,0.0030000000000001137,0,0
+AIRPORT:KLAS,Harry Reid International Airport,airport,US,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KLAX,Los Angeles International Airport,airport,US,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KLBL,Liberal Mid-America Regional Airport,airport,US,2,True,296.359000051,0.0,0,7.359500446029817e-06,0.004999999999999893,0,0
+AIRPORT:KLCH,Lake Charles Regional Airport,airport,US,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KLEB,Lebanon Municipal Airport,airport,US,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KLFT,Lafayette Regional Airport,airport,US,6,True,296.359000051,0.0,0,4.348795718108857e-05,0.029000000000000803,0,0
+AIRPORT:KLGB,Long Beach International Airport,airport,US,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KLNS,Lancaster Airport,airport,US,5,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KLWS,Lewiston Nez Perce County Airport,airport,US,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KMBS,MBS International Airport,airport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KMDT,Harrisburg International Airport,airport,US,3,True,296.359000051,0.0,0,8.340767172167779e-05,0.038000000000000256,0,0
+AIRPORT:KMDW,Chicago Midway International Airport,airport,US,9,True,296.359000051,0.0,0,1.8064228367529082e-05,0.019999999999999574,0,0
+AIRPORT:KMHT,Manchester-Boston Regional Airport,airport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KMOB,Mobile Regional Airport,airport,US,2,True,296.359000051,0.0,0,0.00174710080285459,0.10699999999999976,0,0
+AIRPORT:KMSP,Minneapolis–Saint Paul International Airport / Wold–Chamberlain Field,airport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KMSS,Massena International Airport Richards Field,airport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KMSY,Louis Armstrong New Orleans International Airport,airport,US,5,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KMYL,McCall Municipal Airport,airport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KOAK,Oakland San Francisco Bay Airport,airport,US,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KOGS,Ogdensburg International Airport,airport,US,1,True,296.359000051,0.0,0,0.00023059768064228323,0.05400000000000027,0,0
+AIRPORT:KONT,Ontario International Airport,airport,US,5,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KORD,Chicago O'Hare International Airport,airport,US,9,True,296.359000051,0.0,0,0.0002502230151650291,0.02699999999999969,0,0
+AIRPORT:KORH,Worcester Regional Airport,airport,US,5,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KPBG,Plattsburgh International Airport,airport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KPDK,DeKalb Peachtree Airport,airport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KPDX,Portland International Airport,airport,US,3,True,296.359000051,0.0,0,0.0006848795718108813,0.06200000000000028,0,0
+AIRPORT:KPGD,Punta Gorda Airport,airport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KPHL,Philadelphia International Airport,airport,US,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KPHX,Phoenix Sky Harbor International Airport,airport,US,11,True,296.359000051,0.0,0,0.000722123104371088,0.0389999999999997,0,0
+AIRPORT:KPIB,Hattiesburg Laurel Regional Airport,airport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KPIE,St. Petersburg Clearwater International Airport,airport,US,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KPNS,Pensacola International Airport,airport,US,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KPRC,Prescott Regional Airport - Ernest A. Love Field,airport,US,6,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KPUW,Pullman-Moscow Regional Airport,airport,US,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KPVD,Rhode Island T. F. Green International Airport,airport,US,6,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KRDU,Raleigh-Durham International Airport,airport,US,2,True,296.359000051,0.0,0,0.00036351471900089143,0.08800000000000008,0,0
+AIRPORT:KRST,Rochester International Airport,airport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KRUT,Rutland - Southern Vermont Regional Airport,airport,US,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KSAN,San Diego International Airport,airport,US,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KSBD,San Bernardino International Airport,airport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KSJC,Mineta San Jose International Airport,airport,US,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KSLE,Salem-Willamette Valley Airport/McNary Field,airport,US,3,True,296.359000051,0.0,0,1.962533452274717e-05,0.009999999999999787,0,0
+AIRPORT:KSLK,Adirondack Regional Airport,airport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KSNA,John Wayne Orange County International Airport,airport,US,4,True,296.359000051,0.0,0,7.359500446030609e-06,0.0030000000000001137,0,0
+AIRPORT:KSQL,San Carlos Airport,airport,US,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KSRQ,Sarasota Bradenton International Airport,airport,US,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KSTC,Saint Cloud Regional Airport,airport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KSTL,St. Louis Lambert International Airport,airport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KSUN,Friedman Memorial Airport,airport,US,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KSWF,New York Stewart International Airport,airport,US,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KSYR,Syracuse Hancock International Airport,airport,US,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KTOL,Eugene F. Kranz Toledo Express Airport,airport,US,1,True,296.359000051,0.0,0,1.092774308652977e-05,0.0259999999999998,0,0
+AIRPORT:KTPA,Tampa International Airport,airport,US,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KTRI,Tri-Cities Regional TN/VA Airport,airport,US,4,True,296.359000051,0.0,0,0.0001208742194469176,0.006000000000000227,0,0
+AIRPORT:KTTN,Trenton Mercer Airport,airport,US,4,True,296.359000051,0.0,0,4.326494201605758e-05,0.018000000000000682,0,0
+AIRPORT:KTUS,Tucson International Airport,airport,US,5,True,296.359000051,0.0,0,0.006380686886708293,0.673,0,0
+AIRPORT:KTYS,McGhee Tyson Airport,airport,US,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KUIN,Quincy Regional Airport Baldwin Field,airport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KUUU,Newport State Airport,airport,US,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:KVCT,Victoria Regional Airport,airport,US,4,True,296.359000051,0.0,0,0.0003186886708296166,0.15700000000000003,0,0
+AIRPORT:KWYS,Yellowstone Airport,airport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:LEBB,Bilbao Airport,airport,ES,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:LECH,Castellón-Costa Azahar Airport,airport,ES,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:LEDA,Lleida-Alguaire Airport,airport,ES,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:LEVT,Vitoria Airport,airport,ES,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:LEXJ,Seve Ballesteros-Santander Airport,airport,ES,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:LEZG,Zaragoza Airport,airport,ES,1,True,296.359000051,0.0,0,0.00012265834076717272,0.03200000000000092,0,0
+AIRPORT:LFGJ,Dole Tavaux Airport,airport,FR,3,True,296.359000051,0.0,0,0.0010274308652988397,0.09800000000000075,0,0
+AIRPORT:LFLB,Chambéry Aix les Bains airport,airport,FR,3,True,296.359000051,0.0,0,2.5646743978592574e-05,0.007000000000000561,0,0
+AIRPORT:LFLL,Lyon Saint-Exupéry Airport,airport,FR,6,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:LFLS,Grenoble Alpes Isère Airport,airport,FR,3,True,296.359000051,0.0,0,6.021409455843027e-06,0.027000000000000135,0,0
+AIRPORT:LFOB,Beauvais-Tillé airport,airport,FR,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:LFPG,Charles de Gaulle International Airport,airport,FR,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:LFPO,Paris-Orly Airport,airport,FR,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:LFQQ,Lille Airport,airport,FR,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:LFSB,EuroAirport Basel–Mulhouse–Freiburg,airport,FR,3,True,296.359000051,0.0,0,0.00030374665477252534,0.04400000000000048,0,0
+AIRPORT:LFST,Strasbourg Airport,airport,FR,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:LHBP,Budapest Liszt Ferenc International Airport,airport,HU,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:LHDC,Debrecen International Airport,airport,HU,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:LIMC,Milan Malpensa International Airport,airport,IT,5,True,296.359000051,0.0,0,0.00018019625334522545,0.03500000000000014,0,0
+AIRPORT:LIME,Il Caravaggio International Airport,airport,IT,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:LIML,Milano Linate Airport,airport,IT,5,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:LIPB,Bolzano Airport,airport,IT,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:LIPH,Treviso Airport,airport,IT,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:LIPQ,Trieste Airport,airport,IT,5,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:LJLJ,Ljubljana Jože Pučnik Airport,airport,SI,5,True,296.359000051,0.0,0,9.879571810883111e-05,0.0420000000000007,0,0
+AIRPORT:LJMB,Maribor Edvard Rusjan Airport,airport,SI,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:LKKV,Karlovy Vary Airport,airport,CZ,6,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:LKPR,Václav Havel Airport Prague,airport,CZ,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:LLBG,Ben Gurion International Airport,airport,IL,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:LLER,Ramon International Airport,airport,IL,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:LOWG,Graz Airport,airport,AT,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:LOWI,Innsbruck Airport,airport,AT,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:LOWK,Klagenfurt Airport,airport,AT,6,True,296.359000051,0.0,0,0.0006037020517395183,0.04999999999999982,0,0
+AIRPORT:LOWL,Linz-Hörsching Airport,airport,AT,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:LOWS,Salzburg Airport,airport,AT,3,True,296.359000051,0.0,0,0.00016815343443354,0.04100000000000037,0,0
+AIRPORT:LRAR,Arad International Airport,airport,RO,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:LROD,Oradea International Airport,airport,RO,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:LRTR,Timișoara Traian Vuia International Airport,airport,RO,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:LSGG,Geneva International Airport,airport,CH,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:LSZA,Lugano Airport,airport,CH,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:LSZB,Bern Airport,airport,CH,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:LSZH,Zürich Airport,airport,CH,2,True,296.359000051,0.0,0,0.0003704281891168593,0.07699999999999996,0,0
+AIRPORT:LSZR,Sankt Gallen Altenrhein Airport,airport,CH,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:LYBE,Belgrade Nikola Tesla Airport,airport,RS,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:LZKZ,Košice International Airport,airport,SK,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:MMAS,Aguascalientes International Airport,airport,MX,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:MMGL,Guadalajara International Airport,airport,MX,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:MMIA,Licenciado Miguel de la Madrid International Airport,airport,MX,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:MMIT,General Antonio Cárdenas Rodríguez National Airport / Ixtepec Air Base,airport,MX,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:MMMT,Minatitlán/Coatzacoalcos International Airport,airport,MX,1,True,296.359000051,0.0,0,0.00010615521855486172,0.1589999999999998,0,0
+AIRPORT:MMTJ,General Abelardo L. Rodriguez International Airport,airport,MX,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:MMVA,Carlos Rovirosa Pérez International Airport,airport,MX,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:NZHN,Hamilton International Airport,airport,NZ,2,True,296.359000051,0.0,0,0.00011284567350579845,0.03000000000000025,0,0
+AIRPORT:NZNP,New Plymouth Airport,airport,NZ,1,True,296.359000051,0.0,0,0.0004495985727029442,0.11599999999999966,0,0
+AIRPORT:NZRO,Rotorua Regional Airport,airport,NZ,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:NZTG,Tauranga Airport,airport,NZ,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:NZWU,Wanganui Airport,airport,NZ,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:OBBI,Bahrain International Airport,airport,BH,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:OEAH,Al-Ahsa International Airport,airport,SA,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:OEDF,King Fahd International Airport,airport,SA,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:OEGT,Gurayat Domestic Airport,airport,SA,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:OERR,Arar Domestic Airport,airport,SA,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:OESK,Al-Jawf International Airport,airport,SA,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:OETR,Turaif Domestic Airport,airport,SA,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:OIBB,Bushehr Airport,airport,IR,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:OJAI,Queen Alia International Airport,airport,JO,5,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:OJAM,Marka International (Amman Civil) Airport,airport,JO,5,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:OJAQ,King Hussein International Airport,airport,JO,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:OM-0003,Duqm International Airport,airport,OM,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:OOSA,Salalah International Airport,airport,OM,1,True,296.359000051,0.0,0,0.00014049955396966993,0.21300000000000008,0,0
+AIRPORT:OYGD,Al Ghaydah International Airport,airport,YE,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:RCBS,Kinmen Airport,airport,TW,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:RCFN,Taitung Airport,airport,TW,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:RCKH,Kaohsiung International Airport,airport,TW,6,True,296.359000051,0.0,0,1.2042818911685858e-05,0.02799999999999958,0,0
+AIRPORT:RCKU,Chiayi Airport,airport,TW,8,True,296.359000051,0.0,0,0.0005405887604817129,2.4240000020000005,0,0
+AIRPORT:RCMQ,Taichung International Airport / Ching Chuang Kang Air Base,airport,TW,20,True,296.359000051,0.0,0,6.155218554861746e-05,0.0680000000000005,0,0
+AIRPORT:RCNN,Tainan International Airport / Tainan Air Base,airport,TW,6,True,296.39400005100003,0.03500000000002501,0,0.000503568242640493,0.04300000000000104,0,0
+AIRPORT:RCSS,Taipei Songshan International Airport,airport,TW,16,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:RCTP,Taiwan Taoyuan International Airport,airport,TW,16,True,296.359000051,0.0,0,0.0004792595896521063,0.03000000000000025,0,0
+AIRPORT:RCYU,Hualien Chiashan Airport,airport,TW,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:RJAA,Narita International Airport,airport,JP,26,True,296.359000051,0.0,0,0.006148751116413913,12.293000002,0,0
+AIRPORT:RJAF,Shinshu-Matsumoto Airport,airport,JP,14,True,296.359000051,0.0,0,0.0037649420165031273,14.365000002000002,0,0
+AIRPORT:RJAH,Ibaraki Airport,airport,JP,23,True,296.359000051,0.0,0,0.0006574487065120445,0.04300000000000015,0,0
+AIRPORT:RJBB,Kansai International Airport,airport,JP,6,True,296.359000051,0.0,0,6.266726137377572e-05,0.015000000000000568,0,0
+AIRPORT:RJBE,Kobe Airport,airport,JP,9,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:RJBT,Konotori Tajima Airport,airport,JP,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:RJDB,Iki Airport,airport,JP,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:RJDC,Yamaguchi Ube Airport,airport,JP,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:RJFF,Fukuoka Airport,airport,JP,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:RJFK,Kagoshima Airport,airport,JP,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:RJFM,Miyazaki Airport,airport,JP,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:RJFO,Oita Airport,airport,JP,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:RJFR,Kitakyushu Airport,airport,JP,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:RJFS,Kyushu Saga International Airport,airport,JP,6,True,296.359000051,0.0,0,0.00029504906333630715,0.02600000000000069,0,0
+AIRPORT:RJFT,Kumamoto Airport,airport,JP,6,True,296.44700005100003,0.08800000000002228,0,0.0007109723461195373,0.04899999999999949,0,0
+AIRPORT:RJFU,Nagasaki Airport,airport,JP,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:RJGG,Chubu Centrair International Airport,airport,JP,16,True,296.359000051,0.0,0,7.002676181980396e-05,0.03399999999999981,0,0
+AIRPORT:RJNA,Nagoya Airport / JASDF Komaki Air Base,airport,JP,21,True,296.359000051,0.0,0,0.000659455843443354,2.4980000020000004,0,0
+AIRPORT:RJNK,Komatsu Airport / JASDF Komatsu Air Base,airport,JP,6,True,296.359000051,0.0,0,0.00012132024977698475,0.04400000000000048,0,0
+AIRPORT:RJNO,Oki Global Geopark Airport,airport,JP,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:RJNS,Mount Fuji Shizuoka Airport,airport,JP,10,True,296.359000051,0.0,0,1.8956289027653278e-05,0.019999999999999574,0,0
+AIRPORT:RJNT,Toyama Kitokito Airport,airport,JP,9,True,296.359000051,0.0,0,1.784121320249759e-05,0.004999999999999893,0,0
+AIRPORT:RJNW,Noto Satoyama Airport,airport,JP,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:RJOA,Hiroshima Airport,airport,JP,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:RJOB,Okayama Momotaro Airport,airport,JP,4,True,296.359000051,0.0,0,0.0003173505798394289,0.06200000000000028,0,0
+AIRPORT:RJOC,Izumo Enmusubi Airport,airport,JP,1,True,296.359000051,0.0,0,1.917930419268497e-05,0.030999999999999694,0,0
+AIRPORT:RJOH,Yonago Kitaro Airport / JASDF Miho Air Base,airport,JP,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:RJOI,Iwakuni Kintaikyo Airport,airport,JP,4,True,296.359000051,0.0,0,9.96877787689567e-05,0.0129999999999999,0,0
+AIRPORT:RJOM,Matsuyama Airport,airport,JP,2,True,296.359000051,0.0,0,9.455842997323766e-05,0.04900000000000038,0,0
+AIRPORT:RJOO,Osaka Itami International Airport,airport,JP,11,True,296.407000051,0.04800000000000182,0,0.00017372881355932202,0.0259999999999998,0,0
+AIRPORT:RJOR,Tottori Sand Dunes Conan Airport,airport,JP,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:RJSC,Yamagata Airport,airport,JP,11,True,296.359000051,0.0,0,3.1222123104371125e-05,0.03300000000000036,0,0
+AIRPORT:RJSD,Sado Airport,airport,JP,6,True,296.359000051,0.0,0,0.0008608385370205165,3.3910000000000005,0,0
+AIRPORT:RJSF,Fukushima Airport,airport,JP,16,True,296.359000051,0.0,0,0.0010434879576271174,2.5440000020000006,0,0
+AIRPORT:RJSI,Iwate Hanamaki Airport,airport,JP,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:RJSK,Akita Airport,airport,JP,2,True,296.359000051,0.0,0,6.222123104371155e-05,0.03500000000000103,0,0
+AIRPORT:RJSN,Niigata Airport,airport,JP,7,True,296.359000051,0.0,0,8.652988403211476e-05,0.018000000000000682,0,0
+AIRPORT:RJSR,Odate Noshiro Airport,airport,JP,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:RJSS,Sendai Airport,airport,JP,8,True,296.359000051,0.0,0,6.244424620874126e-06,0.02799999999999958,0,0
+AIRPORT:RJSY,Shonai Airport,airport,JP,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:RJTO,Oshima Airport,airport,JP,11,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:RJTT,Tokyo Haneda International Airport,airport,JP,28,True,296.359000051,0.0,0,0.004566904550847457,14.066000002000001,0,0
+AIRPORT:RKJJ,Gwangju Airport,airport,KR,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:RKJK,Gunsan Airport / Gunsan Air Base,airport,KR,3,True,296.359000051,0.0,0,0.0003483496877787702,0.07699999999999996,0,0
+AIRPORT:RKJY,Yeosu Airport,airport,KR,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:RKNW,Wonju Airport / Hoengseong Air Base (K-38/K-46),airport,KR,6,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:RKNY,Yangyang International Airport,airport,KR,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:RKPK,Gimhae International Airport,airport,KR,3,True,296.359000051,0.0,0,0.00035504014272970494,0.03900000000000059,0,0
+AIRPORT:RKPS,Sacheon Airport / Sacheon Air Base,airport,KR,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:RKPU,Ulsan Airport,airport,KR,3,True,296.359000051,0.0,0,0.00016949152542372877,0.040000000000000036,0,0
+AIRPORT:RKSI,Incheon International Airport,airport,KR,13,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:RKSS,Seoul Gimpo International Airport,airport,KR,16,True,296.395000051,0.036000000000001364,0,0.0003376449598572696,0.06800000000000006,0,0
+AIRPORT:RKTH,Pohang Airport (G-815/K-3),airport,KR,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:RKTN,Daegu International Airport,airport,KR,5,True,296.359000051,0.0,0,0.0005508474576271228,0.057000000000000384,0,0
+AIRPORT:RKTU,Cheongju International Airport,airport,KR,22,True,296.359000051,0.0,0,0.0003938447814451397,0.0519999999999996,0,0
+AIRPORT:RPLB,Subic Bay International Airport / Naval Air Station Cubi Point,airport,PH,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:RPLC,Clark International Airport / Clark Air Base,airport,PH,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:RPLL,Ninoy Aquino International Airport,airport,PH,3,True,296.359000051,0.0,0,4.438001784121337e-05,0.0680000000000005,0,0
+AIRPORT:RPME,Bancasi Airport,airport,PH,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:RPMH,Camiguin Airport,airport,PH,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:RPMS,Surigao Airport,airport,PH,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:SAAR,Rosario Islas Malvinas International Airport,airport,AR,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:SABE,Aeroparque Jorge Newbery,airport,AR,2,True,296.359000051,0.0,0,2.029438001784086e-05,0.01699999999999946,0,0
+AIRPORT:SAEZ,Ezeiza International Airport - Ministro Pistarini,airport,AR,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:SAWG,Piloto Civil Norberto Fernández International Airport,airport,AR,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:SBAR,Aracaju - Santa Maria Airport,airport,BR,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:SBCF,Tancredo Neves International Airport,airport,BR,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:SBCJ,Carajás Airport,airport,BR,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:SBCP,Bartolomeu Lisandro Airport,airport,BR,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:SBGR,São Paulo/Guarulhos–Governor André Franco Montoro International Airport,airport,BR,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:SBGV,Coronel Altino Machado Airport,airport,BR,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:SBIL,Bahia - Jorge Amado Airport,airport,BR,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:SBJF,Francisco de Assis Airport,airport,BR,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:SBJP,Presidente Castro Pinto International Airport,airport,BR,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:SBMA,João Correa da Rocha Airport,airport,BR,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:SBMO,Zumbi dos Palmares International Airport,airport,BR,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:SBRF,Recife/Guararapes - Gilberto Freyre International Airport,airport,BR,1,True,296.359000051,0.0,0,6.155218554861727e-05,0.09299999999999997,0,0
+AIRPORT:SBSJ,Professor Urbano Ernesto Stumpf Airport,airport,BR,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:SBSP,Congonhas–Deputado Freitas Nobre Airport,airport,BR,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:SBSV,Deputado Luiz Eduardo Magalhães International Airport,airport,BR,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:SBVT,Eurico de Aguiar Salles International Airport,airport,BR,1,True,296.359000051,0.0,0,0.0006030330062444248,0.1479999999999997,0,0
+AIRPORT:SBZM,Presidente Itamar Franco Airport,airport,BR,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:SCCF,El Loa Airport,airport,CL,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:SCCI,President Carlos Ibáñez International Airport,airport,CL,1,True,296.359000051,0.0,0,0.000643844781445138,0.16999999999999993,0,0
+AIRPORT:SCES,Ricardo García Posada Airport,airport,CL,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:SCFA,Andrés Sabella Gálvez International Airport,airport,CL,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:SCNT,Lieutenant Julio Gallardo Airport,airport,CL,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:SPHO,Air Force Colonel Alfredo Mendivil Duarte Airport,airport,PE,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:SPIM,Jorge Chávez International Airport,airport,PE,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:SPJL,Inca Manco Capac International Airport,airport,PE,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:SPTU,Padre Aldamiz International Airport,airport,PE,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:SPZA,Maria Reiche Neuman Airport,airport,PE,1,True,296.359000051,0.0,0,7.136485280998718e-06,0.008000000000000007,0,0
+AIRPORT:SPZO,Alejandro Velasco Astete International Airport,airport,PE,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:SUMU,Carrasco General Cesáreo L. Berisso International Airport,airport,UY,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:SWGN,Araguaína Airport,airport,BR,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:UADD,Taraz International Airport,airport,KZ,2,True,296.359000051,0.0,0,0.0001913470115967899,0.14500000000000046,0,0
+AIRPORT:UAII,Shymkent International Airport,airport,KZ,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:ULMM,Emperor Nicholas II Murmansk Airport,airport,RU,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:UMGG,Gomel Airport,airport,BY,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:UMMS,Minsk National Airport,airport,BY,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:UMOO,Mogilev Airport,airport,BY,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:UOHH,Khatanga Airport,airport,RU,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:UOII,Igarka Airport,airport,RU,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:UOOO,Alykel International Airport,airport,RU,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:USII,Izhevsk Airport,airport,RU,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:USPP,Perm International Airport,airport,RU,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:USSS,Koltsovo Airport,airport,RU,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:UTFN,Namangan International Airport,airport,UZ,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:VA1G,"Rewa Airport, Chorhata, REWA",airport,IN,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:VABB,Chhatrapati Shivaji Maharaj International Airport,airport,IN,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:VABJ,Bhuj Airport,airport,IN,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:VABO,Vadodara International Airport,airport,IN,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:VABV,Bhavnagar Airport,airport,IN,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:VAJM,Jamnagar Airport,airport,IN,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:VAKE,Kandla Airport,airport,IN,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:VAOZ,Nashik International Airport,airport,IN,1,True,296.359000051,0.0,0,1.1373773416592363e-05,0.051000000000000156,0,0
+AIRPORT:VAPO,Pune International Airport,airport,IN,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:VASD,Shirdi International Airport,airport,IN,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:VASU,Surat International Airport,airport,IN,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:VEBN,Lal Bahadur Shastri International Airport,airport,IN,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:VECC,Netaji Subhash Chandra Bose International Airport,airport,IN,3,True,296.359000051,0.0,0,5.151650312221228e-05,0.0779999999999994,0,0
+AIRPORT:VEDG,Kazi Nazrul Islam Airport,airport,IN,3,True,296.359000051,0.0,0,2.899197145405905e-05,0.13000000000000078,0,0
+AIRPORT:VGJR,Jessore Airport,airport,BD,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:VGRJ,Shah Makhdum Airport,airport,BD,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:VHHH,Hong Kong International Airport,airport,HK,15,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:VMMC,Macau International Airport,airport,MO,10,True,296.359000051,0.0,0,6.60124888492428e-05,0.020000000000000462,0,0
+AIRPORT:VOCB,Coimbatore International Airport,airport,IN,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:VOCI,Cochin International Airport,airport,IN,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:VOCL,Calicut International Airport,airport,IN,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:VOCP,Kadapa Airport,airport,IN,2,True,296.359000051,0.0,0,3.3452274754682606e-06,0.01499999999999968,0,0
+AIRPORT:VOMM,Chennai International Airport,airport,IN,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:VOPC,Pondicherry Airport,airport,IN,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:VOTP,Tirupati International Airport,airport,IN,5,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:VTBD,Don Mueang International Airport,airport,TH,6,True,296.359000051,0.0,0,8.117752007136463e-05,0.027000000000000135,0,0
+AIRPORT:VTBO,Trat Airport,airport,TH,2,True,296.359000051,0.0,0,0.0005082515611061544,0.13900000000000023,0,0
+AIRPORT:VTBS,Suvarnabhumi Airport,airport,TH,8,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:VTBU,U-Tapao–Rayong–Pattaya International Airport,airport,TH,7,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:VTCC,Chiang Mai International Airport,airport,TH,1,True,296.359000051,0.0,0,6.690454950936917e-07,0.0030000000000001137,0,0
+AIRPORT:VTCL,Lampang Airport,airport,TH,1,True,296.359000051,0.0,0,2.2301516503109853e-07,0.0009999999999994458,0,0
+AIRPORT:VTPH,Hua Hin Airport,airport,TH,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:VTPO,Sukhothai Airport,airport,TH,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:VVCI,Cat Bi International Airport,airport,VN,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:VVNB,Noi Bai International Airport,airport,VN,2,True,296.359000051,0.0,0,0.0006132917038358569,0.07500000000000018,0,0
+AIRPORT:VVVD,Van Don International Airport,airport,VN,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:WAFB,Toraja Airport,airport,ID,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:WAFF,Mutiara - SIS Al-Jufrie Airport,airport,ID,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:WAWD,Matahora Airport,airport,ID,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:WAWP,Sangia Nibandera Airport,airport,ID,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:WIBD,Pinang Kampai Airport,airport,ID,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:WICC,Husein Sastranegara International Airport,airport,ID,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:WIDD,Hang Nadim International Airport,airport,ID,9,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:WIHH,Halim Perdanakusuma International Airport,airport,ID,1,True,296.359000051,0.0,0,0.00011418376449598524,0.027000000000000135,0,0
+AIRPORT:WIII,Soekarno-Hatta International Airport,airport,ID,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:WMKA,Sultan Abdul Halim Airport,airport,MY,6,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:WMKI,Sultan Azlan Shah Airport,airport,MY,6,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:WMKJ,Senai International Airport,airport,MY,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:WMKK,Kuala Lumpur International Airport,airport,MY,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:WMKM,Malacca International Airport,airport,MY,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:WMKP,Penang International Airport,airport,MY,6,True,296.359000051,0.0,0,0.0006810883140053552,0.09299999999999997,0,0
+AIRPORT:WMSA,Sultan Abdul Aziz Shah International Airport,airport,MY,3,True,296.359000051,0.0,0,0.00014919714540588633,0.028999999999999915,0,0
+AIRPORT:WSSL,Seletar Airport,airport,SG,11,True,296.359000051,0.0,0,2.9661016949151554e-05,0.0030000000000001137,0,0
+AIRPORT:WSSS,Singapore Changi Airport,airport,SG,11,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:YABA,Albany Airport,airport,AU,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:YBMK,Mackay Airport,airport,AU,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:YBPN,Proserpine Whitsunday Coast Airport,airport,AU,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:YCBP,Coober Pedy Airport,airport,AU,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:YGEL,Geraldton Airport,airport,AU,6,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:YGTE,Groote Eylandt Airport,airport,AU,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:YMOG,Mount Magnet Airport,airport,AU,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:YMRB,Moranbah Airport,airport,AU,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:YNWN,Newman Airport,airport,AU,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:YPAG,Port Augusta Airport,airport,AU,1,True,296.359000051,0.0,0,5.017841213202589e-05,0.02600000000000069,0,0
+AIRPORT:YPBO,Paraburdoo Airport,airport,AU,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:YPGV,Gove Airport,airport,AU,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:YPKA,Karratha Airport,airport,AU,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:YPPD,Port Hedland International Airport,airport,AU,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:YPPH,Perth International Airport,airport,AU,5,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:YSHK,Shark Bay Airport,airport,AU,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:YTNK,Tennant Creek Airport,airport,AU,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:YWHA,Whyalla Airport,airport,AU,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:ZBDS,Ordos Ejin Horo International Airport,airport,CN,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:ZBSG,Shuozhou Zirun Airport,airport,CN,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:ZGBH,Beihai Fucheng Airport,airport,CN,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:ZGFS,Foshan Shadi Airport,airport,CN,13,True,296.359000051,0.0,0,0.0002718554861730575,0.03300000000000036,0,0
+AIRPORT:ZGGG,Guangzhou Baiyun International Airport,airport,CN,13,True,296.359000051,0.0,0,3.345227475468379e-05,0.01100000000000012,0,0
+AIRPORT:ZGHZ,Huizhou Pingtan Airport,airport,CN,5,True,296.359000051,0.0,0,1.9402319357716465e-05,0.008000000000000007,0,0
+AIRPORT:ZGSD,Zhuhai Jinwan Airport,airport,CN,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:ZGSZ,Shenzhen Bao'an International Airport,airport,CN,25,True,298.91300005299996,2.5540000019999525,0,0.002090767173505794,2.538000002,0,0
+AIRPORT:ZGYL,Yulin Fumian Airport,airport,CN,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:ZGZJ,Zhanjiang Wuchuan International Airport,airport,CN,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:ZHEC,Ezhou Huahu International Airport,airport,CN,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:ZHHH,Wuhan Tianhe International Airport,airport,CN,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:ZHJZ,Jingzhou Shashi Airport,airport,CN,2,True,296.359000051,0.0,0,0.0006572256913470114,0.08900000000000041,0,0
+AIRPORT:ZLYL,Yulin Yuyang Airport,airport,CN,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:ZSAM,Xiamen Gaoqi International Airport,airport,CN,4,True,296.36300005100003,0.004000000000019099,0,0.00020227475468331926,0.038000000000000256,0,0
+AIRPORT:ZSAQ,Anqing Tianzhushan Airport / Anqing North Air Base,airport,CN,5,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:ZSCG,Changzhou Benniu International Airport,airport,CN,7,True,296.359000051,0.0,0,8.028545941123904e-06,0.03599999999999959,0,0
+AIRPORT:ZSDY,Dongying Shengli Airport,airport,CN,2,True,296.359000051,0.0,0,1.4719000892060821e-05,0.028999999999999915,0,0
+AIRPORT:ZSHC,Hangzhou Xiaoshan International Airport,airport,CN,6,True,296.359000051,0.0,0,0.00011775200713648192,0.04899999999999993,0,0
+AIRPORT:ZSHZ,Heze Mudan Airport,airport,CN,4,True,296.359000051,0.0,0,0.0001674843889384477,0.07900000000000063,0,0
+AIRPORT:ZSJG,Jining Da'an Airport,airport,CN,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:ZSJN,Jinan Yaoqiang International Airport,airport,CN,4,True,296.359000051,0.0,0,0.00020495093666369265,0.040000000000000924,0,0
+AIRPORT:ZSNB,Ningbo Lishe International Airport,airport,CN,1,True,296.359000051,0.0,0,2.1409455842997343e-05,0.04800000000000004,0,0
+AIRPORT:ZSNJ,Nanjing Lukou International Airport,airport,CN,3,True,296.359000051,0.0,0,0.00029571810883139945,0.05200000000000049,0,0
+AIRPORT:ZSNT,Nantong Xingdong International Airport,airport,CN,14,True,296.359000051,0.0,0,0.0002595896520963437,0.05600000000000005,0,0
+AIRPORT:ZSOF,Hefei Xinqiao International Airport,airport,CN,5,True,296.359000051,0.0,0,0.0010084745762711858,0.10499999999999954,0,0
+AIRPORT:ZSPD,Shanghai Pudong International Airport,airport,CN,8,True,296.359000051,0.0,0,0.00013157894736842737,0.014000000000001123,0,0
+AIRPORT:ZSQD,Qingdao Jiaodong International Airport,airport,CN,3,True,296.359000051,0.0,0,5.463871543265043e-05,0.020000000000000462,0,0
+AIRPORT:ZSQZ,Quanzhou Jinjiang International Airport,airport,CN,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:ZSSS,Shanghai Hongqiao International Airport,airport,CN,21,True,296.393000051,0.033999999999991815,0,0.00012689562890276894,0.021000000000000796,0,0
+AIRPORT:ZSWA,Wuhu Xuanzhou Airport,airport,CN,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:ZSWF,Weifang Nanyuan Airport,airport,CN,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:ZSWX,Sunan Shuofang International Airport,airport,CN,22,True,296.359000051,0.0,0,0.0011619090098126653,0.07399999999999984,0,0
+AIRPORT:ZSYT,Yantai Penglai International Airport,airport,CN,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:ZSYW,Yiwu Airport,airport,CN,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:ZSZS,Zhoushan Putuoshan International Airport,airport,CN,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:ZUCK,Chongqing Jiangbei International Airport,airport,CN,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:ZUDA,Dazhou Jinya Airport,airport,CN,2,True,296.359000051,0.0,0,0.004484388938447816,0.7270000000000012,0,0
+AIRPORT:ZULZ,Luzhou Yunlong Airport,airport,CN,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:ZUQJ,Qianjiang Wulingshan Airport,airport,CN,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:ZUWL,Chongqing Xiannüshan Airport,airport,CN,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:ZUYB,Yibin Wuliangye Airport,airport,CN,2,True,296.359000051,0.0,0,0.0001295718108831431,0.023000000000000576,0,0
+AIRPORT:ZYCC,Changchun Longjia International Airport,airport,CN,1,True,296.359000051,0.0,0,0.0004944246208742184,0.12299999999999933,0,0
+AIRPORT:ZYHB,Harbin Taiping International Airport,airport,CN,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+AIRPORT:ZYSQ,Songyuan Chaganhu Airport,airport,CN,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:12490,BELEM,seaport,BR,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:12491,VILA DO CONDE,seaport,BR,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:12500,CAMETA,seaport,BR,2,True,296.359000051,0.0,0,0.0011677074041034792,0.6660000000000039,0,0
+PORT:12730,RECIFE,seaport,BR,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:12740,PORTO DE SUAPE,seaport,BR,1,True,296.359000051,0.0,0,1.3826940231935238e-05,0.030999999999998806,0,0
+PORT:12750,PORTO DE MACEIO,seaport,BR,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:12770,PORT DE SALVADOR,seaport,BR,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:12772,ARATU,seaport,BR,1,True,296.359000051,0.0,0,2.80999107939303e-05,0.014000000000010004,0,0
+PORT:12775,MADRE DE DEUS,seaport,BR,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:12820,PORTOCEL,seaport,BR,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:12850,VITORIA,seaport,BR,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:12855,TUBARAO,seaport,BR,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:12935,GUAIBA ISLAND TERMINAL,seaport,BR,1,True,296.359000051,0.0,0,4.5049063336306464e-05,0.20199999999999818,0,0
+PORT:12940,ANGRA DOS REIS,seaport,BR,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:12950,GEBIG,seaport,BR,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:12960,SAO SEBASTIAO,seaport,BR,2,True,296.359000051,0.0,0,0.00025780553077609647,0.1180000000000021,0,0
+PORT:12970,SANTOS,seaport,BR,2,True,296.359000051,0.0,0,0.000359723461195358,0.277000000000001,0,0
+PORT:13690,PUERTO IBICUY,seaport,AR,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:13700,ZARATE,seaport,AR,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:13710,CAMPANA,seaport,AR,2,True,296.359000051,0.0,0,6.0214094558429876e-05,0.13500000000000156,0,0
+PORT:13760,BUENOS AIRES,seaport,AR,1,True,296.359000051,0.0,0,6.244424620874721e-06,0.014000000000002899,0,0
+PORT:14100,RADA PUNTA ARENAS,seaport,CL,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:14110,BAHIA AGUA FRESCA,seaport,CL,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:14130,PORT SAN JUAN DE LA JUAN,seaport,CL,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:14660,ANTOFAGASTA,seaport,CL,1,True,296.359000051,0.0,0,9.143621766280982e-06,0.04100000000000392,0,0
+PORT:14670,MEJILLONES,seaport,CL,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:14720,TOCOPILLA,seaport,CL,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:14800,RADA DE ARICA,seaport,CL,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:14840,PUERTO ILO,seaport,PE,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:14860,BAHIA DE MATARANI,seaport,PE,1,True,296.359000051,0.0,0,0.0002562444246208756,0.3830000000000098,0,0
+PORT:14895,BAHIA SAN NICOLAS,seaport,PE,1,True,296.359000051,0.0,0,0.00013960749330954532,0.6260000000000012,0,0
+PORT:14940,CONCHAN OIL TERMINAL,seaport,PE,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:14950,PUERTO DEL CALLAO,seaport,PE,1,True,296.359000051,0.0,0,0.00027899197145405676,0.07899999999999352,0,0
+PORT:15765,LAZARO CARDENAS,seaport,MX,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:15770,MANZANILLO,seaport,MX,2,True,296.359000051,0.0,0,1.6503122212310006e-05,0.07399999999999807,0,0
+PORT:15790,PUERTO VALLARTA,seaport,MX,2,True,296.359000051,0.0,0,0.0019101248884924233,1.071000000000005,0,0
+PORT:15990,ENSENADA,seaport,MX,12,True,296.359000051,0.0,0,0.00029638715432650704,0.04600000000000648,0,0
+PORT:15995,ROSARITO,seaport,MX,11,True,296.359000051,0.0,0,3.166815343443263e-05,0.07099999999999795,0,0
+PORT:16010,SAN DIEGO,seaport,US,11,True,296.359000051,0.0,0,0.0004527207850133772,0.18299999999999983,0,0
+PORT:16060,NEWPORT BEACH,seaport,US,9,True,296.359000051,0.0,0,0.00029950936663694476,0.027000000000001023,0,0
+PORT:16070,LONG BEACH,seaport,US,9,True,296.359000051,0.0,0,9.366636931311685e-06,0.0030000000000001137,0,0
+PORT:16080,LOS ANGELES,seaport,US,5,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:16110,EL SEGUNDO,seaport,US,4,True,296.359000051,0.0,0,0.0006699375557537931,0.0940000000000012,0,0
+PORT:16120,PORT HUENEME,seaport,US,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:16140,VENTURA,seaport,US,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:16260,MOSS LANDING,seaport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:16270,SANTA CRUZ,seaport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:16280,DAVENPORT,seaport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:16290,PRINCETOWN,seaport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:16320,REDWOOD CITY,seaport,US,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:16330,ALAMEDA,seaport,US,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:16340,OAKLAND,seaport,US,2,True,296.359000051,0.0,0,0.0006204281891168647,0.03100000000000591,0,0
+PORT:16810,WALDPORT,seaport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:16820,NEWPORT,seaport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:16830,TOLEDO,seaport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:16940,PORTLAND,seaport,US,2,True,296.359000051,0.0,0,2.007136485280679e-05,0.010000000000001563,0,0
+PORT:16950,VANCOUVER,seaport,US,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:16960,CAMAS,seaport,US,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:16970,WASHOUGAL,seaport,US,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:16980,THE DALLES,seaport,US,7,True,296.359000051,0.0,0,0.007135816235504018,0.6660000000000004,0,0
+PORT:17780,MUKILTEO,seaport,US,2,True,296.359000051,0.0,0,8.920606601275633e-07,0.003000000000007219,0,0
+PORT:17790,EVERETT,seaport,US,5,True,296.359000051,0.0,0,0.0021799732386262277,8.659000001999999,0,0
+PORT:18050,BELLINGHAM,seaport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:18130,PORT COQUITLAM,seaport,CA,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:18140,MISSION CITY,seaport,CA,2,True,296.359000051,0.0,0,0.00028367528991972527,0.02400000000000091,0,0
+PORT:18210,SQUAMISH,seaport,CA,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:2200,PORT DE BECANCOUR,seaport,CA,1,True,296.359000051,0.0,0,1.1150758251535118e-06,0.0009999999999976694,0,0
+PORT:2210,TROIS RIVIERES,seaport,CA,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:2220,SOREL,seaport,CA,1,True,296.359000051,0.0,0,2.943800178412085e-05,0.06599999999999895,0,0
+PORT:2235,MONTREAL,seaport,CA,2,True,296.359000051,0.0,0,6.891168599464708e-05,0.09100000000000108,0,0
+PORT:2300,VAUDREUIL,seaport,CA,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:2550,BEAUHARNOIS,seaport,CA,3,True,296.359000051,0.0,0,1.4272970561998229e-05,0.06400000000000006,0,0
+PORT:2560,COTEAU LANDING,seaport,CA,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:2590,ST ANICET,seaport,CA,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:2680,LOWER LAKES TERMINAL,seaport,CA,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:2700,BROCKVILLE,seaport,CA,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:27330,SANDVIK,seaport,SE,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:27400,TORNIO,seaport,FI,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:27410,KEMI,seaport,FI,1,True,296.359000051,0.0,0,1.7841213202503728e-06,0.0020000000000024443,0,0
+PORT:2770,OGDENSBURG,seaport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:27850,TOLKKINEN,seaport,FI,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:28190,HELSINKI,seaport,FI,1,True,296.359000051,0.0,0,0.00025646743978590514,0.08900000000000574,0,0
+PORT:28210,PORVOO,seaport,FI,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:28610,RIGA,seaport,LV,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:28660,KLAIPEDA,seaport,LT,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:28690,KALININGRAD,seaport,RU,1,True,296.359000051,0.0,0,2.520071364852879e-05,0.05700000000000216,0,0
+PORT:28750,POLICE,seaport,PL,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:28820,SWINOUJSCIE,seaport,PL,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:28823,SZCZECIN,seaport,PL,4,True,296.359000051,0.0,0,4.148082069581206e-05,0.015000000000000568,0,0
+PORT:28890,LUBECK,seaport,DE,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:2990,PORT WHITBY,seaport,CA,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:3000,TORONTO,seaport,CA,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:3010,PORT CREDIT,seaport,CA,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:3030,BRONTE,seaport,CA,3,True,296.359000051,0.0,0,5.352363960749534e-06,0.006000000000000227,0,0
+PORT:3050,HAMILTON,seaport,CA,4,True,296.359000051,0.0,0,4.281891168599231e-05,0.016000000000005343,0,0
+PORT:30710,BRUNSBUTTEL ELBAHAFEN,seaport,DE,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:30720,BRUNSBUTTEL CANAL TERMINALS,seaport,DE,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:30740,NEUHAUS,seaport,DE,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:30760,GLUCKSTADT,seaport,DE,2,True,296.359000051,0.0,0,1.5165031222125e-05,0.014000000000002899,0,0
+PORT:30780,HAMBURG,seaport,DE,5,True,296.359000051,0.0,0,0.0007968331846565567,1.1140000000000008,0,0
+PORT:30785,BUTZFLETH,seaport,DE,4,True,296.359000051,0.0,0,1.4495985727028535e-05,0.013000000000001677,0,0
+PORT:30870,OLDENBURG,seaport,DE,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:3090,WELLAND,seaport,CA,2,True,296.359000051,0.0,0,0.00034165923282782876,0.07000000000000739,0,0
+PORT:30900,BREMEN,seaport,DE,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:3092,THOROLD,seaport,CA,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:30950,EMDEN,seaport,DE,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:30970,PAPENBURG,seaport,DE,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:30985,EEMSHAVEN,seaport,NL,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:30990,DELFZIJL,seaport,NL,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:3110,QUEENSTON,seaport,CA,1,True,296.359000051,0.0,0,1.2488849241749045e-05,0.008000000000002672,0,0
+PORT:31150,DORDRECHT,seaport,NL,5,True,296.359000051,0.0,0,0.002053969670383586,8.564000001999998,0,0
+PORT:31215,HANSWEERT,seaport,NL,3,True,296.359000051,0.0,0,0.0007500000000000019,0.1910000000000025,0,0
+PORT:31250,ANTWERPEN,seaport,BE,7,True,296.359000051,0.0,0,0.00012823371989296206,0.05700000000000216,0,0
+PORT:31260,BRUXELLES,seaport,BE,9,True,296.359000051,0.0,0,0.0007749776984834975,1.0920000000000059,0,0
+PORT:31270,GHENT,seaport,BE,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:3130,CHAUMONT,seaport,US,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:31430,TILBURY,seaport,GB,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:31470,LONDON,seaport,GB,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:3150,SACKETS HARBOR,seaport,US,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:31600,WISBECH,seaport,GB,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:31640,GRIMSBY,seaport,GB,1,True,296.359000051,0.0,0,2.809991079393188e-05,0.03200000000000358,0,0
+PORT:31650,IMMINGHAM,seaport,GB,2,True,296.359000051,0.0,0,2.564674397859178e-05,0.005000000000009663,0,0
+PORT:31660,KINGSTON UPON HULL,seaport,GB,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:31668,NEW HOLLAND,seaport,GB,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:3170,OSWEGO,seaport,US,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:31720,TEESPORT,seaport,GB,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:31740,HARTLEPOOL,seaport,GB,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:31750,SEAHAM,seaport,GB,1,True,296.359000051,0.0,0,1.2711864406777765e-05,0.028999999999999915,0,0
+PORT:31895,BIRD PORT,seaport,GB,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:3190,SODUS BAY,seaport,US,2,True,296.359000051,0.0,0,9.63425512934916e-05,0.012000000000000455,0,0
+PORT:3200,ROCHESTER,seaport,US,2,True,296.359000051,0.0,0,1.60570918822486e-05,0.036000000000001364,0,0
+PORT:3250,PORT COLBORNE,seaport,CA,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:3260,PORT MAITLAND,seaport,CA,4,True,296.359000051,0.0,0,0.0019513826944692239,8.560000002000002,0,0
+PORT:3270,PORT DOVER,seaport,CA,6,True,296.359000051,0.0,0,0.0005619982158786836,1.0719999999999992,0,0
+PORT:34110,LIMERICK,seaport,IE,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:34130,FOYNES,seaport,IE,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:34150,TARBERT,seaport,IE,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:3420,TONAWANDA,seaport,US,1,True,296.359000051,0.0,0,1.6503122212310402e-05,0.07399999999999984,0,0
+PORT:34648,GARLSTON,seaport,GB,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:34690,LIVERPOOL,seaport,GB,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:34700,MANCHESTER,seaport,GB,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:34970,NEATH,seaport,GB,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:34980,PORT TALBOT,seaport,GB,1,True,296.359000051,0.0,0,3.568242640498369e-06,0.004000000000001336,0,0
+PORT:34990,BARRY,seaport,GB,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:35010,CARDIFF,seaport,GB,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:35015,NEWPORT,seaport,GB,3,True,296.359000051,0.0,0,1.5611061552204627e-06,0.0020000000000095497,0,0
+PORT:3560,TOLEDO,seaport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:3570,MONROE,seaport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:35790,SAINT-VALERY-SUR-SOMME,seaport,FR,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:3580,TRENTON,seaport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:35800,LE TREPORT,seaport,FR,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:35810,DIEPPE,seaport,FR,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:35850,PORT OF ROUEN,seaport,FR,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:3730,GODERICH,seaport,CA,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:37350,BERMEO,seaport,ES,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:37400,PUERTO DE BILBAO,seaport,ES,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:37470,SANTANDER,seaport,ES,1,True,296.359000051,0.0,0,0.00029460303300623923,0.14700000000000557,0,0
+PORT:3750,PORT ELGIN,seaport,CA,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:38495,BURRIANA,seaport,ES,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:38500,EL GRAO,seaport,ES,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:38540,TARRAGONA,seaport,ES,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:38770,PORT SAINT LOUIS DU RHONE,seaport,FR,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:38775,FOS,seaport,FR,4,True,296.359000051,0.0,0,2.007136485281075e-06,0.0030000000000001137,0,0
+PORT:38780,PORT-DE-BOUC,seaport,FR,4,True,296.359000051,0.0,0,1.5611061552165012e-06,0.0010000000000012221,0,0
+PORT:38810,MARSEILLE,seaport,FR,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:39420,RADA DI VADO,seaport,IT,8,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:39440,SAVONA,seaport,IT,10,True,296.359000051,0.0,0,2.1855486173061126e-05,0.05600000000000449,0,0
+PORT:39470,GENOVA,seaport,IT,9,True,296.359000051,0.0,0,0.005055976806422834,4.795999999999999,0,0
+PORT:40745,PORTO DI CHIOGGIA,seaport,IT,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:40750,PORTO DI MALAMOCCO,seaport,IT,3,True,296.359000051,0.0,0,3.501338090990584e-05,0.009000000000007446,0,0
+PORT:40760,PORTO DI LIDO-VENEZIA,seaport,IT,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:40790,MONFALCONE,seaport,IT,10,True,296.359000051,0.0,0,0.00013157894736842024,0.018000000000007788,0,0
+PORT:40820,TRIESTE,seaport,IT,11,True,296.359000051,0.0,0,8.0285459411243e-06,0.0030000000000001137,0,0
+PORT:40830,MUGGIA,seaport,IT,8,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:41030,BAKAR,seaport,HR,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:41045,OMISALJ,seaport,HR,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:41090,SENJ,seaport,HR,2,True,296.359000051,0.0,0,6.021409455843225e-06,0.0030000000000001137,0,0
+PORT:41590,RISAN,seaport,ME,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:41610,KOTOR,seaport,ME,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:41620,TIVAT,seaport,ME,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:4370,HARBOR BEACH,seaport,US,1,True,296.359000051,0.0,0,0.00036685994647635674,0.04600000000000648,0,0
+PORT:4400,BAY CITY,seaport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:4410,SAGINAW,seaport,US,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:4420,ALABASTER,seaport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:45040,SAYDA,seaport,LB,3,True,296.359000051,0.0,0,2.185548617305954e-05,0.03300000000000125,0,0
+PORT:45080,HAIFA,seaport,IL,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:45084,HADERA,seaport,IL,5,True,296.359000051,0.0,0,1.7841213202495804e-06,0.0030000000000001137,0,0
+PORT:45100,ASHDOD,seaport,IL,4,True,296.359000051,0.0,0,6.690454950936125e-06,0.015000000000000568,0,0
+PORT:45110,ASHQELON,seaport,IL,4,True,296.359000051,0.0,0,1.0035682426405376e-05,0.0010000000000047748,0,0
+PORT:45140,BUR SAID (PORT SAID),seaport,EG,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:45151,DAMIETTA,seaport,EG,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:45163,EL MAADIYA,seaport,EG,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:45165,AL ISKANDARIYH (ALEXANDRIA),seaport,EG,1,True,296.359000051,0.0,0,3.412132024977669e-05,0.017000000000003013,0,0
+PORT:45172,SIDI KERIR (KURAYR),seaport,EG,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:45797,SAFI,seaport,MA,1,True,296.359000051,0.0,0,3.345227475468379e-05,0.010000000000005116,0,0
+PORT:45800,ESSAOUIRA,seaport,MA,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:45802,AGADIR,seaport,MA,1,True,296.359000051,0.0,0,7.827832292596193e-05,0.17600000000000193,0,0
+PORT:46570,PORTO AMBOIM,seaport,AO,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:46580,SUMBE,seaport,AO,4,True,296.359000051,0.0,0,4.638715432648909e-05,0.008000000000009777,0,0
+PORT:46590,LOBITO,seaport,AO,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:46830,EAST LONDON,seaport,ZA,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:46850,DURBAN,seaport,ZA,2,True,296.359000051,0.0,0,0.0007502230151650322,0.3060000000000116,0,0
+PORT:46855,RICHARDS BAY,seaport,ZA,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:46870,MAPUTO,seaport,MZ,1,True,296.359000051,0.0,0,0.0008887154326494137,0.27300000000000324,0,0
+PORT:46890,BEIRA,seaport,MZ,2,True,296.359000051,0.0,0,0.009476806422836758,5.420999999999999,0,0
+PORT:46935,NACALA,seaport,MZ,2,True,296.359000051,0.0,0,3.0553077609277536e-05,0.13700000000000045,0,0
+PORT:46940,PEMBA,seaport,MZ,2,True,296.359000051,0.0,0,6.4674397859078e-06,0.029000000000010573,0,0
+PORT:46950,IBO,seaport,MZ,1,True,296.359000051,0.0,0,0.00041280107047280226,0.35600000000000875,0,0
+PORT:4770,BUFFINGTON,seaport,US,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:47960,NUWEIBA EL MUZEIMA,seaport,EG,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:4800,CHICAGO,seaport,US,7,True,296.359000051,0.0,0,2.1409455842987043e-05,0.026000000000003354,0,0
+PORT:48050,EL ISMAILIYA,seaport,EG,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:48076,ELAT,seaport,IL,2,True,296.359000051,0.0,0,0.00032805530776092775,0.7360000000000007,0,0
+PORT:48090,AL AQABAH,seaport,JO,1,True,296.359000051,0.0,0,1.3380909901873835e-06,0.0030000000000001137,0,0
+PORT:4810,WILMETTE,seaport,US,7,True,296.359000051,0.0,0,1.5611061552172936e-06,0.0010000000000012221,0,0
+PORT:48198,NISHTUN,seaport,YE,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:4820,GREAT LAKES,seaport,US,3,True,296.359000051,0.0,0,0.00011752899197145587,0.1460000000000079,0,0
+PORT:48202,ASH SHIHR OIL TERMINAL,seaport,YE,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:48230,MINA RAYSUT,seaport,OM,1,True,296.359000051,0.0,0,3.9250669045495524e-05,0.08800000000000097,0,0
+PORT:48310,AL MANAMAH,seaport,BH,1,True,296.359000051,0.0,0,0.001004237288135598,0.0870000000000033,0,0
+PORT:48335,DAMMAM,seaport,SA,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:48338,AL JUBAYL,seaport,SA,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:48340,RAS  TANNURAH,seaport,SA,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:48341,RAS AL GHAR,seaport,SA,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:48343,JU AYMAH OIL TERMINAL,seaport,SA,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:48590,GWADAR,seaport,PK,1,True,296.359000051,0.0,0,0.0008157894736842204,0.3330000000000126,0,0
+PORT:48600,KARACHI,seaport,PK,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:48605,MUHAMAMAD BIN QASIM,seaport,PK,2,True,296.359000051,0.0,0,1.6949152542360318e-05,0.003999999999997783,0,0
+PORT:48615,VADINAR TERMINAL,seaport,IN,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:48617,MUNDRA,seaport,IN,1,True,296.359000051,0.0,0,4.214986619090179e-05,0.021000000000000796,0,0
+PORT:48620,MANDVI,seaport,IN,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:48674,DAHEJ,seaport,IN,1,True,296.359000051,0.0,0,2.2301516503122528e-05,0.10000000000000142,0,0
+PORT:48760,BHAVNAGAR,seaport,IN,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:48770,MAGDALLA,seaport,IN,2,True,296.359000051,0.0,0,8.07314897413044e-05,0.045999999999999375,0,0
+PORT:48840,MUMBAI (BOMBAY),seaport,IN,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:48845,JAWAHARLAL NEHRU PORT (NHAVA SHIVA),seaport,IN,2,True,296.359000051,0.0,0,3.0330062444253167e-05,0.007999999999995566,0,0
+PORT:48900,RATNAGIRI,seaport,IN,1,True,296.359000051,0.0,0,0.0008824710080285462,0.49500000000001165,0,0
+PORT:49110,BEYPORE,seaport,IN,2,True,296.359000051,0.0,0,0.0019306422836752907,1.9520000000000053,0,0
+PORT:49130,KOCHI (COCHIN),seaport,IN,1,True,296.359000051,0.0,0,2.832292595896417e-05,0.12699999999999534,0,0
+PORT:49160,QUILON (KOLLAM),seaport,IN,1,True,296.359000051,0.0,0,0.0007158786797502248,0.402000000000001,0,0
+PORT:49430,PONDICHERRY,seaport,IN,5,True,296.359000051,0.0,0,0.0002535682426404957,0.7699999999999996,0,0
+PORT:49450,CHENNAI (MADRAS),seaport,IN,4,True,296.359000051,0.0,0,2.854594112399804e-05,0.016000000000005343,0,0
+PORT:49454,KAMARAJAR PORT,seaport,IN,4,True,296.359000051,0.0,0,4.281891168599627e-05,0.01300000000000523,0,0
+PORT:49535,PARADIP,seaport,IN,1,True,296.359000051,0.0,0,0.000345896520963422,0.17300000000000182,0,0
+PORT:49555,HALDIA PORT,seaport,IN,4,True,296.359000051,0.0,0,3.2560214094564946e-05,0.07300000000001461,0,0
+PORT:49560,CALCUTTA,seaport,IN,4,True,296.359000051,0.0,0,0.00014116859946475944,0.016000000000005343,0,0
+PORT:49580,MONGLA,seaport,BD,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:49640,BASSEIN,seaport,MM,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:49650,RANGOON,seaport,MM,1,True,296.359000051,0.0,0,2.1409455842998135e-05,0.04800000000000182,0,0
+PORT:49660,MOULMEIN HARBOR,seaport,MM,1,True,296.359000051,0.0,0,8.251561106155241e-05,0.18500000000000227,0,0
+PORT:49830,PELABUHAN BASS,seaport,MY,5,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:49850,PULAU PINANG,seaport,MY,6,True,296.359000051,0.0,0,0.00034322033898306426,0.06500000000000483,0,0
+PORT:49890,LUMUT,seaport,MY,5,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:49910,TELUK ANSON,seaport,MY,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:49930,PORT KLANG,seaport,MY,3,True,296.359000051,0.0,0,6.31132917038409e-05,0.04800000000001603,0,0
+PORT:49960,PORT DICKSON,seaport,MY,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:49962,PELABUHAN SUNGAI UDANG,seaport,MY,4,True,296.359000051,0.0,0,3.657448706512314e-05,0.05500000000000327,0,0
+PORT:49970,MELAKA,seaport,MY,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:49980,MUAR,seaport,MY,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:49982,JOHOR,seaport,MY,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:49995,SERANGOON HARBOR,seaport,SG,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:50000,KEPPEL - (EAST SINGAPORE),seaport,SG,8,True,296.359000051,0.0,0,7.627118644067887e-05,0.009000000000000341,0,0
+PORT:50010,PULAU BUKOM,seaport,SG,6,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:50015,PULAU SEBAROK,seaport,SG,6,True,296.359000051,0.0,0,8.831400535236731e-05,0.012000000000004007,0,0
+PORT:50017,JURONG ISLAND,seaport,SG,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:50030,TANJUNGUBAN,seaport,ID,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:50055,SEKUPANG,seaport,ID,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:50060,PULAU SAMBU,seaport,ID,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:50340,ARDJUNA OIL FIELD,seaport,ID,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:50350,CINTA OIL TERMINAL,seaport,ID,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:50970,JAKARTA,seaport,ID,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:52140,POSO,seaport,ID,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:52230,KOLONODALE,seaport,ID,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:52235,MANGKASA OIL TERMINAL,seaport,ID,2,True,296.359000051,0.0,0,0.0009955396966993785,0.7609999999999957,0,0
+PORT:52240,KENDARI,seaport,ID,1,True,296.359000051,0.0,0,7.582515611061628e-05,0.3400000000000034,0,0
+PORT:53380,TOWNSVILLE,seaport,AU,1,True,296.359000051,0.0,0,0.0027743086529883987,0.4720000000000013,0,0
+PORT:53400,MACKAY,seaport,AU,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:53405,HAY POINT,seaport,AU,1,True,296.359000051,0.0,0,5.352363960756664e-06,0.0010000000000047748,0,0
+PORT:54290,PORT PIRIE,seaport,AU,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:54320,WHYALLA,seaport,AU,1,True,296.359000051,0.0,0,3.3452274754684584e-05,0.0030000000000001137,0,0
+PORT:54325,PORT BONYTHON,seaport,AU,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:5440,PORT WING,seaport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:54470,ALBANY,seaport,AU,4,True,296.359000051,0.0,0,0.000708519179304191,0.5370000000000061,0,0
+PORT:5450,SUPERIOR,seaport,US,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:54500,BUNBURY,seaport,AU,5,True,296.359000051,0.0,0,0.0002618198037466594,0.21000000000000796,0,0
+PORT:54520,FREMANTLE,seaport,AU,6,True,296.359000051,0.0,0,0.0014070026761819822,0.15800000000000125,0,0
+PORT:54540,GERALDTON,seaport,AU,2,True,296.359000051,0.0,0,0.0002328278322925952,0.3930000000000007,0,0
+PORT:54555,USELESS LOOP,seaport,AU,1,True,296.359000051,0.0,0,0.000264049955396968,0.2960000000000065,0,0
+PORT:5460,DULUTH,seaport,US,4,True,296.359000051,0.0,0,3.568242640499161e-06,0.0040000000000048885,0,0
+PORT:54600,PORT WALCOTT,seaport,AU,2,True,296.359000051,0.0,0,4.3710972346117495e-05,0.03200000000001069,0,0
+PORT:54605,DAMPIER,seaport,AU,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:54620,PORT HEDLAND,seaport,AU,2,True,296.359000051,0.0,0,0.0003434433541480827,0.34899999999999665,0,0
+PORT:54671,MILNER BAY,seaport,AU,1,True,296.359000051,0.0,0,9.299732381801998e-05,0.4170000000000016,0,0
+PORT:54675,GOVE,seaport,AU,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:54690,KARUMBA,seaport,AU,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:5470,TWO HARBORS,seaport,US,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:55060,AUCKLAND,seaport,NZ,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:55080,TAURANGA,seaport,NZ,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:55180,WANGANUI,seaport,NZ,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:55210,NEW PLYMOUTH,seaport,NZ,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:55230,MANUKAU HARBOR,seaport,NZ,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:55270,COLLINGWOOD,seaport,NZ,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:56760,KAVIENG HARBOR,seaport,PG,1,True,296.359000051,0.0,0,4.058876003567895e-05,0.013000000000001677,0,0
+PORT:56810,RABAUL,seaport,PG,1,True,296.359000051,0.0,0,2.4531668153434306e-05,0.010000000000005116,0,0
+PORT:56820,KOKOPO,seaport,PG,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:57437,MAP TA PHUT,seaport,TH,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:57443,RAYONG TPI TERMINAL,seaport,TH,2,True,296.359000051,0.0,0,7.13648528099959e-05,0.014000000000002899,0,0
+PORT:57446,SATTAHIP,seaport,TH,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:57450,BANGKOK,seaport,TH,6,True,296.359000051,0.0,0,6.244424620874721e-06,0.014000000000002899,0,0
+PORT:57458,SI RACHA,seaport,TH,5,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:57470,KO SI CHANG TERMINAL,seaport,TH,6,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:57472,PETCHBURI TERMINAL,seaport,TH,1,True,296.359000051,0.0,0,6.021409455842671e-05,0.030000000000001137,0,0
+PORT:57680,HAI PHONG,seaport,VN,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:57700,HON GAI,seaport,VN,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:57710,CAM PHA,seaport,VN,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:57745,FANG-CHENG,seaport,CN,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:57750,BEIHAI,seaport,CN,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:57777,SHEKOU,seaport,CN,10,True,296.359000051,0.0,0,0.00018487957181088092,0.038000000000010914,0,0
+PORT:57810,MACAU,seaport,MO,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:57820,QINZHOU,seaport,CN,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:57821,ZHUHAI,seaport,CN,3,True,296.359000051,0.0,0,6.69045495093454e-06,0.005000000000002558,0,0
+PORT:57822,HUANGPU,seaport,CN,13,True,296.359000051,0.0,0,8.028545941121924e-06,0.006000000000000227,0,0
+PORT:57825,HUANGPUXINGANG,seaport,CN,11,True,296.359000051,0.0,0,0.00010392506690455212,0.009000000000000341,0,0
+PORT:57830,GUANGZHOU,seaport,CN,9,True,296.359000051,0.0,0,0.00016079393398751673,0.017000000000003013,0,0
+PORT:57840,HONG KONG,seaport,HK,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:57857,YANTIAN,seaport,CN,12,True,296.359000051,0.0,0,0.0009087867975022276,0.19399999999999906,0,0
+PORT:57859,HUIZHOU,seaport,CN,4,True,296.359000051,0.0,0,7.181088314005572e-05,0.029000000000003467,0,0
+PORT:57870,XIAMEN,seaport,CN,4,True,296.359000051,0.0,0,9.366636931311367e-05,0.09799999999999898,0,0
+PORT:57872,ZHANGZHOU,seaport,CN,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:57874,QUANZHOU,seaport,CN,3,True,296.359000051,0.0,0,2.0517395182872158e-05,0.045999999999999375,0,0
+PORT:57890,CHI-LUNG,seaport,TW,11,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:57900,SU-AO,seaport,TW,6,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:57910,HUA-LIEN KANG,seaport,TW,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:57920,KAO-HSIUNG,seaport,TW,6,True,296.359000051,0.0,0,0.00019290811775200838,0.22999999999999687,0,0
+PORT:57935,TAN-SHUI,seaport,TW,16,True,296.359000051,0.0,0,0.000827609277430861,0.19700000000000273,0,0
+PORT:57950,PENG-HU KANG,seaport,TW,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:57953,MAILIAO,seaport,TW,10,True,296.359000051,0.0,0,7.582515611059727e-06,0.016999999999995907,0,0
+PORT:57955,TAI-CHUNG KANG,seaport,TW,14,True,296.359000051,0.0,0,0.0010700267618198019,0.2380000000000031,0,0
+PORT:58320,BATANGAS CITY,seaport,PH,2,True,296.359000051,0.0,0,3.7466547725247526e-05,0.08400000000001029,0,0
+PORT:58350,NASUGBU,seaport,PH,2,True,296.359000051,0.0,0,3.746654772524436e-05,0.08399999999999963,0,0
+PORT:58370,MANILA,seaport,PH,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:58390,MARIVELES,seaport,PH,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:58395,SUBIC BAY,seaport,PH,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:59340,SURIGAO CITY,seaport,PH,1,True,296.359000051,0.0,0,0.00012734165923283214,0.19700000000000273,0,0
+PORT:59343,MASAO,seaport,PH,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:59760,BUTUAN CITY,seaport,PH,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:59940,NINGBO,seaport,CN,6,True,296.359000051,0.0,0,0.001460749330954502,0.22000000000000242,0,0
+PORT:59950,ZHEN HAI,seaport,CN,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:59960,ZHOUSHAN,seaport,CN,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:59963,ZHAPU,seaport,CN,5,True,296.359000051,0.0,0,0.00015834076717217266,0.07400000000001228,0,0
+PORT:59970,SHANGHAI,seaport,CN,8,True,296.359000051,0.0,0,0.0001630240856378269,0.07600000000000762,0,0
+PORT:59974,CHANGSHU,seaport,CN,18,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:59976,TAICANG,seaport,CN,20,True,296.359000051,0.0,0,0.00031333630686886696,0.03800000000000381,0,0
+PORT:59985,JIANGYIN,seaport,CN,5,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:59986,CHANGZHOU,seaport,CN,3,True,296.359000051,0.0,0,0.00013737734165923118,0.07700000000000529,0,0
+PORT:59990,ZHANGJIANGANG,seaport,CN,8,True,296.359000051,0.0,0,0.00011373773416591967,0.03100000000000591,0,0
+PORT:59991,NANTONG,seaport,CN,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:59995,ZHENJIANG,seaport,CN,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:60000,NANJING,seaport,CN,6,True,296.359000051,0.0,0,5.575379125780395e-05,0.05000000000000071,0,0
+PORT:60010,WU HU,seaport,CN,7,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:60030,ANKINGCHENG,seaport,CN,8,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:60060,HANKOW,seaport,CN,7,True,296.359000051,0.0,0,0.00100535236396075,0.7120000000000033,0,0
+PORT:60110,WANXIAN,seaport,CN,6,True,296.359000051,0.0,0,0.0021570026761819796,0.7439999999999998,0,0
+PORT:60120,CHUNG CHING,seaport,CN,6,True,296.359000051,0.0,0,0.0004449152542372804,0.13299999999999912,0,0
+PORT:60125,LANSHAN,seaport,CN,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:60130,LIANYUNGANG,seaport,CN,3,True,296.359000051,0.0,0,0.00010236396074933325,0.06299999999999883,0,0
+PORT:60133,RIZHAO,seaport,CN,4,True,296.359000051,0.0,0,3.300624442462278e-05,0.037000000000002586,0,0
+PORT:60140,QINGDAO GANG,seaport,CN,2,True,296.359000051,0.0,0,0.0001016949152542348,0.09199999999999875,0,0
+PORT:60160,YANTAI,seaport,CN,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:60165,PENGLAI,seaport,CN,3,True,296.359000051,0.0,0,0.00016190900981267182,0.0589999999999975,0,0
+PORT:60170,LONGKOU GANG,seaport,CN,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:60180,DAGU TANGGU,seaport,CN,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:60190,TIANJIN XIN GANG,seaport,CN,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:60193,TANGSHAN (JINGTANG),seaport,CN,1,True,296.359000051,0.0,0,1.5834076717216314e-05,0.07099999999999795,0,0
+PORT:60320,INCHON,seaport,KR,14,True,296.359000051,0.0,0,0.0006748438893844796,0.08800000000000097,0,0
+PORT:60323,DAESAN HANG,seaport,KR,14,True,296.359000051,0.0,0,7.738626226583674e-05,0.016000000000005343,0,0
+PORT:60325,PYEONGTAEK HANG,seaport,KR,19,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:60330,KUNSAN,seaport,KR,3,True,296.359000051,0.0,0,0.00024219446922391007,0.21800000000001063,0,0
+PORT:60370,YOSU,seaport,KR,1,True,296.359000051,0.0,0,1.0927743086530958e-05,0.0070000000000014495,0,0
+PORT:60376,GWANGYANG HANG,seaport,KR,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:60380,MASAN,seaport,KR,4,True,296.359000051,0.0,0,9.812667261375465e-06,0.02200000000000557,0,0
+PORT:60385,CHINAE,seaport,KR,5,True,296.359000051,0.0,0,5.218554861730637e-05,0.020000000000003126,0,0
+PORT:60390,PUSAN,seaport,KR,3,True,296.359000051,0.0,0,1.1596788581625046e-05,0.026000000000003354,0,0
+PORT:60400,ULSAN,seaport,KR,3,True,296.359000051,0.0,0,5.040142729704966e-05,0.028999999999989257,0,0
+PORT:60410,POHANG,seaport,KR,4,True,296.359000051,0.0,0,0.00033050847457627105,0.247000000000007,0,0
+PORT:60430,MUKHO,seaport,KR,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:60431,TONGHAE,seaport,KR,1,True,296.359000051,0.0,0,2.230151650312966e-06,0.0020000000000095497,0,0
+PORT:60435,SOKCH'O HANG,seaport,KR,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:60500,CH'ONGJIN,seaport,KP,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:60510,NAJIN,seaport,KP,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:60520,SENBONG,seaport,KP,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:61277,NOSHIRO KO,seaport,JP,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:61310,KAMAISHI KO,seaport,JP,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:61320,OFUNATO,seaport,JP,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:61325,KESENNUMA KO,seaport,JP,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:61330,ONAGAWA,seaport,JP,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:61350,SENDAI-SHIOGAMA,seaport,JP,3,True,296.359000051,0.0,0,2.051739518286978e-05,0.030000000000001137,0,0
+PORT:61353,SOMA,seaport,JP,8,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:61355,ONAHAMA KO,seaport,JP,7,True,296.359000051,0.0,0,3.3006244424620804e-05,0.1479999999999997,0,0
+PORT:61356,HITACHI,seaport,JP,14,True,296.359000051,0.0,0,0.0011536574487065092,1.5889999999999986,0,0
+PORT:61357,KASHIMA KO,seaport,JP,6,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:61360,CHOSHI,seaport,JP,2,True,296.359000051,0.0,0,0.00010927743086530245,0.08399999999999963,0,0
+PORT:61375,CHIBA KO,seaport,JP,3,True,296.359000051,0.0,0,3.6797502230146706e-05,0.0379999999999967,0,0
+PORT:61378,KATSUNAN KO,seaport,JP,10,True,296.359000051,0.0,0,0.000842328278322919,0.1670000000000016,0,0
+PORT:61379,FUNABASHI,seaport,JP,8,True,296.359000051,0.0,0,2.0071364852794907e-06,0.0010000000000012221,0,0
+PORT:61380,TOKYO KO,seaport,JP,11,True,296.359000051,0.0,0,1.917930419268477e-05,0.04299999999999926,0,0
+PORT:61385,KAWASAKI KO,seaport,JP,5,True,296.359000051,0.0,0,0.00016480820695808046,0.03100000000000591,0,0
+PORT:61390,YOKOHAMA KO,seaport,JP,12,True,296.359000051,0.0,0,0.00022658340767168643,0.07000000000000028,0,0
+PORT:61400,YOKOSUKA KO,seaport,JP,7,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:61410,URAGA KO,seaport,JP,5,True,296.359000051,0.0,0,0.0001848795718108892,0.02600000000001046,0,0
+PORT:61416,ATSUMI,seaport,JP,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:61460,SHIMIZU KO,seaport,JP,2,True,296.359000051,0.0,0,3.880463871543254e-05,0.08699999999999974,0,0
+PORT:61465,MIKAWA,seaport,JP,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:61470,KINUURA KO,seaport,JP,12,True,296.359000051,0.0,0,1.3157894736844717e-05,0.021000000000000796,0,0
+PORT:61475,GAMAGORI KO,seaport,JP,5,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:61480,NAGOYA KO,seaport,JP,15,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:61490,YOKKAICHI,seaport,JP,11,True,296.359000051,0.0,0,4.460303300624347e-06,0.010000000000001563,0,0
+PORT:61495,MATSUSAKA,seaport,JP,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:61500,TOBA,seaport,JP,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:61547,SAKAI-SENBOKU,seaport,JP,2,True,296.359000051,0.0,0,8.028545941124697e-06,0.004000000000001336,0,0
+PORT:61550,OSAKA,seaport,JP,5,True,296.359000051,0.0,0,7.5825156110613114e-06,0.0030000000000001137,0,0
+PORT:61555,AMAGASAKI,seaport,JP,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:61568,HIGASHI-HARIMA,seaport,JP,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:61570,AIOI,seaport,JP,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:61573,KAKOGAWA,seaport,JP,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:61580,UNO KO,seaport,JP,3,True,296.359000051,0.0,0,8.942908117752081e-05,0.06599999999999895,0,0
+PORT:61595,MIZUSHIMA KO,seaport,JP,3,True,296.359000051,0.0,0,1.4495985727028931e-05,0.06499999999999773,0,0
+PORT:61640,KURE,seaport,JP,2,True,296.359000051,0.0,0,4.01427297056215e-06,0.006000000000000227,0,0
+PORT:61642,MITSUKOJIMA,seaport,JP,2,True,296.359000051,0.0,0,1.3380909901873835e-06,0.0030000000000001137,0,0
+PORT:61655,KANOKAWA KO,seaport,JP,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:61675,KUDAMATSU,seaport,JP,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:61680,TOKUYAMA,seaport,JP,2,True,296.359000051,0.0,0,2.676181980374767e-06,0.0030000000000001137,0,0
+PORT:61730,HAMADA KO,seaport,JP,1,True,296.359000051,0.0,0,3.389830508474599e-05,0.15200000000000102,0,0
+PORT:61750,SAKAI KO,seaport,JP,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:61760,SAKAIMINATO,seaport,JP,1,True,296.359000051,0.0,0,6.690454950928994e-07,0.0010000000000012221,0,0
+PORT:61805,FUKUI,seaport,JP,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:61810,TSURUGA KO,seaport,JP,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:61820,FUKUI KO,seaport,JP,2,True,296.359000051,0.0,0,6.132917038358498e-05,0.03900000000000148,0,0
+PORT:61850,FUSHIKI-TOYAMA,seaport,JP,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:61855,SHIMMINATO,seaport,JP,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:61862,HIMEKAWA,seaport,JP,8,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:61865,NAOETSU KO,seaport,JP,9,True,296.359000051,0.0,0,0.0009208296164139125,0.30600000000000094,0,0
+PORT:61867,KASHIWAZAKI,seaport,JP,8,True,296.359000051,0.0,0,8.006244424621033e-05,0.030000000000001137,0,0
+PORT:61870,NIIGATA KO,seaport,JP,6,True,296.359000051,0.0,0,6.355932203389913e-05,0.09500000000001307,0,0
+PORT:61875,EASTERN PART OF NIIGATA-KO,seaport,JP,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:61890,RYOTU KO,seaport,JP,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:61900,SAKATA KO,seaport,JP,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:61910,AKITA-FUNAKAWA KO,seaport,JP,1,True,296.359000051,0.0,0,3.3452274754683e-05,0.014000000000001123,0,0
+PORT:61932,MEGA,seaport,JP,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:62078,TONDA,seaport,JP,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:62120,WAKAMATSU KO,seaport,JP,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:62121,YAHATA,seaport,JP,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:62130,KOKURA KO,seaport,JP,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:62150,BEPPU,seaport,JP,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:62190,HOSOSHIMA KO,seaport,JP,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:62224,SHIBUSHI WAN,seaport,JP,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:62255,YATSUSHIRO KO,seaport,JP,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:62280,MISUMI KO,seaport,JP,5,True,296.359000051,0.0,0,4.214986619090496e-05,0.04000000000000625,0,0
+PORT:62290,MIIKE KO,seaport,JP,5,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:62380,SASEBO,seaport,JP,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:62400,IMARI,seaport,JP,3,True,296.359000051,0.0,0,0.0002085191793041924,0.31099999999999994,0,0
+PORT:62420,KARATSU,seaport,JP,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:62695,PORT DIKSON,seaport,RU,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:62720,DUDINKA,seaport,RU,1,True,296.359000051,0.0,0,0.00017930419268510304,0.13400000000000034,0,0
+PORT:62730,IGARKA,seaport,RU,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:62775,MEZEN,seaport,RU,1,True,296.359000051,0.0,0,0.0002036128456735035,0.45699999999999363,0,0
+PORT:62800,ARKHANGELS'K,seaport,RU,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:62810,SEVERODVINSK,seaport,RU,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:62890,KANDALAKSHA,seaport,RU,4,True,296.359000051,0.0,0,9.366636931318022e-06,0.007000000000005002,0,0
+PORT:62894,VITINO,seaport,RU,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:62900,BOLSHAYA PIRYU GUBA,seaport,RU,4,True,296.359000051,0.0,0,0.0004174843889384098,0.036000000000001364,0,0
+PORT:7220,BEVERLY,seaport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:7240,LYNN,seaport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:7250,BOSTON,seaport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:7400,FALL RIVER,seaport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:7410,BRISTOL,seaport,US,5,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:7420,PROVIDENCE,seaport,US,5,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:7440,DAVISVILLE DEPOT,seaport,US,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:7570,BRIDGEPORT,seaport,US,3,True,296.359000051,0.0,0,0.00036797502230150904,0.054000000000002046,0,0
+PORT:7580,SOUTHPORT,seaport,US,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:7590,NORWALK,seaport,US,3,True,296.359000051,0.0,0,7.359500446030609e-06,0.011000000000002785,0,0
+PORT:7720,ALBANY,seaport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:7730,RENSSELAER,seaport,US,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:7740,TROY,seaport,US,2,True,296.359000051,0.0,0,7.1364852809991145e-06,0.008000000000002672,0,0
+PORT:8050,WILMINGTON,seaport,US,4,True,296.359000051,0.0,0,0.00040008920606600943,0.48600000000000065,0,0
+PORT:8070,MARCUS HOOK,seaport,US,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:8110,PHILADELPHIA,seaport,US,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:8120,GLOUCESTER,seaport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:8130,CAMDEN,seaport,US,4,True,296.359000051,0.0,0,0.00019892952720785,0.5229999999999997,0,0
+PORT:8200,HAVRE DE GRACE,seaport,US,2,True,296.359000051,0.0,0,0.00011173059768065127,0.028000000000005798,0,0
+PORT:8318,WARWICK,seaport,US,2,True,296.359000051,0.0,0,0.010703612845673512,5.450999999999993,0,0
+PORT:8390,WASHINGTON,seaport,US,2,True,296.359000051,0.0,0,0.0005127118644067815,0.28300000000000125,0,0
+PORT:8470,WILMINGTON,seaport,US,2,True,296.359000051,0.0,0,0.00045985727029437633,0.13799999999999812,0,0
+PORT:8490,GEORGETOWN,seaport,US,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:8500,CHARLESTON,seaport,US,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:8510,PORT ROYAL,seaport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:8520,BEAUFORT,seaport,US,5,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:8530,SAVANNAH,seaport,US,1,True,296.359000051,0.0,0,2.2301516503141544e-06,0.0010000000000012221,0,0
+PORT:8667,PORT MANATEE,seaport,US,3,True,296.359000051,0.0,0,7.537912578055329e-05,0.06100000000000705,0,0
+PORT:8670,TAMPA,seaport,US,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:8680,ST PETERSBURG,seaport,US,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:8760,PENSACOLA,seaport,US,2,True,296.359000051,0.0,0,7.114183764496044e-05,0.054000000000002046,0,0
+PORT:8770,MOBILE,seaport,US,2,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:8780,PASCAGOULA,seaport,US,2,True,296.359000051,0.0,0,2.676181980374371e-06,0.011999999999998678,0,0
+PORT:8870,PORT OF MEMPHIS,seaport,US,2,True,296.359000051,0.0,0,0.0005205173951828724,2.3339999999999996,0,0
+PORT:8890,TRI-CITY PORT,seaport,US,4,True,296.359000051,0.0,0,0.00022792149866191026,1.0220000000000056,0,0
+PORT:8893,ST. JAMES,seaport,US,5,True,296.359000051,0.0,0,2.140945584299655e-05,0.012000000000000455,0,0
+PORT:8895,CONVENT,seaport,US,4,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:8970,BATON ROUGE,seaport,US,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:9000,MORGAN CITY,seaport,US,2,True,296.359000051,0.0,0,7.850133809099105e-05,0.1800000000000015,0,0
+PORT:9030,HAYMARK TERMINAL,seaport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:9040,LAKE CHARLES,seaport,US,1,True,296.359000051,0.0,0,4.214986619090258e-05,0.009000000000000341,0,0
+PORT:9070,ORANGE,seaport,US,1,True,296.359000051,0.0,0,1.1150758251558888e-06,0.004999999999999005,0,0
+PORT:9080,PORT ARTHUR,seaport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:9100,PORT NECHES,seaport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:9140,BEAUMONT,seaport,US,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:9150,GALVESTON,seaport,US,2,True,296.359000051,0.0,0,3.791257805529071e-06,0.0020000000000024443,0,0
+PORT:9160,TEXAS CITY,seaport,US,3,True,296.359000051,0.0,0,2.2970561998214637e-05,0.035000000000003695,0,0
+PORT:9170,BAYTOWN,seaport,US,4,True,296.359000051,0.0,0,0.0009982158786797342,0.03900000000000148,0,0
+PORT:9210,NORSWORTHY,seaport,US,6,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:9220,PASADENA,seaport,US,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:9230,SINCO,seaport,US,3,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:9235,DEER PARK,seaport,US,8,True,296.359000051,0.0,0,2.8545941124003983e-05,0.005000000000002558,0,0
+PORT:9240,HOUSTON,seaport,US,6,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:9250,FREEPORT,seaport,US,4,True,296.359000051,0.0,0,7.136485280998955e-05,0.1059999999999981,0,0
+PORT:9405,COATZACOALCOS,seaport,MX,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:9410,NANCHITAL,seaport,MX,1,True,296.359000051,0.0,0,0.0,0.0,0,0
+PORT:9420,MINATITLAN,seaport,MX,1,True,296.359000051,0.0,0,4.01427297056215e-06,0.009000000000000341,0,0
