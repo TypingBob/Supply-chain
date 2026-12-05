@@ -1,4 +1,10 @@
-"""Scoped GPU dependency graph: BOM scope, facilities, and process edges."""
+"""
+Build the analysis graph used by facility-kill Monte Carlo.
+
+Two layers:
+  1) BOM dependency DAG (~198 root-reachable nodes)
+  2) Facility process edges: DELIVERED → READY_TO_SHIP (keep/remove on kill)
+"""
 
 from __future__ import annotations
 
@@ -10,29 +16,20 @@ from pathlib import Path
 from statistics import median
 from typing import Any
 
-from config import (
-    KEEP_RELATIONSHIPS,
-    MFG_TIMES_JSON,
-    REVIEWED_JSON,
-    ROOT_NODE_ID,
-)
+from config import KEEP_RELATIONSHIPS, MFG_TIMES_JSON, REVIEWED_JSON, ROOT_NODE_ID
 
-# Facility process-edge states (mfg uses READY_TO_SHIP; hubs use READY_TO_SENT_OUT).
 DELIVERED_STATE = "DELIVERED"
+# Mfg data uses READY_TO_SHIP; READY_TO_SENT_OUT is the hub/dwell analogue.
 READY_STATES = frozenset({"READY_TO_SHIP", "READY_TO_SENT_OUT"})
 
 
 def atomic_facility_id(provider_id: str) -> str:
-    """Virtual facility for vendors with no linked site evidence."""
     return f"ATOMIC:{provider_id}"
 
 
 @dataclass(frozen=True)
 class ProcessEdge:
-    """
-    Facility process link: DELIVERED → READY_TO_SHIP / READY_TO_SENT_OUT.
-    Killing a facility removes all of its process edges.
-    """
+    """Facility process link. Kill(facility) removes every edge with that facility_id."""
 
     edge_id: str
     facility_id: str
@@ -46,33 +43,26 @@ class ProcessEdge:
 
 @dataclass(frozen=True)
 class SupplyOption:
-    """One supplier path for a component: company + production facilities."""
+    """Company option that covers a BOM node via one or more facilities."""
 
     provider_id: str
     provider_name: str
-    facility_ids: tuple[str, ...]  # real sites and/or one ATOMIC:* stand-in
+    facility_ids: tuple[str, ...]
     corporate_group: str | None = None
-
-    @property
-    def is_atomic(self) -> bool:
-        return len(self.facility_ids) == 1 and self.facility_ids[0].startswith("ATOMIC:")
 
 
 @dataclass
 class ScopedGraph:
-    """Root-reachable BOM graph + facility process-edge layer."""
-
     root_id: str
     node_ids: list[str]
-    edges: list[tuple[str, str]]  # BOM: source (input) -> target (downstream)
+    edges: list[tuple[str, str]]  # BOM: input -> downstream
     nodes: dict[str, dict[str, Any]]
     options_by_node: dict[str, list[SupplyOption]]
     all_facilities: list[str]
     facility_names: dict[str, str]
-    # Process edges keyed by facility; kill(facility) => drop these edges.
     process_edges: list[ProcessEdge]
     process_edges_by_facility: dict[str, list[ProcessEdge]]
-    facility_mfg_days: dict[str, float]
+    facility_mfg_days: dict[str, float]  # baseline weights only (not altered by kill)
     node_duration_points: dict[str, float]
     metadata: dict[str, Any] = field(default_factory=dict)
 
@@ -95,10 +85,8 @@ def _split_ids(raw: str | None) -> list[str]:
 
 
 def _upstream_scope(
-    edges: list[dict[str, Any]],
-    root_id: str,
+    edges: list[dict[str, Any]], root_id: str
 ) -> tuple[set[str], list[tuple[str, str]]]:
-    """Keep dependency edges, then take upstream closure of the GPU root."""
     rev: dict[str, list[str]] = defaultdict(list)
     kept: list[tuple[str, str]] = []
     for edge in edges:
@@ -116,7 +104,6 @@ def _upstream_scope(
             if parent not in seen:
                 seen.add(parent)
                 queue.append(parent)
-
     return seen, [(s, t) for s, t in kept if s in seen and t in seen]
 
 
@@ -128,14 +115,11 @@ def _coverage_sites(rows: list[dict[str, Any]]) -> tuple[str, ...]:
     return tuple(dict.fromkeys(sites))
 
 
-def _load_process_edges(
-    mfg_times_path: Path,
-    facility_ids: set[str],
-) -> list[ProcessEdge]:
-    """Load DELIVERED → READY_* manufacturing process edges for scoped facilities."""
+def _load_process_edges(mfg_times_path: Path, facility_ids: set[str]) -> list[ProcessEdge]:
     if not mfg_times_path.exists():
         return []
     out: list[ProcessEdge] = []
+    seen_ids: set[str] = set()
     for edge in load_json(mfg_times_path).get("edges", []):
         fid = str(edge.get("facility_id") or "")
         if fid not in facility_ids:
@@ -144,46 +128,43 @@ def _load_process_edges(
         tgt_state = str(edge.get("target_node_state") or "")
         if src_state != DELIVERED_STATE or tgt_state not in READY_STATES:
             continue
+        edge_id = str(edge.get("edge_id") or f"{fid}:{src_state}->{tgt_state}")
+        if edge_id in seen_ids:
+            continue
+        seen_ids.add(edge_id)
         days = edge.get("weight_days")
         out.append(
             ProcessEdge(
-                edge_id=str(edge.get("edge_id") or f"{fid}:{src_state}->{tgt_state}"),
+                edge_id=edge_id,
                 facility_id=fid,
                 source_node=str(edge.get("source_node") or f"{fid}__{src_state}"),
                 target_node=str(edge.get("target_node") or f"{fid}__{tgt_state}"),
                 source_state=src_state,
                 target_state=tgt_state,
                 weight_days=float(days) if days is not None else None,
-                is_synthetic=False,
             )
         )
     return out
 
 
-def _synthetic_atomic_process_edges(atomic_ids: list[str]) -> list[ProcessEdge]:
-    """
-    Atomic facilities have no public site process graph. Give each a synthetic
-    DELIVERED → READY_TO_SHIP edge so kill(facility) still means 'remove process edge'.
-    """
-    out: list[ProcessEdge] = []
-    for fid in atomic_ids:
-        out.append(
-            ProcessEdge(
-                edge_id=f"MFG_{fid}",
-                facility_id=fid,
-                source_node=f"{fid}__{DELIVERED_STATE}",
-                target_node=f"{fid}__READY_TO_SHIP",
-                source_state=DELIVERED_STATE,
-                target_state="READY_TO_SHIP",
-                weight_days=None,  # no duration evidence
-                is_synthetic=True,
-            )
+def _synthetic_atomic_edges(atomic_ids: list[str]) -> list[ProcessEdge]:
+    """Stand-in process edge so atomic facilities obey the same kill rule."""
+    return [
+        ProcessEdge(
+            edge_id=f"MFG_{fid}",
+            facility_id=fid,
+            source_node=f"{fid}__{DELIVERED_STATE}",
+            target_node=f"{fid}__READY_TO_SHIP",
+            source_state=DELIVERED_STATE,
+            target_state="READY_TO_SHIP",
+            weight_days=None,
+            is_synthetic=True,
         )
-    return out
+        for fid in atomic_ids
+    ]
 
 
 def _facility_mfg_days(process_edges: list[ProcessEdge]) -> dict[str, float]:
-    """Per-facility duration = median weight of its process edges (if any)."""
     by_fac: dict[str, list[float]] = defaultdict(list)
     for edge in process_edges:
         if edge.weight_days is not None:
@@ -191,12 +172,11 @@ def _facility_mfg_days(process_edges: list[ProcessEdge]) -> dict[str, float]:
     return {fid: float(median(vals)) for fid, vals in by_fac.items()}
 
 
-def _point_durations(
+def _node_durations(
     node_ids: list[str],
     options_by_node: dict[str, list[SupplyOption]],
     facility_mfg_days: dict[str, float],
 ) -> dict[str, float]:
-    """Node duration = median mfg days across linked facilities with known times."""
     out: dict[str, float] = {}
     for nid in node_ids:
         days = [
@@ -210,7 +190,7 @@ def _point_durations(
 
 
 def critical_path_lead_time(scoped: ScopedGraph, durations: dict[str, float]) -> float:
-    """Longest path to root; each node adds its duration once."""
+    """Baseline longest path to root (reference only; kill does not change weights)."""
     indeg = {nid: 0 for nid in scoped.node_ids}
     succ: dict[str, list[str]] = defaultdict(list)
     for src, tgt in scoped.edges:
@@ -255,7 +235,7 @@ def build_scoped_graph(
     root_id: str = ROOT_NODE_ID,
 ) -> ScopedGraph:
     data = load_json(reviewed_path)
-    node_set, scoped_edges = _upstream_scope(data["edges"], root_id)
+    node_set, bom_edges = _upstream_scope(data["edges"], root_id)
     nodes = {n["id"]: n for n in data["nodes"] if n["id"] in node_set}
 
     coverage: dict[tuple[str, str], list[dict[str, Any]]] = defaultdict(list)
@@ -263,15 +243,14 @@ def build_scoped_graph(
         if row.get("node_id") in node_set:
             coverage[(row["node_id"], row.get("provider_name", ""))].append(row)
 
-    facility_names: dict[str, str] = {}
-    for fac in data.get("facilities", []):
-        fid = fac.get("facility_id")
-        if fid:
-            facility_names[str(fid)] = str(fac.get("facility_name") or fid)
+    facility_names = {
+        str(fac["facility_id"]): str(fac.get("facility_name") or fac["facility_id"])
+        for fac in data.get("facilities", [])
+        if fac.get("facility_id")
+    }
 
     options_by_node: dict[str, list[SupplyOption]] = {}
     all_facilities: set[str] = set()
-
     for nid, node in nodes.items():
         opts: list[SupplyOption] = []
         for cand in node.get("vendor_candidates") or []:
@@ -294,48 +273,43 @@ def build_scoped_graph(
 
     real_ids = {f for f in all_facilities if not f.startswith("ATOMIC:")}
     atomic_ids = sorted(f for f in all_facilities if f.startswith("ATOMIC:"))
-
     process_edges = _load_process_edges(mfg_times_path, real_ids)
-    process_edges.extend(_synthetic_atomic_process_edges(atomic_ids))
+    process_edges.extend(_synthetic_atomic_edges(atomic_ids))
 
     by_fac: dict[str, list[ProcessEdge]] = defaultdict(list)
     for edge in process_edges:
         by_fac[edge.facility_id].append(edge)
 
-    # Every shockable facility must own ≥1 process edge (invariant).
     missing = sorted(all_facilities - set(by_fac))
     if missing:
         raise RuntimeError(f"Facilities without process edges: {missing[:5]}...")
 
     facility_mfg_days = _facility_mfg_days(process_edges)
     node_ids = sorted(node_set, key=lambda x: (x != root_id, x))
-    durations = _point_durations(node_ids, options_by_node, facility_mfg_days)
+    durations = _node_durations(node_ids, options_by_node, facility_mfg_days)
 
-    return ScopedGraph(
+    scoped = ScopedGraph(
         root_id=root_id,
         node_ids=node_ids,
-        edges=scoped_edges,
+        edges=bom_edges,
         nodes=nodes,
         options_by_node=options_by_node,
         all_facilities=sorted(all_facilities),
         facility_names=facility_names,
         process_edges=process_edges,
-        process_edges_by_facility={k: list(v) for k, v in by_fac.items()},
+        process_edges_by_facility=dict(by_fac),
         facility_mfg_days=facility_mfg_days,
         node_duration_points=durations,
         metadata={
             "reviewed_path": str(reviewed_path),
             "mfg_times_path": str(mfg_times_path),
             "shock_unit": "facility",
-            "kill_semantics": (
-                "dead facility => remove all DELIVERED→READY_TO_SHIP/SENT_OUT "
-                "process edges; facility unavailable as supply option"
-            ),
+            "kill_semantics": "remove DELIVERED→READY_* process edges; no weight alter",
             "n_nodes": len(node_set),
-            "n_bom_edges": len(scoped_edges),
+            "n_bom_edges": len(bom_edges),
             "n_process_edges": len(process_edges),
-            "n_real_process_edges": sum(1 for e in process_edges if not e.is_synthetic),
-            "n_synthetic_process_edges": sum(1 for e in process_edges if e.is_synthetic),
+            "n_real_process_edges": sum(not e.is_synthetic for e in process_edges),
+            "n_synthetic_process_edges": sum(e.is_synthetic for e in process_edges),
             "n_facilities": len(all_facilities),
             "n_real_facilities": len(real_ids),
             "n_atomic_facilities": len(atomic_ids),
@@ -345,6 +319,10 @@ def build_scoped_graph(
             "readiness": (data.get("metadata") or {}).get("readiness"),
         },
     )
+    scoped.metadata["baseline_lead_time_days"] = critical_path_lead_time(
+        scoped, scoped.node_duration_points
+    )
+    return scoped
 
 
 def inventory_summary(scoped: ScopedGraph) -> dict[str, Any]:
@@ -352,15 +330,15 @@ def inventory_summary(scoped: ScopedGraph) -> dict[str, Any]:
     for opts in scoped.options_by_node.values():
         if not opts:
             continue
-        facs = {fid for opt in opts for fid in opt.facility_ids}
-        single += len(facs) == 1
-        multi += len(facs) > 1
-
+        n_fac = len({fid for opt in opts for fid in opt.facility_ids})
+        single += n_fac == 1
+        multi += n_fac > 1
     return {
         **scoped.metadata,
         "single_facility_nodes": single,
         "multi_facility_nodes": multi,
         "facilities_with_mfg_duration": len(scoped.facility_mfg_days),
-        "nodes_with_positive_duration": sum(v > 0 for v in scoped.node_duration_points.values()),
-        "baseline_lead_time_days": critical_path_lead_time(scoped, scoped.node_duration_points),
+        "nodes_with_positive_duration": sum(
+            v > 0 for v in scoped.node_duration_points.values()
+        ),
     }

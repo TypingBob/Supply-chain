@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CLI: facility Monte Carlo sweep → figures/outputs."""
+"""CLI: facility-kill Monte Carlo sweep → figures/outputs."""
 
 from __future__ import annotations
 
@@ -17,7 +17,7 @@ from config import (
     OUTPUTS_DIR,
 )
 from graph_scope import ScopedGraph, build_scoped_graph, inventory_summary
-from plots import barh_counts, histogram, outcome_bars, rate_lines
+from plots import barh_counts, outcome_bars, rate_lines
 from shock_model import run_monte_carlo
 
 GRID_FIELDS = [
@@ -26,8 +26,6 @@ GRID_FIELDS = [
     "p_buildable",
     "p_buildable_se",
     "n_buildable",
-    "mean_lead_time",
-    "mean_added_lead_time",
     "mean_nodes_partially_hit",
     "mean_process_edges_removed",
     "residual_spof_rate_among_buildable",
@@ -45,55 +43,43 @@ def parse_args() -> argparse.Namespace:
     return p.parse_args()
 
 
-def _slim(row: dict[str, Any]) -> dict[str, Any]:
-    return {k: v for k, v in row.items() if k != "added_lead_time_samples"}
-
-
-def run_sweep(scoped: ScopedGraph, rates: list[float], n_trials: int, seed: int) -> list[dict]:
+def run_sweep(
+    scoped: ScopedGraph, rates: list[float], n_trials: int, seed: int
+) -> list[dict]:
     rows: list[dict] = []
     for i, f in enumerate(rates):
-        summary = run_monte_carlo(scoped, f, n_trials, seed=seed + 100 * i)
-        rows.append(summary)
+        row = run_monte_carlo(scoped, f, n_trials, seed=seed + 100 * i)
+        rows.append(row)
         print(
             f"[{len(rows)}/{len(rates)}] f={f:g}  "
-            f"P={summary['p_buildable']:.3f}±{summary['p_buildable_se']:.3f}  "
-            f"edges_removed={summary['mean_process_edges_removed']:.1f}"
+            f"P={row['p_buildable']:.3f}±{row['p_buildable_se']:.3f}  "
+            f"edges_removed={row['mean_process_edges_removed']:.1f}"
         )
     return rows
 
 
 def write_outputs(
-    inventory: dict,
-    default: dict,
-    grid: list[dict],
-    scoped: ScopedGraph,
+    inventory: dict, default: dict, grid: list[dict], scoped: ScopedGraph
 ) -> None:
     OUTPUTS_DIR.mkdir(parents=True, exist_ok=True)
     payload = {
         "inventory": inventory,
-        "default_scenario": _slim(default),
-        "grid": [_slim(r) for r in grid],
+        "default_scenario": default,
+        "grid": grid,
         "notes": {
             "shock_unit": "facility (not vendor)",
-            "kill_semantics": (
-                "kill facility => remove all DELIVERED→READY_TO_SHIP/SENT_OUT "
-                "process edges; facility dropped from supply options. "
-                "No edge-weight alteration on kill (keep/remove only)."
+            "kill_rule": (
+                "remove all DELIVERED→READY_* process edges for the facility; "
+                "drop it from supply options; do not alter edge weights"
             ),
             "lead_time": (
-                "baseline critical path from original process-edge weights; "
-                "facility kill does not alter weights. Weight changes belong to "
-                "future edge percolation."
-            ),
-            "atomic_facilities": (
-                "vendors with no site evidence become ATOMIC:{provider_id} "
-                "with a synthetic DELIVERED→READY_TO_SHIP process edge"
+                "baseline_lead_time_days is a no-shock reference only; "
+                "this kill layer does not change weights or added LT"
             ),
             "deferred": (
-                "transport edge destroy/alter (storms, congestion); "
-                "airport/seaport node kills; manufacturing weight delays"
+                "edge percolation (destroy/alter by route class); "
+                "airport/seaport kills; manufacturing delay factors"
             ),
-            "interpretation": "structural stress test; not a calibrated forecast",
         },
     }
     (OUTPUTS_DIR / "facility_summary.json").write_text(
@@ -106,7 +92,9 @@ def write_outputs(
         writer.writerows(grid)
 
     n_fail = default["n_trials"] - default["n_buildable"]
-    with (OUTPUTS_DIR / "default_uncovered_nodes.csv").open("w", encoding="utf-8", newline="") as f:
+    with (OUTPUTS_DIR / "default_uncovered_nodes.csv").open(
+        "w", encoding="utf-8", newline=""
+    ) as f:
         w = csv.writer(f)
         w.writerow(["node_id", "node_name", "uncovered_trial_count", "share_of_failures"])
         for nid, count in default.get("top_uncovered_nodes") or []:
@@ -114,11 +102,17 @@ def write_outputs(
             w.writerow([nid, scoped.node_name(nid), count, f"{share:.4f}"])
 
     n_build = max(default["n_buildable"], 1)
-    with (OUTPUTS_DIR / "default_spof_facilities.csv").open("w", encoding="utf-8", newline="") as f:
+    with (OUTPUTS_DIR / "default_spof_facilities.csv").open(
+        "w", encoding="utf-8", newline=""
+    ) as f:
         w = csv.writer(f)
-        w.writerow(["facility_id", "facility_name", "spof_trial_count", "share_of_buildable"])
+        w.writerow(
+            ["facility_id", "facility_name", "spof_trial_count", "share_of_buildable"]
+        )
         for fid, count in default.get("top_spof_facilities") or []:
-            w.writerow([fid, scoped.facility_name(fid), count, f"{count / n_build:.4f}"])
+            w.writerow(
+                [fid, scoped.facility_name(fid), count, f"{count / n_build:.4f}"]
+            )
 
 
 def write_figures(default: dict, grid: list[dict], scoped: ScopedGraph) -> None:
@@ -131,7 +125,7 @@ def write_figures(default: dict, grid: list[dict], scoped: ScopedGraph) -> None:
             ("p_buildable", "P(buildable)"),
             ("mean_process_edges_removed", "Mean process edges removed"),
         ],
-        "Facility kill (keep/remove process edges) vs GPU outcomes",
+        "Facility kill (keep/remove) vs GPU outcomes",
         FIGURES_DIR / "facility_rate_curves.png",
     )
     rate_lines(
@@ -139,12 +133,6 @@ def write_figures(default: dict, grid: list[dict], scoped: ScopedGraph) -> None:
         [("mean_nodes_partially_hit", "Mean partially hit BOM nodes")],
         "BOM nodes that lost some facilities but stayed covered",
         FIGURES_DIR / "nodes_partially_hit_curve.png",
-    )
-    histogram(
-        default.get("added_lead_time_samples") or [],
-        f"Added LT (f={f0:g}; kill does not alter weights → ~0)",
-        "Added lead time (days)",
-        FIGURES_DIR / "added_lead_time_hist_default.png",
     )
     outcome_bars(
         default["n_buildable"],
@@ -176,9 +164,6 @@ def main() -> None:
         "n_nodes",
         "n_bom_edges",
         "n_process_edges",
-        "n_real_process_edges",
-        "n_synthetic_process_edges",
-        "n_facilities",
         "n_real_facilities",
         "n_atomic_facilities",
         "single_facility_nodes",
@@ -197,17 +182,16 @@ def main() -> None:
     default = run_monte_carlo(scoped, DEFAULT_FACILITY_RATE, trials, seed=args.seed)
     print(
         f"  P={default['p_buildable']:.3f}±{default['p_buildable_se']:.3f}  "
-        f"edges_removed={default['mean_process_edges_removed']:.1f}  "
-        f"+LT={default['mean_added_lead_time']}"
+        f"edges_removed={default['mean_process_edges_removed']:.1f}"
     )
 
     print(f"\n=== Sweep f={rates} × {trials} trials ===")
     grid = run_sweep(scoped, rates, trials, seed=args.seed + 99)
     if DEFAULT_FACILITY_RATE not in rates:
         grid = sorted(grid + [default], key=lambda r: r["f_rate"])
+
     write_outputs(inventory, default, grid, scoped)
     write_figures(default, grid, scoped)
-
     print(f"\nWrote outputs → {OUTPUTS_DIR}")
     print(f"Wrote figures → {FIGURES_DIR}")
 

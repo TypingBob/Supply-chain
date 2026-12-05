@@ -1,4 +1,4 @@
-"""GPU supply-chain disruption analysis package (facility percolation)."""
+"""Facility-kill disruption analysis (keep/remove process edges)."""
 
 from graph_scope import ScopedGraph, build_scoped_graph, inventory_summary
 from shock_model import run_monte_carlo, run_trial

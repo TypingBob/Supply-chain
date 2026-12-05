@@ -2,34 +2,32 @@
 
 Facility-disruption Monte Carlo on the reviewed GPU supply graph.
 
-**Kill facilities, not vendors.** A vendor is the company; a facility is the
-site (or an `ATOMIC:{provider}` stand-in when no site is documented).
+**Kill facilities, not vendors.** Vendors are companies; facilities are sites
+(or `ATOMIC:{provider}` when no site is documented).
 
-## Kill rule (this baseline)
+## Kill rule
 
 > Kill facility at random: remove all process edges  
-> `DELIVERED → READY_TO_SHIP` / `READY_TO_SENT_OUT` for that facility.
+> `DELIVERED → READY_TO_SHIP` (or `READY_TO_SENT_OUT`) for that facility.
 
-That is **keep/remove only**. Facility kill does **not** alter edge weights.
-Weight changes belong to **edge percolation** (deferred).
+Keep/remove only — **no edge-weight changes** on kill.  
+The facility is also dropped from BOM supply options.
 
-Also: the killed facility is dropped from BOM supply options (same event).
+Weight changes belong to **edge percolation** (not in this baseline).
 
-## Folder layout
+## Layout
 
 ```text
 analysis/
-  README.md
-  config.py
-  graph_scope.py            <- BOM scope + facility process edges
-  shock_model.py            <- facility kill (remove process edges)
-  plots.py
-  run_facility_analysis.py
-  figures/
-  outputs/
+  config.py                 paths + rates
+  graph_scope.py            BOM scope + facility process edges
+  shock_model.py            facility kill + Monte Carlo
+  plots.py                  figures
+  run_facility_analysis.py  CLI
+  figures/  outputs/
 ```
 
-## Quick start
+## Run
 
 ```bash
 cd analysis
@@ -38,54 +36,30 @@ python3 run_facility_analysis.py --quick
 python3 run_facility_analysis.py --trials 1000
 ```
 
-## What this baseline does
+## Logic
 
-1. Scope ~198-node BOM graph (kept dependency relationships).
-2. Attach facilities as supply options (real sites + atomic stand-ins).
-3. Attach process edges from `update/manufacturing_time_edges.json`
-   (atomic facilities get a synthetic `DELIVERED→READY_TO_SHIP` edge).
-4. Monte Carlo at facility fail rate `f`:
-   - kill ⇒ remove that facility’s process edges
-   - buildable iff every required BOM node still has ≥1 living facility
-   - lead time uses **original** process-edge weights (no alter on kill)
-5. Sweep `f ∈ {0.0025, 0.005, 0.01, 0.02, 0.03}`.
+1. Scope ~198-node BOM DAG from reviewed structure.
+2. Attach facilities as supply options; load `DELIVERED→READY_*` process edges
+   (synthetic edge for each atomic facility).
+3. Each trial: kill facilities at rate `f` ⇒ remove their process edges.
+4. Buildable iff every required BOM node still has ≥1 living facility.
+5. Report P(buildable), edges removed, residual SPOFs, uncovering nodes.
 
-## Model rules
+`baseline_lead_time_days` (~249) is a **no-shock reference** from original
+process-edge weights. This kill layer does not change lead time.
 
-| Topic | Rule |
-|---|---|
-| Shock unit | **Facility** (not vendor company) |
-| Kill | Remove all `DELIVERED→READY_*` process edges for that facility |
-| Weight alter on kill | **None** |
-| Buildable | Every required node keeps ≥1 living facility |
-| Lead time | Baseline CP from original weights; kill does not change weights |
-| SPOF | Facility that uniquely covers a required node |
+## Deferred
 
-Invariant: **facility dead ⟺ all of its process edges removed.**
-
-## Deferred (edge percolation / extras)
-
-Not in this push (keep baseline simple):
-
-- Destroy/alter transport edges (sea–sea, air–air, facility–hub)
-- Airport / seaport node shutdowns
+- Transport edge destroy/alter (storms, congestion, facility↔hub)
+- Airport / seaport shutdowns
 - Manufacturing delay factors that increase process-edge weights
-- Weather slowdowns that increase travel lead time
-
-Those are the layer that should **alter or kill edges by route class**.
 
 ## Outputs
 
-| Path | Contents |
+| File | Contents |
 |---|---|
-| `outputs/facility_grid.csv` | P(buildable), edges removed, etc. vs `f` |
+| `outputs/facility_grid.csv` | Metrics vs `f` |
 | `outputs/facility_summary.json` | Inventory + default + sweep |
-| `outputs/default_uncovered_nodes.csv` | Nodes that break the GPU path |
+| `outputs/default_uncovered_nodes.csv` | Nodes that break the path |
 | `outputs/default_spof_facilities.csv` | Residual SPOF facilities |
-| `figures/facility_rate_curves.png` | Buildability + edges removed |
-| `figures/failure_nodes.png` / `spof_facilities.png` | Failure / SPOF ranks |
-
-## Interpretation
-
-Structural fragility under facility keep/remove shocks — not a calibrated
-outage forecast.
+| `figures/facility_rate_curves.png` | P(buildable) + edges removed |

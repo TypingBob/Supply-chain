@@ -15,10 +15,9 @@ analysis/  <- facility Monte Carlo baseline (inspect this for disruption results
 
 **Kill facilities (not vendors).** Killing a facility removes all of its
 `DELIVERED → READY_TO_SHIP` process edges (keep/remove only — no weight alter)
-and drops it from supply options. Monte Carlo measures GPU buildability under
-facility failure rate `f`.
-
-Edge-weight delays and transport destroy/alter are deferred to edge percolation.
+and drops it from supply options. Monte Carlo measures GPU **buildability**
+under facility failure rate `f`. Lead-time weight changes are deferred to edge
+percolation.
 
 ```bash
 cd analysis
