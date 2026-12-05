@@ -1,0 +1,270 @@
+{
+  "bom": {
+    "components": 305,
+    "components_with_sites": 188,
+    "sited_links_after_bridging": 678
+  },
+  "transport": {
+    "sea_only_shipping_sites": 156,
+    "site_pairs": 316406,
+    "unreachable_pairs": 0,
+    "days_median": 5.12,
+    "days_p95": 41.53,
+    "dijkstra_seconds": 0.75
+  },
+  "route_example": {
+    "from": "AGC Electronics EUV mask blank plant",
+    "to": "Carmeuse Annville operation",
+    "days_scipy": 5.121,
+    "days_networkx": 5.121,
+    "route": [
+      "AGC Electronics EUV mask blank plant [READY_TO_SHIP]",
+      "Fukushima Airport [DELIVERED]",
+      "Fukushima Airport [READY_TO_SENT_OUT]",
+      "Harrisburg International Airport [DELIVERED]",
+      "Harrisburg International Airport [READY_TO_SENT_OUT]",
+      "Carmeuse Annville operation [DELIVERED]"
+    ]
+  },
+  "baseline": {
+    "gpu_lead_time_days": 296.36,
+    "critical_path": [
+      {
+        "component": "0",
+        "name": "Discrete graphics card",
+        "site": "PUBLIC_SITE:6c6083f949bf",
+        "ready_day": 296.36,
+        "mfg_days": 10.0,
+        "inbound_transport_days": 2.05
+      },
+      {
+        "component": "1",
+        "name": "Populated graphics-card PCB assembly",
+        "site": "PUBLIC_SITE:659e894449a0",
+        "ready_day": 284.31,
+        "mfg_days": 10.0,
+        "inbound_transport_days": 4.66
+      },
+      {
+        "component": "1.2",
+        "name": "Packaged and tested GPU device",
+        "site": "PUBLIC_SITE:2f4651488486",
+        "ready_day": 269.65,
+        "mfg_days": 21.0,
+        "inbound_transport_days": 4.6
+      },
+      {
+        "component": "LD:assembly_packaging_testing",
+        "name": "GPU package assembly and test",
+        "site": "PUBLIC_SITE:47c1c83edf48",
+        "ready_day": 244.05,
+        "mfg_days": 21.0,
+        "inbound_transport_days": 4.54
+      },
+      {
+        "component": "LD:logic_die_fabricated",
+        "name": "Fabricated bare GPU die",
+        "site": "PUBLIC_SITE:5e13562482aa",
+        "ready_day": 218.51,
+        "mfg_days": 112.0
+      },
+      {
+        "component": "LD:fabrication",
+        "name": "Semiconductor wafer fabrication",
+        "site": null,
+        "bridged": true,
+        "inbound_transport_days": 4.58
+      },
+      {
+        "component": "LD:photoresists",
+        "name": "Photoresists",
+        "site": "PUBLIC_SITE:fa7b56f5f804",
+        "ready_day": 101.93,
+        "mfg_days": 12.0,
+        "inbound_transport_days": 4.62
+      },
+      {
+        "component": "LD:photoacid_generators",
+        "name": "Photoacid generators (PAGs \u2014 onium fluorosulfonates)",
+        "site": "PUBLIC_SITE:89aeb69113de",
+        "ready_day": 85.31,
+        "mfg_days": 12.0,
+        "inbound_transport_days": 5.13
+      },
+      {
+        "component": "LD:sulfuric_acid",
+        "name": "Sulfuric acid",
+        "site": "PUBLIC_SITE:8a1a399bc3e3",
+        "ready_day": 68.19,
+        "mfg_days": 12.0,
+        "inbound_transport_days": 5.12
+      },
+      {
+        "component": "LD:deionized_water_coolant",
+        "name": "Purified process water for coolant/slurry use",
+        "site": "PUBLIC_SITE:b646d210b5c9",
+        "ready_day": 51.07,
+        "mfg_days": 12.0,
+        "inbound_transport_days": 5.03
+      },
+      {
+        "component": "LD:ion_exchange_resins",
+        "name": "Polystyrene-divinylbenzene ion-exchange resins",
+        "site": "PUBLIC_SITE:73d2c3bfd3cd",
+        "ready_day": 34.04,
+        "mfg_days": 10.0,
+        "inbound_transport_days": 4.99
+      },
+      {
+        "component": "LD:ethylene",
+        "name": "Ethylene",
+        "site": "PUBLIC_SITE:5a4de59bc4f2",
+        "ready_day": 19.05,
+        "mfg_days": 10.0,
+        "inbound_transport_days": 2.05
+      },
+      {
+        "component": "RAW-NATURAL-GAS",
+        "name": "Natural Gas (Methane / Ethane / Propane & NGLs)",
+        "site": "PUBLIC_SITE:7e62fac73889",
+        "ready_day": 7.0,
+        "mfg_days": 7.0
+      }
+    ],
+    "unmodelled_leaves": [
+      "REVIEW:anthraquinone",
+      "REVIEW:polyol"
+    ]
+  },
+  "single_site_failures": {
+    "count": 64,
+    "sites": [
+      "Aramco Fadhili gas plant",
+      "ELANTAS Beck Hamburg Plant",
+      "Monolithic Power Systems Chengdu Manufacturing Facility",
+      "Texas Instruments RFAB (Richardson Wafer Fab)",
+      "Fralock Valencia specialty materials manufacturing",
+      "Taya Group Tainan Magnet Wire Plant",
+      "Rochester Silver Works Precious Metals Refinery",
+      "Nippon Atomized Metal Powders Sendai Metal Powder Plant",
+      "RBC Bearings Precision Bearing & Shaft Plant",
+      "Sherwin-Williams Coatings Manufacturing Facility",
+      "Gunsan BPA plant",
+      "Furukawa Electric Nikko Copper Works",
+      "INEOS Inovyn Tavaux Chemical Complex",
+      "Palit Microsystems Dongguan Manufacturing Facility",
+      "Kiyomine Metal Industry Precision Stamping Plant",
+      "MacDermid Alpha Electronics Solutions Waterbury Plant",
+      "Amkor Technology Incheon Factory",
+      "MP Materials Mountain Pass mine and processing",
+      "La Porte syngas and methanol unit",
+      "Tharisa mine and concentration plants",
+      "Outokumpu Tornio stainless plant",
+      "TE Connectivity Connector Manufacturing Facility",
+      "Morgan Advanced Materials Technical Ceramics Plant",
+      "Micrometals Anaheim Magnetic Powder Core Plant",
+      "Stallingborough pigment plant",
+      "Chemetall New Providence Surface Treatment Plant",
+      "Kure Plant",
+      "LyondellBasell Channelview North",
+      "NVIDIA GPU Logic Die Foundry Partner Manufacturing Site (TSMC Tainan Fab 18)",
+      "PC Partner Dongguan graphics assembly",
+      "Nagaoka factory",
+      "MSI Bao'an Shenzhen Manufacturing Base",
+      "Kaiser Trentwood Works",
+      "Panasonic Industry Copper-Clad Laminate & Prepreg Plant",
+      "Rio Tinto Boron mine and refinery",
+      "Rubicon Technology Sapphire Crystal Growth Plant",
+      "LANXESS Leverkusen Ion Exchange Resins Plant",
+      "Semblex Cold-Headed Fastener Plant",
+      "Lucas-Milhaupt Cudahy Brazing Alloy Plant",
+      "Denka Omuta Plant",
+      "Arai Plant",
+      "MG Chemicals Burlington Manufacturing Plant",
+      "BHP Olympic Dam mine and refinery",
+      "San-Apro Kyoto Photoacid Generator Plant",
+      "Sakai Chemical Sakai Barium & Dielectric Plant",
+      "Taiyo Holdings Ranzan Solder Mask & Dry Film Plant",
+      "Nippon Steel Kimitsu Works",
+      "Almonty Sangdong mine and processing plant",
+      "Covestro Leverkusen Chempark Plant",
+      "Tech Ceramic Technical Ceramics Plant",
+      "Kurita Water Industries Kumamoto Ultrapure Water Plant",
+      "Vale Port Colborne refinery",
+      "Molex Lisle Connector Manufacturing Facility",
+      "EKWB Ljubljana Manufacturing Facility",
+      "Constellium Neuf-Brisach Rolled Products Plant",
+      "Nuvoton Technology Hsinchu Fab",
+      "Columbia Chemical Brunswick Manufacturing Plant",
+      "Minsur San Rafael mine",
+      "Celanese Bishop Engineering Polymers Plant",
+      "Orbia Fluor & Energy Materials Juarez / Mining Fluorspar Site",
+      "National Magnetics Group Zanesville Ferrite Plant",
+      "MinebeaMitsumi Karuizawa Precision Motor & Bearing Plant",
+      "Minsur Pisco smelter and refinery",
+      "Linde Phoenix existing on-site gas complex"
+    ],
+    "seconds": 3.2
+  },
+  "min_node_cut_or_view": {
+    "graph_nodes": 485,
+    "graph_edges": 5575,
+    "cut_size": 45,
+    "cut_components": [
+      [
+        "RAW-NATURAL-GAS",
+        4
+      ],
+      [
+        "RAW-COBALT-ORE",
+        4
+      ],
+      [
+        "RAW-PGM-ORE",
+        4
+      ],
+      [
+        "RAW-HALITE-BRINE",
+        3
+      ],
+      [
+        "RAW-QUARTZ",
+        3
+      ],
+      [
+        "RAW-LIMESTONE",
+        2
+      ],
+      [
+        "RAW-BAUXITE",
+        2
+      ],
+      [
+        "RAW-COAL-CARBON",
+        2
+      ],
+      [
+        "RAW-CRUDE-OIL",
+        2
+      ],
+      [
+        "RAW-GOLD-ORE",
+        2
+      ]
+    ],
+    "note": "Max-flow cut treats inputs as alternatives (OR); the single-site test above is AND-aware."
+  },
+  "monte_carlo": {
+    "runs": 200,
+    "seconds_per_run": 0.79,
+    "mean_days": 295.73,
+    "p5_days": 277.15,
+    "p95_days": 317.15
+  },
+  "scenario_taiwan_offline": {
+    "sites_removed": 25,
+    "hubs_removed": 17,
+    "gpu_lead_time_days": null,
+    "production_possible": false
+  }
+}
