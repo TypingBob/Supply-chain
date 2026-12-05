@@ -1,0 +1,2 @@
+facility_id,facility_name,mfg_process_tier,min_days,likely_days,max_days,basis,source_ids
+PUBLIC_SITE:5e13562482aa,NVIDIA GPU Logic Die Foundry Partner Manufacturing Site (TSMC Tainan Fab 18),frontend_semiconductor_wafer_fab,84,112,140,"Advanced-node wafer fabrication cycle 12-20 weeks (SIA 2021: ~12 weeks typical, 14-20 weeks advanced); likely = 16 weeks midpoint. Replaces the 10-day general_industrial_manufacturing tier value.",SRC_SIA_CYCLE
