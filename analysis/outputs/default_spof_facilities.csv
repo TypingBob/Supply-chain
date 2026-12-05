@@ -1,0 +1,26 @@
+facility_id,facility_name,spof_trial_count,share_of_buildable
+ATOMIC:BOM_PROVIDER:001,Amphenol (atomic),550,1.0000
+ATOMIC:PUBLIC:05d1b0984f3c,Panasonic Industry (atomic),550,1.0000
+ATOMIC:PUBLIC:08bca3e55717,Texas Instruments (atomic),550,1.0000
+ATOMIC:PUBLIC:0c68f18c512e,Kiyomine Metal Industry (atomic),550,1.0000
+ATOMIC:PUBLIC:0cb9d6dab4a8,Taiyo Holdings (atomic),550,1.0000
+ATOMIC:PUBLIC:0f5365d8b53c,EK Water Blocks (atomic),550,1.0000
+ATOMIC:PUBLIC:141d10b383cd,Metaux Speciaux / MSSA (atomic),550,1.0000
+ATOMIC:PUBLIC:2026c2072457,Constellium (atomic),550,1.0000
+ATOMIC:PUBLIC:2700b3375146,San-Apro (atomic),550,1.0000
+ATOMIC:PUBLIC:2e4cb2b12b31,Micrometals (atomic),550,1.0000
+ATOMIC:PUBLIC:3157e08b38ee,Furukawa Electric (atomic),550,1.0000
+ATOMIC:PUBLIC:33de51a44471,Taya Group (atomic),550,1.0000
+ATOMIC:PUBLIC:3a2cb657e4cf,LANXESS (atomic),550,1.0000
+ATOMIC:PUBLIC:3b0a0603b9a7,Columbia Chemical (atomic),550,1.0000
+ATOMIC:PUBLIC:3b2542062c42,Rochester Silver Works (atomic),550,1.0000
+ATOMIC:PUBLIC:3d29d3556846,MacDermid Alpha (atomic),550,1.0000
+ATOMIC:PUBLIC:41677d484d36,INEOS Inovyn (atomic),550,1.0000
+ATOMIC:PUBLIC:522c4afe3ef0,Lapmaster Wolters (atomic),550,1.0000
+ATOMIC:PUBLIC:5c8411654c2c,Molex (atomic),550,1.0000
+ATOMIC:PUBLIC:6a780680a34f,BASF (atomic),550,1.0000
+ATOMIC:PUBLIC:7259e3dae40d,ELANTAS (atomic),550,1.0000
+ATOMIC:PUBLIC:751d7232841f,Treibacher Industrie (atomic),550,1.0000
+ATOMIC:PUBLIC:7f1d49243ee6,MSI (atomic),550,1.0000
+ATOMIC:PUBLIC:87fb4fe50c1b,Celanese (atomic),550,1.0000
+ATOMIC:PUBLIC:8939130ee87a,TE Connectivity (atomic),550,1.0000

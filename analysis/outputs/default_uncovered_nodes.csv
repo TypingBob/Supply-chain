@@ -1,0 +1,26 @@
+node_id,node_name,uncovered_trial_count,share_of_failures
+7,Cooler shroud,16,0.0356
+1.2,Packaged and tested GPU device,14,0.0311
+SC-PU-COATING,Acrylic-Polyurethane Matte Protective Shroud Coating,14,0.0311
+3,Graphics-card backplate,13,0.0289
+PM-CARBON-STEEL,BOF Carbon & Alloy Steel Billet,12,0.0267
+PM-FAB-CHEM,"Semiconductor Lithography Resists, Etch Gases & CMP Slurries",12,0.0267
+6.1,HDMI Port,11,0.0244
+DC-PET-LINER,Disposable Silicone-Coated PET Protective Release Liners,11,0.0244
+LD:bisphenol_a,Bisphenol-A (BPA),11,0.0244
+LD:copper,Copper,11,0.0244
+LD:diamond_sic_slurry_glycol,Diamond/SiC abrasive slurry and glycol carrier,11,0.0244
+LD:ethylene_glycol,Ethylene / propylene glycol carrier,11,0.0244
+DC-DICING-BLADE,Disposable Diamond Wafer Dicing Blades & CMP Slurry,9,0.0200
+LD:aluminum,High-purity aluminium metal feedstock,9,0.0200
+LD:coal_tar_pitch,Coal tar pitch binder,9,0.0200
+PM-E-GLASS,Woven E-Glass Fiberglass Cloth & Chopped Strands,9,0.0200
+5.1,Connector,8,0.0178
+6.2,DisplayPort,8,0.0178
+LD:alumina,Alumina,8,0.0178
+LD:deionized_water_coolant,Purified process water for coolant/slurry use,8,0.0178
+LD:epichlorohydrin,Epichlorohydrin,8,0.0178
+LD:sic_lapping_slurry,Silicon-carbide abrasive lapping slurry,8,0.0178
+PM-PBT-POLYMER,Polybutylene Terephthalate (PBT) Engineering Resin,8,0.0178
+PM-WC-COBALT,Sintered Tungsten Carbide-Cobalt (WC-Co) Hardmetal,8,0.0178
+5,Board-side auxiliary power connector assembly,7,0.0156

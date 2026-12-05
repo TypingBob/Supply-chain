@@ -1,0 +1,1367 @@
+{
+  "inventory": {
+    "reviewed_path": "/Users/aaryakhanna/Documents/GitHub/Supply-chain/update/reviewed_supply_chain_structure.json",
+    "mfg_times_path": "/Users/aaryakhanna/Documents/GitHub/Supply-chain/update/manufacturing_time_edges.json",
+    "shock_unit": "facility",
+    "kill_semantics": "dead facility => remove all DELIVERED\u2192READY_TO_SHIP/SENT_OUT process edges; facility unavailable as supply option",
+    "n_nodes": 198,
+    "n_bom_edges": 412,
+    "n_process_edges": 429,
+    "n_real_process_edges": 307,
+    "n_synthetic_process_edges": 122,
+    "n_facilities": 429,
+    "n_real_facilities": 307,
+    "n_atomic_facilities": 122,
+    "n_nodes_with_options": 184,
+    "n_nodes_without_options": 14,
+    "selected_scope": "Representative CZ silicon-wafer route and substrate-based flip-chip logic packaging; not an exact branded GPU BOM",
+    "readiness": "Semantic review draft, NOT a verified full process or transport network",
+    "single_facility_nodes": 77,
+    "multi_facility_nodes": 107,
+    "facilities_with_mfg_duration": 307,
+    "nodes_with_positive_duration": 117,
+    "baseline_lead_time_days": 249.0
+  },
+  "default_scenario": {
+    "f_rate": 0.01,
+    "n_trials": 1000,
+    "seed": 7,
+    "baseline_lead_time_days": 249.0,
+    "kill_mode": "remove_process_edges_only",
+    "n_process_edges_total": 429,
+    "p_buildable": 0.55,
+    "p_buildable_se": 0.015732132722552274,
+    "n_buildable": 550,
+    "mean_lead_time": 249.0,
+    "mean_added_lead_time": 0.0,
+    "p50_added_lead_time": 0.0,
+    "p90_added_lead_time": 0.0,
+    "mean_nodes_partially_hit": 6.823636363636363,
+    "mean_process_edges_removed": 4.267,
+    "residual_spof_rate_among_buildable": 1.0,
+    "top_spof_facilities": [
+      [
+        "ATOMIC:BOM_PROVIDER:001",
+        550
+      ],
+      [
+        "ATOMIC:PUBLIC:05d1b0984f3c",
+        550
+      ],
+      [
+        "ATOMIC:PUBLIC:08bca3e55717",
+        550
+      ],
+      [
+        "ATOMIC:PUBLIC:0c68f18c512e",
+        550
+      ],
+      [
+        "ATOMIC:PUBLIC:0cb9d6dab4a8",
+        550
+      ],
+      [
+        "ATOMIC:PUBLIC:0f5365d8b53c",
+        550
+      ],
+      [
+        "ATOMIC:PUBLIC:141d10b383cd",
+        550
+      ],
+      [
+        "ATOMIC:PUBLIC:2026c2072457",
+        550
+      ],
+      [
+        "ATOMIC:PUBLIC:2700b3375146",
+        550
+      ],
+      [
+        "ATOMIC:PUBLIC:2e4cb2b12b31",
+        550
+      ],
+      [
+        "ATOMIC:PUBLIC:3157e08b38ee",
+        550
+      ],
+      [
+        "ATOMIC:PUBLIC:33de51a44471",
+        550
+      ],
+      [
+        "ATOMIC:PUBLIC:3a2cb657e4cf",
+        550
+      ],
+      [
+        "ATOMIC:PUBLIC:3b0a0603b9a7",
+        550
+      ],
+      [
+        "ATOMIC:PUBLIC:3b2542062c42",
+        550
+      ],
+      [
+        "ATOMIC:PUBLIC:3d29d3556846",
+        550
+      ],
+      [
+        "ATOMIC:PUBLIC:41677d484d36",
+        550
+      ],
+      [
+        "ATOMIC:PUBLIC:522c4afe3ef0",
+        550
+      ],
+      [
+        "ATOMIC:PUBLIC:5c8411654c2c",
+        550
+      ],
+      [
+        "ATOMIC:PUBLIC:6a780680a34f",
+        550
+      ],
+      [
+        "ATOMIC:PUBLIC:7259e3dae40d",
+        550
+      ],
+      [
+        "ATOMIC:PUBLIC:751d7232841f",
+        550
+      ],
+      [
+        "ATOMIC:PUBLIC:7f1d49243ee6",
+        550
+      ],
+      [
+        "ATOMIC:PUBLIC:87fb4fe50c1b",
+        550
+      ],
+      [
+        "ATOMIC:PUBLIC:8939130ee87a",
+        550
+      ]
+    ],
+    "top_uncovered_nodes": [
+      [
+        "7",
+        16
+      ],
+      [
+        "1.2",
+        14
+      ],
+      [
+        "SC-PU-COATING",
+        14
+      ],
+      [
+        "3",
+        13
+      ],
+      [
+        "PM-CARBON-STEEL",
+        12
+      ],
+      [
+        "PM-FAB-CHEM",
+        12
+      ],
+      [
+        "6.1",
+        11
+      ],
+      [
+        "DC-PET-LINER",
+        11
+      ],
+      [
+        "LD:bisphenol_a",
+        11
+      ],
+      [
+        "LD:copper",
+        11
+      ],
+      [
+        "LD:diamond_sic_slurry_glycol",
+        11
+      ],
+      [
+        "LD:ethylene_glycol",
+        11
+      ],
+      [
+        "DC-DICING-BLADE",
+        9
+      ],
+      [
+        "LD:aluminum",
+        9
+      ],
+      [
+        "LD:coal_tar_pitch",
+        9
+      ],
+      [
+        "PM-E-GLASS",
+        9
+      ],
+      [
+        "5.1",
+        8
+      ],
+      [
+        "6.2",
+        8
+      ],
+      [
+        "LD:alumina",
+        8
+      ],
+      [
+        "LD:deionized_water_coolant",
+        8
+      ],
+      [
+        "LD:epichlorohydrin",
+        8
+      ],
+      [
+        "LD:sic_lapping_slurry",
+        8
+      ],
+      [
+        "PM-PBT-POLYMER",
+        8
+      ],
+      [
+        "PM-WC-COBALT",
+        8
+      ],
+      [
+        "5",
+        7
+      ]
+    ]
+  },
+  "grid": [
+    {
+      "f_rate": 0.0025,
+      "n_trials": 1000,
+      "seed": 106,
+      "baseline_lead_time_days": 249.0,
+      "kill_mode": "remove_process_edges_only",
+      "n_process_edges_total": 429,
+      "p_buildable": 0.857,
+      "p_buildable_se": 0.011070275515993268,
+      "n_buildable": 857,
+      "mean_lead_time": 249.0,
+      "mean_added_lead_time": 0.0,
+      "p50_added_lead_time": 0.0,
+      "p90_added_lead_time": 0.0,
+      "mean_nodes_partially_hit": 1.7187864644107351,
+      "mean_process_edges_removed": 1.062,
+      "residual_spof_rate_among_buildable": 1.0,
+      "top_spof_facilities": [
+        [
+          "ATOMIC:BOM_PROVIDER:001",
+          857
+        ],
+        [
+          "ATOMIC:PUBLIC:05d1b0984f3c",
+          857
+        ],
+        [
+          "ATOMIC:PUBLIC:08bca3e55717",
+          857
+        ],
+        [
+          "ATOMIC:PUBLIC:0c68f18c512e",
+          857
+        ],
+        [
+          "ATOMIC:PUBLIC:0cb9d6dab4a8",
+          857
+        ],
+        [
+          "ATOMIC:PUBLIC:0f5365d8b53c",
+          857
+        ],
+        [
+          "ATOMIC:PUBLIC:141d10b383cd",
+          857
+        ],
+        [
+          "ATOMIC:PUBLIC:2026c2072457",
+          857
+        ],
+        [
+          "ATOMIC:PUBLIC:2700b3375146",
+          857
+        ],
+        [
+          "ATOMIC:PUBLIC:2e4cb2b12b31",
+          857
+        ],
+        [
+          "ATOMIC:PUBLIC:3157e08b38ee",
+          857
+        ],
+        [
+          "ATOMIC:PUBLIC:33de51a44471",
+          857
+        ],
+        [
+          "ATOMIC:PUBLIC:3a2cb657e4cf",
+          857
+        ],
+        [
+          "ATOMIC:PUBLIC:3b0a0603b9a7",
+          857
+        ],
+        [
+          "ATOMIC:PUBLIC:3b2542062c42",
+          857
+        ],
+        [
+          "ATOMIC:PUBLIC:3d29d3556846",
+          857
+        ],
+        [
+          "ATOMIC:PUBLIC:41677d484d36",
+          857
+        ],
+        [
+          "ATOMIC:PUBLIC:522c4afe3ef0",
+          857
+        ],
+        [
+          "ATOMIC:PUBLIC:5c8411654c2c",
+          857
+        ],
+        [
+          "ATOMIC:PUBLIC:6a780680a34f",
+          857
+        ],
+        [
+          "ATOMIC:PUBLIC:7259e3dae40d",
+          857
+        ],
+        [
+          "ATOMIC:PUBLIC:751d7232841f",
+          857
+        ],
+        [
+          "ATOMIC:PUBLIC:7f1d49243ee6",
+          857
+        ],
+        [
+          "ATOMIC:PUBLIC:87fb4fe50c1b",
+          857
+        ],
+        [
+          "ATOMIC:PUBLIC:8939130ee87a",
+          857
+        ]
+      ],
+      "top_uncovered_nodes": [
+        [
+          "1.2",
+          6
+        ],
+        [
+          "DC-PHOTORESIST",
+          6
+        ],
+        [
+          "LD:sodium_metal",
+          6
+        ],
+        [
+          "SC-MAGNET-WIRE",
+          6
+        ],
+        [
+          "LD:deionized_water_coolant",
+          5
+        ],
+        [
+          "LD:epichlorohydrin",
+          5
+        ],
+        [
+          "6.2",
+          4
+        ],
+        [
+          "8.2",
+          4
+        ],
+        [
+          "DC-ANODIZE-CHEM",
+          4
+        ],
+        [
+          "LD:diamond_sic_slurry_glycol",
+          4
+        ],
+        [
+          "PM-POLYIMIDE",
+          4
+        ],
+        [
+          "SC-AG-BRAZE",
+          4
+        ],
+        [
+          "SC-OFC-COPPER",
+          4
+        ],
+        [
+          "2.6",
+          3
+        ],
+        [
+          "DC-STAMP-LUBE",
+          3
+        ],
+        [
+          "LD:ceria_abrasive",
+          3
+        ],
+        [
+          "LD:coal_tar_pitch",
+          3
+        ],
+        [
+          "LD:sodium_silicate",
+          3
+        ],
+        [
+          "PM-STAINLESS-STEEL",
+          3
+        ],
+        [
+          "SC-AL-FIN-STOCK",
+          3
+        ],
+        [
+          "SC-AL-PLATE",
+          3
+        ],
+        [
+          "SC-CU-WICK",
+          3
+        ],
+        [
+          "SC-FE-POWDER-CORE",
+          3
+        ],
+        [
+          "0",
+          2
+        ],
+        [
+          "3",
+          2
+        ]
+      ]
+    },
+    {
+      "f_rate": 0.005,
+      "n_trials": 1000,
+      "seed": 206,
+      "baseline_lead_time_days": 249.0,
+      "kill_mode": "remove_process_edges_only",
+      "n_process_edges_total": 429,
+      "p_buildable": 0.738,
+      "p_buildable_se": 0.013905250806799567,
+      "n_buildable": 738,
+      "mean_lead_time": 249.0,
+      "mean_added_lead_time": 0.0,
+      "p50_added_lead_time": 0.0,
+      "p90_added_lead_time": 0.0,
+      "mean_nodes_partially_hit": 3.643631436314363,
+      "mean_process_edges_removed": 2.152,
+      "residual_spof_rate_among_buildable": 1.0,
+      "top_spof_facilities": [
+        [
+          "ATOMIC:BOM_PROVIDER:001",
+          738
+        ],
+        [
+          "ATOMIC:PUBLIC:05d1b0984f3c",
+          738
+        ],
+        [
+          "ATOMIC:PUBLIC:08bca3e55717",
+          738
+        ],
+        [
+          "ATOMIC:PUBLIC:0c68f18c512e",
+          738
+        ],
+        [
+          "ATOMIC:PUBLIC:0cb9d6dab4a8",
+          738
+        ],
+        [
+          "ATOMIC:PUBLIC:0f5365d8b53c",
+          738
+        ],
+        [
+          "ATOMIC:PUBLIC:141d10b383cd",
+          738
+        ],
+        [
+          "ATOMIC:PUBLIC:2026c2072457",
+          738
+        ],
+        [
+          "ATOMIC:PUBLIC:2700b3375146",
+          738
+        ],
+        [
+          "ATOMIC:PUBLIC:2e4cb2b12b31",
+          738
+        ],
+        [
+          "ATOMIC:PUBLIC:3157e08b38ee",
+          738
+        ],
+        [
+          "ATOMIC:PUBLIC:33de51a44471",
+          738
+        ],
+        [
+          "ATOMIC:PUBLIC:3a2cb657e4cf",
+          738
+        ],
+        [
+          "ATOMIC:PUBLIC:3b0a0603b9a7",
+          738
+        ],
+        [
+          "ATOMIC:PUBLIC:3b2542062c42",
+          738
+        ],
+        [
+          "ATOMIC:PUBLIC:3d29d3556846",
+          738
+        ],
+        [
+          "ATOMIC:PUBLIC:41677d484d36",
+          738
+        ],
+        [
+          "ATOMIC:PUBLIC:522c4afe3ef0",
+          738
+        ],
+        [
+          "ATOMIC:PUBLIC:5c8411654c2c",
+          738
+        ],
+        [
+          "ATOMIC:PUBLIC:6a780680a34f",
+          738
+        ],
+        [
+          "ATOMIC:PUBLIC:7259e3dae40d",
+          738
+        ],
+        [
+          "ATOMIC:PUBLIC:751d7232841f",
+          738
+        ],
+        [
+          "ATOMIC:PUBLIC:7f1d49243ee6",
+          738
+        ],
+        [
+          "ATOMIC:PUBLIC:87fb4fe50c1b",
+          738
+        ],
+        [
+          "ATOMIC:PUBLIC:8939130ee87a",
+          738
+        ]
+      ],
+      "top_uncovered_nodes": [
+        [
+          "DC-PHOTORESIST",
+          10
+        ],
+        [
+          "6.2",
+          8
+        ],
+        [
+          "0",
+          7
+        ],
+        [
+          "DC-DICING-BLADE",
+          7
+        ],
+        [
+          "DC-PET-LINER",
+          7
+        ],
+        [
+          "LD:coal_tar_pitch",
+          7
+        ],
+        [
+          "PM-ACRYLIC-PU",
+          7
+        ],
+        [
+          "PM-ZIRCONIA",
+          7
+        ],
+        [
+          "SC-SS-SHAFT",
+          7
+        ],
+        [
+          "DC-ANODIZE-CHEM",
+          6
+        ],
+        [
+          "LD:ceria_abrasive",
+          6
+        ],
+        [
+          "LD:deionized_water_coolant",
+          6
+        ],
+        [
+          "LD:ethylene_glycol",
+          6
+        ],
+        [
+          "SC-AG-BRAZE",
+          6
+        ],
+        [
+          "SC-FAN-DRIVER-IC",
+          6
+        ],
+        [
+          "2.6",
+          5
+        ],
+        [
+          "DC-ENIG-CHEM",
+          5
+        ],
+        [
+          "LD:alumina",
+          5
+        ],
+        [
+          "LD:diamond_sic_slurry_glycol",
+          5
+        ],
+        [
+          "LD:epichlorohydrin",
+          5
+        ],
+        [
+          "LD:ion_exchange_resins",
+          5
+        ],
+        [
+          "LD:photoacid_generators",
+          5
+        ],
+        [
+          "LD:soda_ash",
+          5
+        ],
+        [
+          "SC-AL-PLATE",
+          5
+        ],
+        [
+          "3",
+          4
+        ]
+      ]
+    },
+    {
+      "f_rate": 0.01,
+      "n_trials": 1000,
+      "seed": 306,
+      "baseline_lead_time_days": 249.0,
+      "kill_mode": "remove_process_edges_only",
+      "n_process_edges_total": 429,
+      "p_buildable": 0.529,
+      "p_buildable_se": 0.01578477114183161,
+      "n_buildable": 529,
+      "mean_lead_time": 249.0,
+      "mean_added_lead_time": 0.0,
+      "p50_added_lead_time": 0.0,
+      "p90_added_lead_time": 0.0,
+      "mean_nodes_partially_hit": 7.153119092627599,
+      "mean_process_edges_removed": 4.443,
+      "residual_spof_rate_among_buildable": 1.0,
+      "top_spof_facilities": [
+        [
+          "ATOMIC:BOM_PROVIDER:001",
+          529
+        ],
+        [
+          "ATOMIC:PUBLIC:05d1b0984f3c",
+          529
+        ],
+        [
+          "ATOMIC:PUBLIC:08bca3e55717",
+          529
+        ],
+        [
+          "ATOMIC:PUBLIC:0c68f18c512e",
+          529
+        ],
+        [
+          "ATOMIC:PUBLIC:0cb9d6dab4a8",
+          529
+        ],
+        [
+          "ATOMIC:PUBLIC:0f5365d8b53c",
+          529
+        ],
+        [
+          "ATOMIC:PUBLIC:141d10b383cd",
+          529
+        ],
+        [
+          "ATOMIC:PUBLIC:2026c2072457",
+          529
+        ],
+        [
+          "ATOMIC:PUBLIC:2700b3375146",
+          529
+        ],
+        [
+          "ATOMIC:PUBLIC:2e4cb2b12b31",
+          529
+        ],
+        [
+          "ATOMIC:PUBLIC:3157e08b38ee",
+          529
+        ],
+        [
+          "ATOMIC:PUBLIC:33de51a44471",
+          529
+        ],
+        [
+          "ATOMIC:PUBLIC:3a2cb657e4cf",
+          529
+        ],
+        [
+          "ATOMIC:PUBLIC:3b0a0603b9a7",
+          529
+        ],
+        [
+          "ATOMIC:PUBLIC:3b2542062c42",
+          529
+        ],
+        [
+          "ATOMIC:PUBLIC:3d29d3556846",
+          529
+        ],
+        [
+          "ATOMIC:PUBLIC:41677d484d36",
+          529
+        ],
+        [
+          "ATOMIC:PUBLIC:522c4afe3ef0",
+          529
+        ],
+        [
+          "ATOMIC:PUBLIC:5c8411654c2c",
+          529
+        ],
+        [
+          "ATOMIC:PUBLIC:6a780680a34f",
+          529
+        ],
+        [
+          "ATOMIC:PUBLIC:7259e3dae40d",
+          529
+        ],
+        [
+          "ATOMIC:PUBLIC:751d7232841f",
+          529
+        ],
+        [
+          "ATOMIC:PUBLIC:7f1d49243ee6",
+          529
+        ],
+        [
+          "ATOMIC:PUBLIC:87fb4fe50c1b",
+          529
+        ],
+        [
+          "ATOMIC:PUBLIC:8939130ee87a",
+          529
+        ]
+      ],
+      "top_uncovered_nodes": [
+        [
+          "LD:diamond_sic_slurry_glycol",
+          16
+        ],
+        [
+          "2.6",
+          14
+        ],
+        [
+          "3",
+          14
+        ],
+        [
+          "5",
+          14
+        ],
+        [
+          "6.2",
+          14
+        ],
+        [
+          "DC-STAMP-LUBE",
+          13
+        ],
+        [
+          "LD:copper",
+          13
+        ],
+        [
+          "PM-PBT-POLYMER",
+          13
+        ],
+        [
+          "7",
+          12
+        ],
+        [
+          "LD:ceria_abrasive",
+          12
+        ],
+        [
+          "LD:sodium_metal",
+          12
+        ],
+        [
+          "LD:sodium_silicate",
+          11
+        ],
+        [
+          "PM-ZIRCONIA",
+          11
+        ],
+        [
+          "1.2",
+          10
+        ],
+        [
+          "LD:aluminum",
+          10
+        ],
+        [
+          "PM-FAB-CHEM",
+          10
+        ],
+        [
+          "6.1",
+          9
+        ],
+        [
+          "DC-CU-ETCHANT",
+          9
+        ],
+        [
+          "LD:sic_lapping_slurry",
+          9
+        ],
+        [
+          "PM-REFINED-AG",
+          9
+        ],
+        [
+          "DC-DICING-BLADE",
+          8
+        ],
+        [
+          "DC-ENIG-CHEM",
+          8
+        ],
+        [
+          "LD:alumina",
+          8
+        ],
+        [
+          "LD:potassium_heptafluorotantalate",
+          8
+        ],
+        [
+          "PM-CARBON-STEEL",
+          8
+        ]
+      ]
+    },
+    {
+      "f_rate": 0.02,
+      "n_trials": 1000,
+      "seed": 406,
+      "baseline_lead_time_days": 249.0,
+      "kill_mode": "remove_process_edges_only",
+      "n_process_edges_total": 429,
+      "p_buildable": 0.303,
+      "p_buildable_se": 0.014532412050310162,
+      "n_buildable": 303,
+      "mean_lead_time": 249.0,
+      "mean_added_lead_time": 0.0,
+      "p50_added_lead_time": 0.0,
+      "p90_added_lead_time": 0.0,
+      "mean_nodes_partially_hit": 13.056105610561056,
+      "mean_process_edges_removed": 8.661,
+      "residual_spof_rate_among_buildable": 1.0,
+      "top_spof_facilities": [
+        [
+          "ATOMIC:BOM_PROVIDER:001",
+          303
+        ],
+        [
+          "ATOMIC:PUBLIC:05d1b0984f3c",
+          303
+        ],
+        [
+          "ATOMIC:PUBLIC:08bca3e55717",
+          303
+        ],
+        [
+          "ATOMIC:PUBLIC:0c68f18c512e",
+          303
+        ],
+        [
+          "ATOMIC:PUBLIC:0cb9d6dab4a8",
+          303
+        ],
+        [
+          "ATOMIC:PUBLIC:0f5365d8b53c",
+          303
+        ],
+        [
+          "ATOMIC:PUBLIC:141d10b383cd",
+          303
+        ],
+        [
+          "ATOMIC:PUBLIC:2026c2072457",
+          303
+        ],
+        [
+          "ATOMIC:PUBLIC:2700b3375146",
+          303
+        ],
+        [
+          "ATOMIC:PUBLIC:2e4cb2b12b31",
+          303
+        ],
+        [
+          "ATOMIC:PUBLIC:3157e08b38ee",
+          303
+        ],
+        [
+          "ATOMIC:PUBLIC:33de51a44471",
+          303
+        ],
+        [
+          "ATOMIC:PUBLIC:3a2cb657e4cf",
+          303
+        ],
+        [
+          "ATOMIC:PUBLIC:3b0a0603b9a7",
+          303
+        ],
+        [
+          "ATOMIC:PUBLIC:3b2542062c42",
+          303
+        ],
+        [
+          "ATOMIC:PUBLIC:3d29d3556846",
+          303
+        ],
+        [
+          "ATOMIC:PUBLIC:41677d484d36",
+          303
+        ],
+        [
+          "ATOMIC:PUBLIC:522c4afe3ef0",
+          303
+        ],
+        [
+          "ATOMIC:PUBLIC:5c8411654c2c",
+          303
+        ],
+        [
+          "ATOMIC:PUBLIC:6a780680a34f",
+          303
+        ],
+        [
+          "ATOMIC:PUBLIC:7259e3dae40d",
+          303
+        ],
+        [
+          "ATOMIC:PUBLIC:751d7232841f",
+          303
+        ],
+        [
+          "ATOMIC:PUBLIC:7f1d49243ee6",
+          303
+        ],
+        [
+          "ATOMIC:PUBLIC:87fb4fe50c1b",
+          303
+        ],
+        [
+          "ATOMIC:PUBLIC:8939130ee87a",
+          303
+        ]
+      ],
+      "top_uncovered_nodes": [
+        [
+          "1.2",
+          22
+        ],
+        [
+          "6.1",
+          22
+        ],
+        [
+          "LD:ceria_abrasive",
+          22
+        ],
+        [
+          "7",
+          20
+        ],
+        [
+          "LD:copper",
+          20
+        ],
+        [
+          "8.2",
+          19
+        ],
+        [
+          "0",
+          18
+        ],
+        [
+          "LD:diamond_sic_slurry_glycol",
+          18
+        ],
+        [
+          "LD:sodium_silicate",
+          18
+        ],
+        [
+          "PM-E-GLASS",
+          18
+        ],
+        [
+          "2.6",
+          17
+        ],
+        [
+          "3",
+          16
+        ],
+        [
+          "LD:coal_tar_pitch",
+          16
+        ],
+        [
+          "LD:epichlorohydrin",
+          16
+        ],
+        [
+          "LD:sodium_metal",
+          16
+        ],
+        [
+          "5",
+          15
+        ],
+        [
+          "5.1",
+          14
+        ],
+        [
+          "6.2",
+          14
+        ],
+        [
+          "DC-PET-LINER",
+          14
+        ],
+        [
+          "LD:bisphenol_a",
+          14
+        ],
+        [
+          "LD:potassium_heptafluorotantalate",
+          14
+        ],
+        [
+          "LD:sic_lapping_slurry",
+          14
+        ],
+        [
+          "DC-CU-ETCHANT",
+          13
+        ],
+        [
+          "LD:ethylene_glycol",
+          13
+        ],
+        [
+          "LD:photoacid_generators",
+          13
+        ]
+      ]
+    },
+    {
+      "f_rate": 0.03,
+      "n_trials": 1000,
+      "seed": 506,
+      "baseline_lead_time_days": 249.0,
+      "kill_mode": "remove_process_edges_only",
+      "n_process_edges_total": 429,
+      "p_buildable": 0.156,
+      "p_buildable_se": 0.011474493452871897,
+      "n_buildable": 156,
+      "mean_lead_time": 249.0,
+      "mean_added_lead_time": 0.0,
+      "p50_added_lead_time": 0.0,
+      "p90_added_lead_time": 0.0,
+      "mean_nodes_partially_hit": 20.583333333333332,
+      "mean_process_edges_removed": 12.89,
+      "residual_spof_rate_among_buildable": 1.0,
+      "top_spof_facilities": [
+        [
+          "ATOMIC:BOM_PROVIDER:001",
+          156
+        ],
+        [
+          "ATOMIC:PUBLIC:05d1b0984f3c",
+          156
+        ],
+        [
+          "ATOMIC:PUBLIC:08bca3e55717",
+          156
+        ],
+        [
+          "ATOMIC:PUBLIC:0c68f18c512e",
+          156
+        ],
+        [
+          "ATOMIC:PUBLIC:0cb9d6dab4a8",
+          156
+        ],
+        [
+          "ATOMIC:PUBLIC:0f5365d8b53c",
+          156
+        ],
+        [
+          "ATOMIC:PUBLIC:141d10b383cd",
+          156
+        ],
+        [
+          "ATOMIC:PUBLIC:2026c2072457",
+          156
+        ],
+        [
+          "ATOMIC:PUBLIC:2700b3375146",
+          156
+        ],
+        [
+          "ATOMIC:PUBLIC:2e4cb2b12b31",
+          156
+        ],
+        [
+          "ATOMIC:PUBLIC:3157e08b38ee",
+          156
+        ],
+        [
+          "ATOMIC:PUBLIC:33de51a44471",
+          156
+        ],
+        [
+          "ATOMIC:PUBLIC:3a2cb657e4cf",
+          156
+        ],
+        [
+          "ATOMIC:PUBLIC:3b0a0603b9a7",
+          156
+        ],
+        [
+          "ATOMIC:PUBLIC:3b2542062c42",
+          156
+        ],
+        [
+          "ATOMIC:PUBLIC:3d29d3556846",
+          156
+        ],
+        [
+          "ATOMIC:PUBLIC:41677d484d36",
+          156
+        ],
+        [
+          "ATOMIC:PUBLIC:522c4afe3ef0",
+          156
+        ],
+        [
+          "ATOMIC:PUBLIC:5c8411654c2c",
+          156
+        ],
+        [
+          "ATOMIC:PUBLIC:6a780680a34f",
+          156
+        ],
+        [
+          "ATOMIC:PUBLIC:7259e3dae40d",
+          156
+        ],
+        [
+          "ATOMIC:PUBLIC:751d7232841f",
+          156
+        ],
+        [
+          "ATOMIC:PUBLIC:7f1d49243ee6",
+          156
+        ],
+        [
+          "ATOMIC:PUBLIC:87fb4fe50c1b",
+          156
+        ],
+        [
+          "ATOMIC:PUBLIC:8939130ee87a",
+          156
+        ]
+      ],
+      "top_uncovered_nodes": [
+        [
+          "0",
+          33
+        ],
+        [
+          "1.2",
+          33
+        ],
+        [
+          "7",
+          32
+        ],
+        [
+          "2.6",
+          30
+        ],
+        [
+          "8.2",
+          30
+        ],
+        [
+          "5.1",
+          28
+        ],
+        [
+          "LD:epichlorohydrin",
+          25
+        ],
+        [
+          "6.1",
+          24
+        ],
+        [
+          "5",
+          23
+        ],
+        [
+          "LD:deionized_water_coolant",
+          21
+        ],
+        [
+          "LD:ion_exchange_resins",
+          21
+        ],
+        [
+          "LD:alumina",
+          20
+        ],
+        [
+          "3",
+          19
+        ],
+        [
+          "LD:copper",
+          19
+        ],
+        [
+          "LD:sic_lapping_slurry",
+          19
+        ],
+        [
+          "LD:bisphenol_a",
+          18
+        ],
+        [
+          "LD:diamond_sic_slurry_glycol",
+          18
+        ],
+        [
+          "LD:polyester_felt_backing",
+          18
+        ],
+        [
+          "LD:aluminum",
+          16
+        ],
+        [
+          "LD:potassium_heptafluorotantalate",
+          16
+        ],
+        [
+          "PM-FAB-CHEM",
+          16
+        ],
+        [
+          "LD:sodium_silicate",
+          15
+        ],
+        [
+          "LD:ceria_abrasive",
+          14
+        ],
+        [
+          "LD:sodium_metal",
+          14
+        ],
+        [
+          "6.2",
+          13
+        ]
+      ]
+    }
+  ],
+  "notes": {
+    "shock_unit": "facility (not vendor)",
+    "kill_semantics": "kill facility => remove all DELIVERED\u2192READY_TO_SHIP/SENT_OUT process edges; facility dropped from supply options. No edge-weight alteration on kill (keep/remove only).",
+    "lead_time": "baseline critical path from original process-edge weights; facility kill does not alter weights. Weight changes belong to future edge percolation.",
+    "atomic_facilities": "vendors with no site evidence become ATOMIC:{provider_id} with a synthetic DELIVERED\u2192READY_TO_SHIP process edge",
+    "deferred": "transport edge destroy/alter (storms, congestion); airport/seaport node kills; manufacturing weight delays",
+    "interpretation": "structural stress test; not a calibrated forecast"
+  }
+}
