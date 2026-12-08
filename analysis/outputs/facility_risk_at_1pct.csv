@@ -1,0 +1,566 @@
+facility_id,times_killed,times_gpu_failed,p_fail_given_killed,facility_name
+PUBLIC_SITE:5e13562482aa,18,18,1.0,NVIDIA GPU Logic Die Foundry Partner Manufacturing Site (TSMC Tainan Fab 18)
+PUBLIC_SITE:123b20977631,17,17,1.0,Nippon Atomized Metal Powders Sendai Metal Powder Plant
+PUBLIC_SITE:a55a6817805b,16,16,1.0,Covestro Leverkusen Chempark Plant
+PUBLIC_SITE:4ba474053ad8,16,16,1.0,Chemetall New Providence Surface Treatment Plant
+PUBLIC_SITE:7d29aec1ce65,15,15,1.0,Denka Omuta Plant
+PUBLIC_SITE:4ad364f01f2b,14,14,1.0,Stallingborough pigment plant
+PUBLIC_SITE:206fcdb3dc00,14,14,1.0,Gunsan BPA plant
+PUBLIC_SITE:7b7957d37e5d,14,14,1.0,Semblex Cold-Headed Fastener Plant
+PUBLIC_SITE:2bec9f3395ed,14,14,1.0,MacDermid Alpha Electronics Solutions Waterbury Plant
+PUBLIC_SITE:e77fac3ee5e0,13,13,1.0,National Magnetics Group Zanesville Ferrite Plant
+PUBLIC_SITE:088072acd243,13,13,1.0,Monolithic Power Systems Chengdu Manufacturing Facility
+PUBLIC_SITE:92aee4fcee54,13,13,1.0,Taiyo Holdings Ranzan Solder Mask & Dry Film Plant
+PUBLIC_SITE:8a02fbca9233,13,13,1.0,Sakai Chemical Sakai Barium & Dielectric Plant
+PUBLIC_SITE:20ef97830ba3,13,13,1.0,Furukawa Electric Nikko Copper Works
+PUBLIC_SITE:02651f194ada,13,13,1.0,ELANTAS Beck Hamburg Plant
+PUBLIC_SITE:b646d210b5c9,12,12,1.0,Kurita Water Industries Kumamoto Ultrapure Water Plant
+PUBLIC_SITE:13f5c01e0024,12,12,1.0,RBC Bearings Precision Bearing & Shaft Plant
+PUBLIC_SITE:1ec7a89fb29d,12,12,1.0,Sherwin-Williams Coatings Manufacturing Facility
+PUBLIC_SITE:bfcc4a016dd0,12,12,1.0,Constellium Neuf-Brisach Rolled Products Plant
+PUBLIC_SITE:8416d17d6418,12,12,1.0,MG Chemicals Burlington Manufacturing Plant
+PUBLIC_SITE:35867d4cbd1d,12,12,1.0,MP Materials Mountain Pass mine and processing
+PUBLIC_SITE:6df4a54ceae4,12,12,1.0,Kaiser Trentwood Works
+PUBLIC_SITE:5a4de59bc4f2,12,12,1.0,LyondellBasell Channelview North
+PUBLIC_SITE:0a2408064410,11,11,1.0,Texas Instruments RFAB (Richardson Wafer Fab)
+PUBLIC_SITE:eb6b3ec1cf83,11,11,1.0,MinebeaMitsumi Karuizawa Precision Motor & Bearing Plant
+PUBLIC_SITE:40a0c6fa855b,11,11,1.0,Morgan Advanced Materials Technical Ceramics Plant
+PUBLIC_SITE:2f4651488486,11,11,1.0,Amkor Technology Incheon Factory
+PUBLIC_SITE:e2182c9484e3,11,11,1.0,Orbia Fluor & Energy Materials Juarez / Mining Fluorspar Site
+PUBLIC_SITE:3f31dae4a02a,10,10,1.0,TE Connectivity Connector Manufacturing Facility
+PUBLIC_SITE:38655b23ac01,10,10,1.0,Outokumpu Tornio stainless plant
+PUBLIC_SITE:36baa6ca14ed,10,10,1.0,Tharisa mine and concentration plants
+PUBLIC_SITE:f486aa7b8cdb,10,10,1.0,Linde Phoenix existing on-site gas complex
+PUBLIC_SITE:81f6b00aa0fa,9,9,1.0,Arai Plant
+PUBLIC_SITE:50bd2cbdbcf8,9,9,1.0,Kure Plant
+PUBLIC_SITE:6670b34e144e,9,9,1.0,Nagaoka factory
+PUBLIC_SITE:73d2c3bfd3cd,9,9,1.0,LANXESS Leverkusen Ion Exchange Resins Plant
+PUBLIC_SITE:727e5bf40467,9,9,1.0,Rubicon Technology Sapphire Crystal Growth Plant
+PUBLIC_SITE:ab53f6161d2a,9,9,1.0,Tech Ceramic Technical Ceramics Plant
+PUBLIC_SITE:35c2476d55a8,9,9,1.0,La Porte syngas and methanol unit
+PUBLIC_SITE:d5acdd360fda,9,9,1.0,Columbia Chemical Brunswick Manufacturing Plant
+PUBLIC_SITE:23c06e443dff,9,9,1.0,Palit Microsystems Dongguan Manufacturing Facility
+PUBLIC_SITE:dc5bd9070646,9,9,1.0,Minsur San Rafael mine
+PUBLIC_SITE:48e407752d59,8,8,1.0,Micrometals Anaheim Magnetic Powder Core Plant
+PUBLIC_SITE:9d433d4241bf,8,8,1.0,Almonty Sangdong mine and processing plant
+PUBLIC_SITE:ba0ff767b12d,8,8,1.0,Molex Lisle Connector Manufacturing Facility
+PUBLIC_SITE:22fb7446b36a,8,8,1.0,INEOS Inovyn Tavaux Chemical Complex
+PUBLIC_SITE:6c6083f949bf,8,8,1.0,MSI Bao'an Shenzhen Manufacturing Base
+PUBLIC_SITE:b74043884a24,8,8,1.0,Vale Port Colborne refinery
+PUBLIC_SITE:6f85517778e7,8,8,1.0,Rio Tinto Boron mine and refinery
+PUBLIC_SITE:940b930622ae,8,8,1.0,Nippon Steel Kimitsu Works
+PUBLIC_SITE:f33ddb808b0b,8,8,1.0,Minsur Pisco smelter and refinery
+PUBLIC_SITE:d0ad67a2985e,7,7,1.0,Nuvoton Technology Hsinchu Fab
+PUBLIC_SITE:89aeb69113de,7,7,1.0,San-Apro Kyoto Photoacid Generator Plant
+PUBLIC_SITE:de09a6e0d725,7,7,1.0,Celanese Bishop Engineering Polymers Plant
+PUBLIC_SITE:a7618e2b71a2,7,7,1.0,Pan American Silver La Colorada Mine
+PUBLIC_SITE:0bb7d1aa2542,7,7,1.0,Fralock Valencia specialty materials manufacturing
+PUBLIC_SITE:0231a971a540,7,7,1.0,Aramco Fadhili gas plant
+PUBLIC_SITE:0f804ce2601c,7,7,1.0,Taya Group Tainan Magnet Wire Plant
+PUBLIC_SITE:7cb9bdc99408,6,6,1.0,Lucas-Milhaupt Cudahy Brazing Alloy Plant
+PUBLIC_SITE:6ee4f394904c,6,6,1.0,Panasonic Industry Copper-Clad Laminate & Prepreg Plant
+PUBLIC_SITE:10fa754e9794,5,5,1.0,Rochester Silver Works Precious Metals Refinery
+PUBLIC_SITE:25a24059c989,5,5,1.0,Kiyomine Metal Industry Precision Stamping Plant
+PUBLIC_SITE:98cc43d55a84,5,5,1.0,Birla Carbon Amreya
+PUBLIC_SITE:659e894449a0,5,5,1.0,PC Partner Dongguan graphics assembly
+PUBLIC_SITE:8721302577c7,4,4,1.0,BHP Olympic Dam mine and refinery
+PUBLIC_SITE:4dfac72fc15e,4,4,1.0,"Becancour, Quebec chlor-alkali plant"
+PUBLIC_SITE:bb33c688a930,3,3,1.0,EKWB Ljubljana Manufacturing Facility
+PUBLIC_SITE:c2d0029207de,1,1,1.0,Birla Carbon Camacari
+PUBLIC_SITE:256aa72c9705,12,11,0.917,"Photronics Brookfield, Connecticut manufacturing"
+PUBLIC_SITE:71dc9eacc289,9,8,0.889,Tokuyama Factory
+EXT:INF_LEOMINSTER,8,7,0.875,Infineon Leominster
+EXT:NXP_GUANGDONG,8,7,0.875,Nexperia Guangdong Assembly Center
+UP_AIRLIQ_TAICHUNG,8,7,0.875,Air Liquide advanced-materials plant (Taichung)
+PUBLIC_SITE:32e31a131da2,7,6,0.857,Treibacher Industrie Althofen Rare Earth & Ceria Plant
+BASE:SK_ICHEON,12,10,0.833,SK hynix Icheon campus
+PUBLIC_SITE:840a8c656371,6,5,0.833,Cargill Cayuga Salt Mine
+EXT:GBM_LINCSTECH_SG,6,5,0.833,Lincstech Circuit Singapore
+PUBLIC_SITE:705932353a07,6,5,0.833,Apatit Vostochny mine
+PUBLIC_SITE:f6724f03fbe9,11,9,0.818,Kakamiyama Plant
+PUBLIC_SITE:d55392fb8565,10,8,0.8,JPMC Eshidiya mine
+PUBLIC_SITE:69a11928a873,10,8,0.8,Shin-Etsu Isesaki manufacturing site
+PUBLIC_SITE:59938ff819a2,10,8,0.8,Avantor Phillipsburg High-Purity Chemicals Plant
+PUBLIC_SITE:408b96b07c6b,5,4,0.8,Sibanye-Stillwater East Boulder mine
+PUBLIC_SITE:eb29f934f8df,5,4,0.8,Birla Carbon Hamilton
+PUBLIC_SITE:a71f6943258f,9,7,0.778,Alpek Cosoleacaque PET
+EXT:INF_BANGKOK,9,7,0.778,Infineon Bangkok
+PUBLIC_SITE:d66c596ed123,9,7,0.778,Thann titanium-chemicals plant
+PUBLIC_SITE:a681adefbff4,9,7,0.778,Orion S.A. Ivanhoe Carbon Black Plant
+PUBLIC_SITE:f024fa304b92,9,7,0.778,Grikin Advanced Materials Huairou Target Plant
+PUBLIC_SITE:23065fb0e187,9,7,0.778,Argor-Heraeus Hong Kong industrial refinery
+PUBLIC_SITE:ff800cc9ac6a,9,7,0.778,Evonik Cikarang peroxide plant
+EXT:INF_VILLACH,12,9,0.75,Infineon Villach
+PUBLIC_SITE:93968a269e15,12,9,0.75,Conshohocken manufacturing site
+PUBLIC_SITE:63e8bfedb5d3,8,6,0.75,ICL Dead Sea Magnesium plant
+EXT:GBM_ELNA_PENANG,8,6,0.75,ELNA PCB Malaysia
+EXT:SUNON_KAOHSIUNG,8,6,0.75,SUNON Kaohsiung Factory
+PUBLIC_SITE:5bb875e9a280,8,6,0.75,CERATIZIT Reutte production site
+PUBLIC_SITE:a6b16c62ed2d,8,6,0.75,Methanex Geismar
+PUBLIC_SITE:ddf3589585ea,8,6,0.75,Sumitomo Bakelite / Sumitomo Chemical Electronic Materials Site
+PUBLIC_SITE:b2dc4d16a8e8,4,3,0.75,PCBL Chennai
+PUBLIC_SITE:4a09b701c88f,4,3,0.75,AGC Multi Material America Tempe
+PUBLIC_SITE:b5d672343243,11,8,0.727,Evonik Mobile peroxide plant
+PUBLIC_SITE:199217adb82a,11,8,0.727,Takaoka Plant
+PUBLIC_SITE:62b3a7e2b44c,11,8,0.727,Microchip Technology Fab 2 Tempe
+PUBLIC_SITE:0a146f9b5e26,14,10,0.714,Alpek Wilton
+PUBLIC_SITE:5bf967b9af3f,7,5,0.714,PQ Corporation Utica Sodium Silicate Plant
+PUBLIC_SITE:454616dc774b,7,5,0.714,Indium Corporation Utica Business Park
+PUBLIC_SITE:98093da9ffcf,7,5,0.714,POSHING Monocrystalline Silicon Wafer Plant
+ADD_SITE:nutrien_rocanville,7,5,0.714,Nutrien Rocanville potash mine
+PUBLIC_SITE:d1c67ac6ad79,7,5,0.714,Evonik Jilin peroxide plant
+PUBLIC_SITE:14d66dd5ead7,7,5,0.714,Lapmaster Wolters Mount Prospect Lapping & Polishing Facility
+PUBLIC_SITE:2ea31238211a,7,5,0.714,Indium Corporation Rome
+ADD_SITE:nornickel_oktyabrsky,7,5,0.714,Nornickel Oktyabrsky mine (Talnakh)
+PUBLIC_SITE:389bad27e493,7,5,0.714,Shenzhen Newway Photomask Manufacturing Plant
+EXT:AURAS_GUANGZHOU,7,5,0.714,Auras Guangzhou Factory
+PUBLIC_SITE:43d874b4026b,10,7,0.7,Alcoa Huntly bauxite mine
+PUBLIC_SITE:4f3d987eb568,10,7,0.7,Izumo Murata ceramic-capacitor plant
+PUBLIC_SITE:2b4b57c6eb09,10,7,0.7,Lorad Chemical Phosphor Manufacturing Plant
+UP_SEH_SHIRAKAWA,10,7,0.7,Shin-Etsu Handotai Shirakawa Plant
+PUBLIC_SITE:1807d1732f0b,10,7,0.7,Sibanye-Stillwater Columbus metallurgical complex
+BASE:IBIDEN_ONO,10,7,0.7,IBIDEN Ono plant
+PUBLIC_SITE:4a4155dd1ada,10,7,0.7,Shenma Industrial Pingdingshan Nylon 66 Plant
+PUBLIC_SITE:bcbe211321c3,10,7,0.7,IQE Newport
+PUBLIC_SITE:204aba3b296c,10,7,0.7,Climax Molybdenum Climax mine
+EXT:GBM_SHENZHEN,10,7,0.7,GBM Shenzhen PCB Site
+PUBLIC_SITE:85fa42a3c07c,10,7,0.7,Ningbo Anji Microelectronics Plant
+PUBLIC_SITE:107528bd669c,13,9,0.692,Methanex Beaumont
+PUBLIC_SITE:f2701df1da77,13,9,0.692,Cree LED Durham Manufacturing Facility
+PUBLIC_SITE:9da686c9e07d,13,9,0.692,Haldia PET plant
+PUBLIC_SITE:9f5f37a6f880,13,9,0.692,Technic Woonsocket semiconductor plant
+PUBLIC_SITE:36b88ae5186d,13,9,0.692,Chikuma Plant
+PUBLIC_SITE:e91d1aea4f02,12,8,0.667,PERIC Handan Specialty Electronic Gases Plant
+PUBLIC_SITE:775fcb324ea1,12,8,0.667,Solvay Tavaux / Electronic Chemicals Plant
+EXT:NXP_SEREMBAN,9,6,0.667,Nexperia Seremban Assembly Center
+PUBLIC_SITE:4a9d367288a5,9,6,0.667,NationStar Optoelectronics Foshan Chancheng LED Plant
+EXT:INF_DRESDEN,9,6,0.667,Infineon Dresden
+PUBLIC_SITE:6e8421334fb3,9,6,0.667,Shannon plant
+PUBLIC_SITE:b47fefb3d361,6,4,0.667,Indium Corporation Landshut
+PUBLIC_SITE:8a1a399bc3e3,6,4,0.667,"Niagara Falls, New York chlor-alkali plant"
+UP_AFT_KAWASAKI,6,4,0.667,Ajinomoto Fine-Techno Head Office Plant
+PUBLIC_SITE:6d06f694f18e,6,4,0.667,Kukdo Siwha
+PUBLIC_SITE:b48f1f91d40e,6,4,0.667,Indium Corporation Penang
+PUBLIC_SITE:349e59fa8447,6,4,0.667,Apatit Kirovsky mine
+PUBLIC_SITE:f9f184ee79a0,3,2,0.667,"Charleston, Tennessee chlor-alkali plant"
+PUBLIC_SITE:415f898b6a0f,3,2,0.667,Sibelco Quartz mining and separation
+PUBLIC_SITE:76f6b2d8d054,17,11,0.647,Newmont Lihir mine and processing plant
+PUBLIC_SITE:49aee735c3a7,17,11,0.647,Evonik Saratoga Springs peroxide plant
+PUBLIC_SITE:fd9e1ecc9dfb,14,9,0.643,Hubei Dinglong Qianjiang CMP Materials Plant
+PUBLIC_SITE:1e0b5fc1a3e3,14,9,0.643,Jiangsu Novoray Lianyungang Fused Silica Plant
+PUBLIC_SITE:6f9a73e0bff2,14,9,0.643,Birla Carbon Gajano
+PUBLIC_SITE:9b5123121756,11,7,0.636,Taiwan Mask Corporation Hsinchu Photomask Plant
+PUBLIC_SITE:7a851ee6cd5f,11,7,0.636,Birla Carbon Tiszaujvaros
+PUBLIC_SITE:0822c3249516,11,7,0.636,Special Metals Huntington Alloy Plant
+PUBLIC_SITE:fc4b88b1ee26,11,7,0.636,Hysol Huawei Electronic Adhesives Plant
+PUBLIC_SITE:3b3a11c2c130,11,7,0.636,Miyazaki Plant
+PUBLIC_SITE:a8d57b4479ae,11,7,0.636,"Isola Chandler, Arizona"
+PUBLIC_SITE:94b4569b2de9,11,7,0.636,Argor-Heraeus Mendrisio Moree
+PUBLIC_SITE:68ded8b8595f,16,10,0.625,PC Partner Batam manufacturing
+PUBLIC_SITE:eb91d409239d,16,10,0.625,"Photronics Allen, Texas manufacturing"
+PUBLIC_SITE:fc4c4f5a5654,16,10,0.625,Kanto Okayama Factory
+UP_MASK_ICHEON,16,10,0.625,Tekscend Photomask Icheon Site
+EXT:GBM_HUKOU,8,5,0.625,GBM Hukou EMS Plant
+ADD_SITE:agc_koriyama,8,5,0.625,AGC Electronics EUV mask blank plant
+PUBLIC_SITE:4fab3f044ac7,8,5,0.625,Anji Microelectronics Shanghai Jinqiao Plant
+PUBLIC_SITE:d2f938d0172c,8,5,0.625,ams OSRAM Kulim Manufacturing Site
+BASE:MICRON_TAICHUNG,8,5,0.625,Micron Taichung HBM campus
+PUBLIC_SITE:7bfbcba43eb3,8,5,0.625,Novatek Yamal LNG & Gas Processing Facility
+PUBLIC_SITE:d33ddd7d9bfa,8,5,0.625,PNY Technologies Parsippany / Assembly & Manufacturing Site
+PUBLIC_SITE:0c2f32050a95,8,5,0.625,TANAKA Shonan satellite plant
+PUBLIC_SITE:4abda0c9f50a,8,5,0.625,Domo Chemicals Leuna Polyamide Plant
+PUBLIC_SITE:2f0c54c1faa2,8,5,0.625,Apatit Rasvumchorrsky mine
+PUBLIC_SITE:eb728e127f8f,8,5,0.625,Amphenol Nogales Manufacturing Plant
+PUBLIC_SITE:f15c3698f6fe,8,5,0.625,Toho Titanium Yahata
+UP_HEMLOCK_MI,8,5,0.625,Hemlock Semiconductor Operations
+PUBLIC_SITE:c37a85d049f8,8,5,0.625,Kunshan cooling-module plant
+PUBLIC_SITE:187ccb237ce6,8,5,0.625,Shin-Etsu Isobe manufacturing site
+PUBLIC_SITE:5aca5e3204a0,8,5,0.625,DNP Kurosawa Photomask Plant
+PUBLIC_SITE:5c6b0e6fae82,8,5,0.625,SMIC Shanghai Wafer & Photomask Fab
+PUBLIC_SITE:a73d1ea1dfd8,13,8,0.615,Indium Corporation Clinton
+PUBLIC_SITE:75554baac507,13,8,0.615,Amphenol Ho Chi Minh City Manufacturing Plant
+PUBLIC_SITE:5b067f9e3438,15,9,0.6,IQE Wafer Technology
+PUBLIC_SITE:09eadb19e231,15,9,0.6,Merck Electronics Darmstadt & Gernsheim Chemical Site
+PUBLIC_SITE:7efcf068a4d6,15,9,0.6,Admatechs Toyota
+EXT:AURAS_HEFEI,10,6,0.6,Auras Anhui/Hefei Factory
+PUBLIC_SITE:c436be578f2b,10,6,0.6,Kanto Iwate Factory
+BASE:KINSUS_YOUTH,10,6,0.6,Kinsus Youth factory
+PUBLIC_SITE:6bb76f67e872,10,6,0.6,GlobalWafers MEMC Japan
+UP_MITSUI_MALAYSIA,10,6,0.6,Mitsui Copper Foil (Malaysia)
+PUBLIC_SITE:b253814d4353,10,6,0.6,Mitsui High-tec Guangdong motor-core and leadframe plant
+PUBLIC_SITE:2827dd3b1fb2,10,6,0.6,Indium Corporation Chennai
+UP_WACKER_BURG,10,6,0.6,WACKER Burghausen site
+UP_NAMICS_NIIGATA,10,6,0.6,NAMICS Head Office / Factory
+PUBLIC_SITE:f978659c8cc2,5,3,0.6,Qnity Electronics CMP Polishing Pad Plant
+PUBLIC_SITE:e885abce621d,5,3,0.6,Toho Titanium Hitachi
+PUBLIC_SITE:2412cc8642d5,5,3,0.6,Naka Plant
+ADD_SITE:erg_metalkol,5,3,0.6,ERG Metalkol RTR cobalt tailings project
+PUBLIC_SITE:e7851a766dcc,5,3,0.6,Inazawa Plant
+PUBLIC_SITE:e7c6a4944a40,5,3,0.6,Kyogase Plant
+PUBLIC_SITE:57e269aa80a7,17,10,0.588,Sinopaco Electronic Packaging Materials Plant
+PUBLIC_SITE:64fa638197bb,12,7,0.583,Methanex Damietta
+PUBLIC_SITE:8be40f60c96f,12,7,0.583,Kenmare Resources Moma Titanium Minerals Mine
+PUBLIC_SITE:233b1367e38c,12,7,0.583,Air Products La Porte Electronic Specialty Gases Plant
+PUBLIC_SITE:d4d306dcb35c,12,7,0.583,Mitsui High-tec Ayutthaya motor-core plant
+PUBLIC_SITE:12702d32cefd,12,7,0.583,Wieland Vohringen Copper Alloy Strip Mill
+PUBLIC_SITE:67a5707b10d1,12,7,0.583,Carmeuse Annville operation
+PUBLIC_SITE:fe18472422d1,12,7,0.583,Graphite India Durgapur electrode factory
+PUBLIC_SITE:a7bfa0f0b206,14,8,0.571,Shin-Etsu Naoetsu manufacturing site
+PUBLIC_SITE:02b04f014a21,14,8,0.571,Siltronic Burghausen
+PUBLIC_SITE:1b691c379cfb,7,4,0.571,Alpek Zarate
+ADD_SITE:evr_elkview,7,4,0.571,Elkview steelmaking coal mine
+BASE:TSMC_FAB18,7,4,0.571,TSMC Fab 18 (Tainan)
+PUBLIC_SITE:b68e0441c99e,7,4,0.571,PCBL Palej
+PUBLIC_SITE:aaccaa6b47cf,7,4,0.571,Maaden Ras Al Khair phosphate fertilizer complex
+EXT:GBM_MALAYSIA,7,4,0.571,GBM Malaysia EMS Plant
+PUBLIC_SITE:6331bc05a668,7,4,0.571,Photronics Hsinchu manufacturing
+PUBLIC_SITE:9b4fad012a4f,7,4,0.571,Evonik Umbogintwini peroxide plant
+PUBLIC_SITE:7e62fac73889,7,4,0.571,ExxonMobil Baytown Refinery & Chemical Complex
+PUBLIC_SITE:9fced44ccfe9,7,4,0.571,SK Siltron Gumi 2 200mm wafering
+PUBLIC_SITE:eab743764f20,7,4,0.571,Glencore McArthur River zinc mine
+PUBLIC_SITE:bc89b69f7fc1,7,4,0.571,Corvallis EUV photoresist plant
+PUBLIC_SITE:a771092efeb5,7,4,0.571,Pathum Thani chemical-production site
+PUBLIC_SITE:7e89186f4d70,7,4,0.571,Alpek Ipojuca PET
+PUBLIC_SITE:db5bf6617f9c,16,9,0.562,Fralock AFIP Mason
+PUBLIC_SITE:abcb34def47d,16,9,0.562,Birla Carbon Naidupeta
+EXT:COMPEQ_CHONGQING,16,9,0.562,Compeq Chongqing Plant
+PUBLIC_SITE:f35df422b018,18,10,0.556,Technic Chalon chemical plant
+PUBLIC_SITE:7339d825d332,9,5,0.556,ICL Dead Sea Bromine plant
+PUBLIC_SITE:dac20e57216f,9,5,0.556,Technic Markham manufacturing site
+PUBLIC_SITE:d83de5040902,9,5,0.556,Jinhong Gas Suzhou Industrial Park Plant
+PUBLIC_SITE:b727f89f72ca,9,5,0.556,Timisoara manufacturing site
+EXT:AURAS_KUNSHAN,9,5,0.556,Auras Kunshan Factory
+PUBLIC_SITE:460b7cf8fff5,9,5,0.556,Singapore manufacturing site
+PUBLIC_SITE:8830143d0d60,9,5,0.556,Indium Corporation Suzhou
+PUBLIC_SITE:4b026b3a4545,9,5,0.556,Air Products Hsinchu Electronics Facility
+PUBLIC_SITE:e42811c52452,9,5,0.556,Mitsuke factory
+ADD_SITE:mosaic_esterhazy,9,5,0.556,Mosaic Esterhazy potash mine
+PUBLIC_SITE:129276f74a41,11,6,0.545,Toho Titanium Kurobe
+PUBLIC_SITE:60c5a9b41fc6,11,6,0.545,Mitsubishi Chemical Mizushima Epoxy & Resin Complex
+PUBLIC_SITE:47ec81c21e9b,11,6,0.545,AdvancedPCB Santa Clara
+PUBLIC_SITE:2daac129c7ef,11,6,0.545,JRH Silicon Wafer Manufacturing Facility
+PUBLIC_SITE:837593637314,11,6,0.545,Shin-Etsu Matsuida manufacturing site
+PUBLIC_SITE:ab2286a5d9c2,11,6,0.545,Kukdo Busan No. 2
+PUBLIC_SITE:368e8b93a629,11,6,0.545,Sinyang Electronic Chemicals Plant
+PUBLIC_SITE:1eb72d35a30d,11,6,0.545,GlobalWafers MEMC St Peters SOI
+PUBLIC_SITE:bbce04ed69b9,11,6,0.545,Evonik La Zaida peroxide plant
+PUBLIC_SITE:309ededf8bca,11,6,0.545,NanYa PCB Kunshan & Jinzhou IC Substrate Plant
+PUBLIC_SITE:bc9894dcb5ff,11,6,0.545,Photronics Xiamen manufacturing
+PUBLIC_SITE:608be2d876f5,11,6,0.545,Everlight Electronics Miaoli Toufen Plant
+PUBLIC_SITE:7408881e895c,11,6,0.545,Toho Titanium Wakamatsu
+BASE:SAMSUNG_PYEONGTAEK,11,6,0.545,Samsung Pyeongtaek campus
+PUBLIC_SITE:5ea5b3ddd6d5,11,6,0.545,Mitsubishi Materials Naoshima Smelter & Refinery
+PUBLIC_SITE:892af96acebf,13,7,0.538,GlobalWafers Taisil
+PUBLIC_SITE:b4709b4c1e8d,13,7,0.538,Kanto Omuta Factory
+PUBLIC_SITE:76590d507653,13,7,0.538,Zhuhai Yueya IC Substrate & PCB Plant
+ADD_SITE:covestro_brunsbuettel,13,7,0.538,Covestro Brunsbuettel MDI plant
+PUBLIC_SITE:8239bf4271b2,13,7,0.538,SK Siltron Gumi 3 300mm wafering
+PUBLIC_SITE:1e401b602c21,13,7,0.538,IQE Cardiff
+PUBLIC_SITE:824a4dabdc27,13,7,0.538,Birla Carbon Weifang
+PUBLIC_SITE:aea9b7a56b03,13,7,0.538,Evonik Saraburi JV peroxide plant
+PUBLIC_SITE:75838c7ca39b,15,8,0.533,Indium Corporation Korea
+PUBLIC_SITE:a31e8a4434aa,15,8,0.533,Technic Cranston chemical plant
+PUBLIC_SITE:1dcacbea0e57,15,8,0.533,Hitachi Chemical Shimodate Works
+PUBLIC_SITE:feffeee4de7f,15,8,0.533,Birla Carbon Jining
+BASE:TSMC_ABF6,17,9,0.529,TSMC Advanced Backend Fab 6
+ADD_SITE:vale_sorowako,16,8,0.5,Vale Indonesia Sorowako nickel mine
+PUBLIC_SITE:47c1c83edf48,16,8,0.5,Tongfu Xiamen
+PUBLIC_SITE:14439d7ced43,16,8,0.5,Evonik Aracruz peroxide plant
+PUBLIC_SITE:e0299c03da4b,14,7,0.5,Tongfu TF-AMD Penang
+PUBLIC_SITE:c5a1d1e1c573,14,7,0.5,Huate Gas Foshan Special Gas Plant
+EXT:INF_MELAKA,14,7,0.5,Infineon Melaka
+PUBLIC_SITE:1cbf20fc5140,14,7,0.5,Sibanye-Stillwater Stillwater mine
+EXT:INF_WARSTEIN,14,7,0.5,Infineon Warstein
+PUBLIC_SITE:91cdba38ea62,14,7,0.5,Argor-Heraeus Germany
+PUBLIC_SITE:968306f925aa,14,7,0.5,GlobalWafers GlobiTech
+PUBLIC_SITE:2dce6f95f5c4,14,7,0.5,AKM Meadville Xiamen Haicang Plant
+PUBLIC_SITE:c29f68f58a2c,14,7,0.5,AdvancedPCB Maple Grove
+PUBLIC_SITE:6dcd851729ca,12,6,0.5,AdvancedPCB Orange
+EXT:TDK_XIAMEN,12,6,0.5,TDK Xiamen Plant
+ADD_SITE:vale_serra_norte,12,6,0.5,Vale Serra Norte (Carajas) iron ore complex
+PUBLIC_SITE:457bfffc5945,12,6,0.5,Evonik Delfzijl peroxide plant
+PUBLIC_SITE:79ec91f1c3f5,12,6,0.5,Mosaic South Fort Meade
+PUBLIC_SITE:94a01fc8ef7c,12,6,0.5,Indium Corporation Singapore
+PUBLIC_SITE:7b6f403f95f5,12,6,0.5,Fukui Murata ceramic-capacitor plant
+EXT:SUNON_BATAAN,12,6,0.5,SUNON Bataan Factory
+PUBLIC_SITE:93a812ccbef8,12,6,0.5,Alcoa Pinjarra alumina refinery
+PUBLIC_SITE:1d7710c47d22,12,6,0.5,Murata Singapore ceramic-capacitor plant
+PUBLIC_SITE:1851961a41bd,12,6,0.5,Fralock AFIP Milpitas
+PUBLIC_SITE:c744378d43f2,12,6,0.5,Kukdo Busan No. 1
+PUBLIC_SITE:6ba857d786d9,10,5,0.5,Alpek Pacheco
+EXT:INF_REGENSBURG,10,5,0.5,Infineon Regensburg
+PUBLIC_SITE:3432786bf113,10,5,0.5,Alcoa Willowdale bauxite mine
+ADD_SITE:bhp_mt_newman,10,5,0.5,BHP Mt Newman JV iron ore mine
+PUBLIC_SITE:24dad13de01b,10,5,0.5,GlobalFoundries Fab 8 Malta
+PUBLIC_SITE:649fb6b8eb22,10,5,0.5,Changshu Electronics manufacturing site
+EXT:COMPEQ_SUZHOU,10,5,0.5,Compeq Suzhou Plant
+PUBLIC_SITE:2ded08b89274,10,5,0.5,Fralock AFIP Independence
+EXT:GBM_WUHU,10,5,0.5,GBM Wuhu EMS Plant
+PUBLIC_SITE:2967cf4d1680,10,5,0.5,Gritek Monocrystalline Silicon Wafer Plant
+ADD_SITE:fugu_magnesium,10,5,0.5,Fugu County dolomite and magnesium smelting cluster
+PUBLIC_SITE:f38f208bede9,10,5,0.5,"Isola Ridgeway, South Carolina"
+EXT:NXP_MANCHESTER,10,5,0.5,Nexperia Manchester Wafer Fab
+EXT:INF_MESA,10,5,0.5,Infineon Mesa
+PUBLIC_SITE:65002e10f2f9,10,5,0.5,Technic Woonsocket imaging-products plant
+PUBLIC_SITE:6497f799c1f6,10,5,0.5,Polyplastics Fuji LCP & Engineering Plastics Plant
+PUBLIC_SITE:1b87dc6212c2,10,5,0.5,Compass Minerals Goderich salt mine
+PUBLIC_SITE:41f03959f530,10,5,0.5,Nagaoka Nakanoshima factory
+PUBLIC_SITE:113dc246f58f,10,5,0.5,JPMC Al Abiad mine
+PUBLIC_SITE:440ae80ea66d,10,5,0.5,Seoul Semiconductor Ansan LED Manufacturing Plant
+ADD_SITE:wanhua_ningbo,10,5,0.5,Wanhua Chemical Ningbo MDI complex
+PUBLIC_SITE:d1156849b1e6,8,4,0.5,Ichinoseki Plant
+PUBLIC_SITE:126c02374e85,8,4,0.5,Fukushima No.1 Factory
+EXT:GBM_ELNA_NAGAHAMA,8,4,0.5,ELNA Printed Circuits Nagahama
+ADD_SITE:uralkali_berezniki,8,4,0.5,Uralkali Berezniki potash mines
+PUBLIC_SITE:f2a123f6dfc5,8,4,0.5,Nichia Tokushima Anan LED & Phosphor Manufacturing Site
+PUBLIC_SITE:04450d3c2b7e,8,4,0.5,JHM Electronic Chemicals Plant
+PUBLIC_SITE:cf9260004a52,8,4,0.5,Kazphosphate NDPC (Novo-Dzhambul Phosphorus Plant)
+PUBLIC_SITE:7bf8c4d517c9,8,4,0.5,Photronics Taichung manufacturing
+PUBLIC_SITE:c8bfa8498af1,8,4,0.5,AdvancedPCB Chandler
+PUBLIC_SITE:89cabd60d3d4,8,4,0.5,Far Eastern New Century Guanyin Chemical Fiber & Resin Plant
+PUBLIC_SITE:62926fd0d99a,8,4,0.5,Admatechs Toki
+PUBLIC_SITE:283c88d41c90,8,4,0.5,Taoyuan chemical-production site
+PUBLIC_SITE:d464bbc117f7,8,4,0.5,NXP Semiconductors Austin & Chandler Wafer Fab
+PUBLIC_SITE:00ef34cb8a32,8,4,0.5,DuPont Newark Electronic Materials Plant
+PUBLIC_SITE:0a36b7fb36ce,6,3,0.5,JX Advanced Metals Isohara Works
+PUBLIC_SITE:1fe7fd68ab15,6,3,0.5,Chevron Richmond Refinery
+ADD_SITE:managem_bou_azzer,6,3,0.5,Managem Bou Azzer cobalt-arsenide mine
+PUBLIC_SITE:41c13460602a,6,3,0.5,Kakamihigashimachi Plant
+PUBLIC_SITE:9ddca280fc28,6,3,0.5,KMG Chemicals Pueblo Wet Chemicals Facility
+ADD_SITE:rhim_breitenau,6,3,0.5,RHI Magnesita (Veitsch-Radex) Breitenau magnesite mine
+PUBLIC_SITE:7af92b0b3f33,6,3,0.5,Birla Carbon Centerville
+EXT:TDK_ZHUHAI_FTZ,6,3,0.5,TDK Zhuhai FTZ Plant
+PUBLIC_SITE:698018891a66,6,3,0.5,AdvancedPCB Placentia
+PUBLIC_SITE:e11db3671137,6,3,0.5,BHP Escondida mine
+EXT:INF_SINGAPORE,6,3,0.5,Infineon Singapore
+EXT:COMPEQ_LUZHU,6,3,0.5,Compeq Luzhu Plant
+ADD_SITE:belaruskali_salihorsk,6,3,0.5,Belaruskali Salihorsk potash mines
+PUBLIC_SITE:952ba809506f,4,2,0.5,Westlake Epoxy Pernis Epoxy Resin Plant
+PUBLIC_SITE:3c688c3b68b2,4,2,0.5,Argor-Heraeus Mendrisio Borromini
+PUBLIC_SITE:3ed555e5de0d,4,2,0.5,Hoya Photomask Kumamoto Plant
+PUBLIC_SITE:d51ffac92986,4,2,0.5,Evonik Antwerp peroxide plant
+PUBLIC_SITE:8f1183d393b4,4,2,0.5,Birla Carbon Patalganga
+PUBLIC_SITE:8eb1a22966c3,2,1,0.5,Runma Electronic Chemicals Plant
+UP_JSR_YOKKAICHI,17,8,0.471,JSR Yokkaichi Plant
+PUBLIC_SITE:b41372ea21dd,15,7,0.467,Maaden Al Khabra phosphate mine
+PUBLIC_SITE:c015c8895f88,15,7,0.467,Fralock active ceramics
+PUBLIC_SITE:28b927830a50,15,7,0.467,Soka Plant
+PUBLIC_SITE:e3a451211919,15,7,0.467,TANAKA Precious Metal Technologies Hiratsuka Bonding Wire Plant
+PUBLIC_SITE:38f60256590e,13,6,0.462,Mitsui High-tec Gifu motor-core plant
+PUBLIC_SITE:72e009619451,13,6,0.462,Aichi Factory
+PUBLIC_SITE:a5350ca8ab96,13,6,0.462,TANAKA Singapore bonding-wire plant
+PUBLIC_SITE:7e6fdbef92dc,13,6,0.462,Cabot Maua carbon-black plant
+PUBLIC_SITE:3a1e7abb883e,13,6,0.462,Toho Titanium Chigasaki
+PUBLIC_SITE:283769b90853,13,6,0.462,IQE Taiwan
+PUBLIC_SITE:7508762a3c9f,13,6,0.462,Tokuyama Tokuyama Chemical & Polysilicon Complex
+PUBLIC_SITE:1fb42b6da493,13,6,0.462,Syrah Balama graphite operation
+ADD_SITE:vale_s11d,11,5,0.455,Vale S11D (Carajas Serra Sul) iron ore mine
+PUBLIC_SITE:10a09f9e7fd5,11,5,0.455,Kukdo Iksan
+UP_AIRLIQ_HSINCHU,11,5,0.455,Air Liquide Far Eastern EM2
+EXT:INF_BATAM,11,5,0.455,Infineon Batam
+PUBLIC_SITE:08900e2941d8,11,5,0.455,Nishiwaki Plant
+PUBLIC_SITE:1e6f916edc44,11,5,0.455,Siltronic Portland 200 mm
+PUBLIC_SITE:20f2ffe1e015,11,5,0.455,MK Electron Yongin Bonding Wire Plant
+PUBLIC_SITE:5321f8387b28,11,5,0.455,Technic Woonsocket engineered-powders plant
+EXT:COMPEQ_HUIZHOU,11,5,0.455,Compeq Huizhou Plant
+PUBLIC_SITE:c3fe0fe72b1c,11,5,0.455,Kohoku Plant
+PUBLIC_SITE:ec9dc3ca22fc,9,4,0.444,ASMPT Huizhou Manufacturing Facility
+PUBLIC_SITE:504fbedc3567,9,4,0.444,JX Nippon Mining & Smelting Kurami Works
+PUBLIC_SITE:8c53edbf5268,9,4,0.444,Wakaho Plant
+PUBLIC_SITE:3866db03394a,9,4,0.444,Sumitomo Chemical Chiba LCP & Resin Works
+PUBLIC_SITE:440ce2fb900f,9,4,0.444,Oguni crucible plant
+PUBLIC_SITE:122d83095d80,9,4,0.444,AMG Mibra mine
+ADD_SITE:huayue_morowali,9,4,0.444,PT Huayue Nickel Cobalt (Morowali Industrial Park)
+PUBLIC_SITE:6ca9bc0ab6de,9,4,0.444,Graphite India Satpur electrode factory
+PUBLIC_SITE:d1a37e00619c,9,4,0.444,Chongqing cooling-module plant
+PUBLIC_SITE:8b0d02c69fc6,9,4,0.444,Novo-Dzhambul phosphorus plant
+PUBLIC_SITE:1d90ae89ef4c,9,4,0.444,Fukushima No.2 Factory
+PUBLIC_SITE:05828de3e86e,9,4,0.444,"St. Gabriel, Louisiana chlor-alkali plant"
+PUBLIC_SITE:74eb5b2703bd,9,4,0.444,Climax Molybdenum Henderson mine
+PUBLIC_SITE:a523334cb4ab,9,4,0.444,GlobalWafers MEMC Korea
+ADD_SITE:anderson_adrian,9,4,0.444,Anderson Development Company Adrian plant (Andur prepolymers)
+PUBLIC_SITE:77a33704478c,9,4,0.444,JPMC Al Hassa mine
+PUBLIC_SITE:e767fb01164d,9,4,0.444,Evonik Ulsan JV peroxide plant
+PUBLIC_SITE:7f4883e09719,9,4,0.444,Murata Thailand ceramic-capacitor plant
+PUBLIC_SITE:53d1a35ae6c9,9,4,0.444,Johor Bahru manufacturing site
+EXT:GBM_LINCSTECH_ISHIOKA,9,4,0.444,Lincstech Ishioka Plant
+PUBLIC_SITE:6c968390df1d,9,4,0.444,Fujifilm Electronic Materials Mesa Facility
+PUBLIC_SITE:96e699cf0154,9,4,0.444,Ningbo Hualong Semiconductor Lead Frame Plant
+PUBLIC_SITE:44923db21139,16,7,0.438,Trinity Tech Semiconductor Lead Frame Plant
+PUBLIC_SITE:acbd8f309365,14,6,0.429,Birla Carbon Renukoot
+PUBLIC_SITE:15598c42d877,14,6,0.429,Freeport epoxy resin plant
+PUBLIC_SITE:898b934fc217,7,3,0.429,Matsuyama Plant
+PUBLIC_SITE:81dd15b296e0,7,3,0.429,Methanex Punta Arenas
+EXT:SUNON_BEIHAI,7,3,0.429,SUNON Beihai Factory
+PUBLIC_SITE:c4cea6862b63,7,3,0.429,Siltronic Singapore wafer complex
+PUBLIC_SITE:537e843272bc,7,3,0.429,Sisecam Kazan Soda Ash & Trona Plant
+PUBLIC_SITE:b304aeba14c6,7,3,0.429,Birla Carbon Trecate
+PUBLIC_SITE:223fdbd3d456,7,3,0.429,Fralock structural ceramics
+PUBLIC_SITE:dcec1a1fecb5,7,3,0.429,Graymont Cricket Mountain Quarry & Kiln Plant
+PUBLIC_SITE:b31e4c5c4a5a,7,3,0.429,Iluka Narngulu mineral separation plant
+PUBLIC_SITE:eb282c148fbb,12,5,0.417,Hefei cooling-module plant
+PUBLIC_SITE:48f49c393acd,12,5,0.417,Evonik Bayport peroxide plant
+PUBLIC_SITE:9c766fac9ac1,12,5,0.417,Admatechs Toki Minami
+UP_AIRLIQ_CHEONAN,12,5,0.417,Air Liquide Cheonan rare-gas unit
+PUBLIC_SITE:69af48c880bc,12,5,0.417,Tongfu Nantong
+PUBLIC_SITE:3cfce66e16a5,12,5,0.417,Indium Corporation Chicago
+PUBLIC_SITE:a7c5d2b31419,12,5,0.417,Okmetic Vantaa wafer campus
+PUBLIC_SITE:7357b5380c51,12,5,0.417,Evonik Gibbons peroxide plant
+PUBLIC_SITE:54ffa8823a46,17,7,0.412,Mitsui High-tec Brantford motor-core plant
+PUBLIC_SITE:5246fe9cc55e,15,6,0.4,Metaux Speciaux / MSSA Le Teil Sodium & Specialty Metals Plant
+PUBLIC_SITE:4eb80dcdc539,15,6,0.4,AKM Meadville Guangzhou Science City Plant
+PUBLIC_SITE:6c4dd7ceb346,10,4,0.4,Alpek Salalah
+PUBLIC_SITE:9c0ffada16a4,10,4,0.4,Matrox Graphics Dorval Manufacturing Facility
+PUBLIC_SITE:ea0ea06f9cc0,10,4,0.4,Hydro Grevenbroich high-purity aluminium plant
+EXT:GBM_HUANGJIANG,10,4,0.4,GBM Huangjiang Plant
+PUBLIC_SITE:734053cad891,10,4,0.4,Kanto Mie Factory
+PUBLIC_SITE:5726806d2829,10,4,0.4,Methanex New Plymouth
+PUBLIC_SITE:cc230e61ccb7,10,4,0.4,Argor-Heraeus Italy
+PUBLIC_SITE:2ccf06729bf3,10,4,0.4,TANAKA Hangzhou bonding-wire plant
+PUBLIC_SITE:02f93a509d08,10,4,0.4,Mosaic Four Corners
+PUBLIC_SITE:0a6eeca2ceda,10,4,0.4,AdvancedPCB Aurora
+PUBLIC_SITE:f3ae772b3b9d,10,4,0.4,Nippon Micrometal Iruma
+PUBLIC_SITE:6c97e6524cd7,10,4,0.4,Biwajima Plant
+PUBLIC_SITE:893ed29787d3,10,4,0.4,Alcoa Wagerup alumina refinery
+BASE:TSMC_ARIZONA,10,4,0.4,TSMC Arizona Fab 21
+PUBLIC_SITE:25eec80533b5,10,4,0.4,Technic Saint Denis manufacturing site
+PUBLIC_SITE:928f029de6a4,10,4,0.4,BASF Ludwigshafen Verbund Site
+PUBLIC_SITE:5ce27edd5a0f,10,4,0.4,Lake Charles refinery
+UP_TOK_KORIYAMA,10,4,0.4,TOK Koriyama Plant
+PUBLIC_SITE:4f701f4b8498,5,2,0.4,Shennan Circuits Longgang / Shenzhen Substrate Plant
+PUBLIC_SITE:09286e58a450,5,2,0.4,Renesas Naka Semiconductor Fab
+PUBLIC_SITE:19a7ca3994ee,5,2,0.4,"Freeport, Texas chlor-alkali plant"
+ADD_SITE:nac_taganito,5,2,0.4,Nickel Asia Taganito nickel mine
+PUBLIC_SITE:240d65faf486,5,2,0.4,Entegris Kaohsiung Science Park plant
+PUBLIC_SITE:ff9eb7359395,5,2,0.4,Indium Corporation Utica Lincoln
+PUBLIC_SITE:eb5667d5ef4a,13,5,0.385,Indium Corporation UK
+PUBLIC_SITE:74240f2c28d5,13,5,0.385,SH Material Semiconductor Lead Frame Plant
+PUBLIC_SITE:ca159573f077,13,5,0.385,KFMI Sputtering Target Manufacturing Facility
+PUBLIC_SITE:2ddb9bca0bc9,13,5,0.385,AGC Electronics America Hillsboro
+EXT:COMPEQ_THAILAND,13,5,0.385,Compeq Thailand Plant
+PUBLIC_SITE:c9cd581da6d4,13,5,0.385,YesDo Bonding Wire Manufacturing Plant
+PUBLIC_SITE:ce600cb526e0,8,3,0.375,Shin-Etsu Kashima manufacturing site
+PUBLIC_SITE:b52219e851ce,8,3,0.375,Siltronic Freiberg
+PUBLIC_SITE:5e8cd8472c7a,8,3,0.375,Hanau manufacturing site
+PUBLIC_SITE:c0345ae76146,8,3,0.375,Birla Carbon Ang Thong
+PUBLIC_SITE:8eedd577faff,8,3,0.375,Birla Carbon Yeosu
+EXT:TDK_ZHUHAI,8,3,0.375,TDK Zhuhai Plant
+PUBLIC_SITE:168de932d259,8,3,0.375,Hana Micron VINA Van Trung
+UP_MASK_TAOYUAN,8,3,0.375,Tekscend Photomask Taoyuan Site
+PUBLIC_SITE:ab21cca02a17,8,3,0.375,Heraeus Hanau Precious Metals & Materials Plant
+PUBLIC_SITE:c869979e1cf8,8,3,0.375,Chi Mei Zhenjiang ABS & PC/ABS Plant
+PUBLIC_SITE:df7da0bfc960,8,3,0.375,Mitsubishi polyester-film Greer plant
+PUBLIC_SITE:48ef07ad4f3d,8,3,0.375,Pureon Precision Polishing & CMP Slurry Facility
+PUBLIC_SITE:2b20870aa9a8,8,3,0.375,Nippon Micrometal Yorii
+UP_NITTOBO_FUKUSHIMA,11,4,0.364,Nittobo Fukushima Enterprise Center
+PUBLIC_SITE:e504f0b3fa53,11,4,0.364,PCBL Kochi
+PUBLIC_SITE:3053a84e5413,11,4,0.364,DIC Kashima Chemical Plant
+PUBLIC_SITE:61cfb07798d3,11,4,0.364,"Plaquemine, Louisiana chlor-alkali plant"
+PUBLIC_SITE:fb1f9979ea10,11,4,0.364,Technic Anaheim manufacturing site
+EXT:INF_TIJUANA,11,4,0.364,Infineon Tijuana
+ADD_SITE:shinsol_tainan,11,4,0.364,Shinsol Advanced Chemicals electronic-grade hydrogen peroxide plant (Solvay-Shinkong JV)
+PUBLIC_SITE:ee2ca46b5159,14,5,0.357,Kinugaoka Plant
+PUBLIC_SITE:e7bcecd9908c,14,5,0.357,Maaden Al Jalamid phosphate operation
+PUBLIC_SITE:3030cfe95c14,14,5,0.357,Yongzhi Lead Frame Manufacturing Plant
+PUBLIC_SITE:32384ba50ad9,14,5,0.357,STMicroelectronics Crolles 300mm Wafer Fab
+PUBLIC_SITE:a98141738c8b,17,6,0.353,Birla Carbon Gummidipoondi
+PUBLIC_SITE:a3b90ac1a65b,18,6,0.333,Guangzhou cooling-module plant
+PUBLIC_SITE:c85d2c514fd2,15,5,0.333,Tongfu TF-AMD Suzhou
+PUBLIC_SITE:1067d564ddd0,15,5,0.333,IQE North Carolina
+PUBLIC_SITE:1b675a04959c,15,5,0.333,Zhaoyuan manufacturing site
+UP_AIRLIQ_HWASEONG,12,4,0.333,Air Liquide molybdenum plant (Hwaseong)
+PUBLIC_SITE:fec37c2bcfb4,12,4,0.333,Photronics Cheonan manufacturing
+EXT:INF_KULIM,12,4,0.333,Infineon Kulim
+PUBLIC_SITE:8ffad03f921c,12,4,0.333,Hana Micron Vietnam Yen Phong
+PUBLIC_SITE:9d7d2d2d3b4c,12,4,0.333,Shell Pernis Refinery & Chemical Complex
+PUBLIC_SITE:883058e91939,9,3,0.333,Toray Industries Ehime Polymer & Resin Plant
+ADD_SITE:glencore_kov,9,3,0.333,Glencore KOV mine (Kamoto Copper Company)
+PUBLIC_SITE:a5b4e57313f4,9,3,0.333,Nippon Micro Metal Bonding Wire Plant
+PUBLIC_SITE:9d4887229bc3,9,3,0.333,Evonik Rheinfelden peroxide plant
+PUBLIC_SITE:d3f426e30cae,9,3,0.333,Geesthacht quartz crucible plant
+PUBLIC_SITE:8f9b60101813,9,3,0.333,Nata Opto-electronic Nanjing Electronic Gas & Photoresist Plant
+PUBLIC_SITE:16d4f0022d2b,6,2,0.333,HHCK Electronic Packaging Resin Plant
+PUBLIC_SITE:0a501ef35306,6,2,0.333,Birla Carbon Cubatao
+PUBLIC_SITE:2d2e421ef271,6,2,0.333,Sumitomo Bakelite Suzhou plant
+PUBLIC_SITE:fa7b56f5f804,6,2,0.333,Kempur Microelectronics Photoresist Plant
+PUBLIC_SITE:21adf4d39d86,6,2,0.333,Shin-Etsu Takefu manufacturing site
+PUBLIC_SITE:7b73590e1919,6,2,0.333,Birla Carbon Ulysses
+ADD_SITE:rio_tom_price,6,2,0.333,Rio Tinto Greater Tom Price iron ore mine
+UP_AFT_GUNMA,6,2,0.333,Ajinomoto Fine-Techno Gunma Plant
+PUBLIC_SITE:44f81c71a21d,6,2,0.333,Stade epoxy resin plant
+PUBLIC_SITE:276492aa8f99,3,1,0.333,Evonik Weissenstein peroxide plant
+PUBLIC_SITE:533869ef73c1,16,5,0.312,Intel Chandler Ocotillo Campus (Fabs 12/22/32/42/52/62)
+PUBLIC_SITE:96afde7e89a1,13,4,0.308,Birla Carbon Rayong
+ADD_SITE:bma_goonyella,13,4,0.308,BMA Goonyella Riverside coking coal mine
+PUBLIC_SITE:9f5e352f3f44,10,3,0.3,Technic Noyarey manufacturing site
+PUBLIC_SITE:d2b3c2081bc1,10,3,0.3,Superior Felt & Filtration Technical Felt Plant
+PUBLIC_SITE:b031cc63825e,10,3,0.3,Alpek Montreal
+PUBLIC_SITE:22ecca6e63dc,10,3,0.3,Wuxi Murata ceramic-capacitor plant
+PUBLIC_SITE:26979fddb68d,10,3,0.3,Honeywell Spokane Electronic Chemicals Plant
+PUBLIC_SITE:8a08f4ca8394,10,3,0.3,ams OSRAM Regensburg Manufacturing Site
+PUBLIC_SITE:2b4d351ef115,10,3,0.3,"Photronics Boise, Idaho manufacturing"
+PUBLIC_SITE:3ff6c684db70,10,3,0.3,Sinophorus Electronic Chemicals Plant
+PUBLIC_SITE:88d891df1d38,10,3,0.3,Kanto Isehara Factory
+PUBLIC_SITE:46d0078d75f9,10,3,0.3,IQE Galaxy substrates
+PUBLIC_SITE:01ce72176743,10,3,0.3,Photronics Dresden manufacturing
+PUBLIC_SITE:0c91299e6f4f,7,2,0.286,CMC Materials Aurora CMP Slurry Facility
+PUBLIC_SITE:5105e07f7f01,7,2,0.286,Kangqiang Ningbo Lead Frame & Bond Wire Plant
+EXT:NXP_CABUYAO,7,2,0.286,Nexperia Cabuyao Assembly Center
+PUBLIC_SITE:555b8cd40856,7,2,0.286,IQE Massachusetts
+PUBLIC_SITE:f872a324831c,7,2,0.286,ASMPT Shenzhen Manufacturing Facility
+PUBLIC_SITE:3d792520cfef,7,2,0.286,Metallurgical Products India Tantalum Salt & Powder Plant
+PUBLIC_SITE:6db27ff96d6b,7,2,0.286,Tosoh SMD Grove City Sputtering Target Plant
+EXT:GBM_SUZHOU,7,2,0.286,GBM Suzhou EMS Plant
+PUBLIC_SITE:ab98e746e780,7,2,0.286,GlobalWafers MEMC Novara
+PUBLIC_SITE:24b298117ba0,7,2,0.286,Hirakata Chemical Plant
+PUBLIC_SITE:fed67a45e2b6,11,3,0.273,Henkel Songdo electronics-adhesive plant
+PUBLIC_SITE:bcc7f329bfd6,11,3,0.273,Sibelco Crystal quartz plant
+EXT:NXP_HAMBURG,11,3,0.273,Nexperia Hamburg Wafer Fab
+PUBLIC_SITE:89dc4bcd4866,11,3,0.273,Photronics Bridgend manufacturing
+PUBLIC_SITE:1cc6ecd9cf01,15,4,0.267,Linde Villach on-site hydrogen plant
+PUBLIC_SITE:51f55844b0c2,15,4,0.267,Sumitomo Bakelite Singapore plant
+PUBLIC_SITE:99aaedc18e20,12,3,0.25,Doublink Bonding Wire Manufacturing Plant
+EXT:INF_CEGLED,12,3,0.25,Infineon Cegled
+EXT:GBM_LINCSTECH_SHIMODATE,12,3,0.25,Lincstech Shimodate Plant
+EXT:GBM_CHONGQING,12,3,0.25,GBM Chongqing PCB Site
+PUBLIC_SITE:e6301f23b6d2,12,3,0.25,Iluka Cataby mine
+EXT:COMPEQ_DAYUAN,8,2,0.25,Compeq Dayuan Plant
+PUBLIC_SITE:85d424ed931e,8,2,0.25,Kanto Soka Factory
+PUBLIC_SITE:217f934f6a0d,8,2,0.25,Evonik Maitland peroxide plant
+PUBLIC_SITE:65472d6518f6,8,2,0.25,TYK Tajimi manufacturing site
+EXT:GBM_LINCSTECH_IIDA,8,2,0.25,Lincstech Iida Plant
+PUBLIC_SITE:7a629ad94e53,4,1,0.25,Tongfu Hefei
+PUBLIC_SITE:a73fd23184b5,4,1,0.25,Kakamigahara Plant
+EXT:INF_WUXI,4,1,0.25,Infineon Wuxi
+EXT:AURAS_CHONGQING,13,3,0.231,Auras Chongqing Factory
+PUBLIC_SITE:ae03a2a747f2,13,3,0.231,Evonik Morrinsville peroxide plant
+PUBLIC_SITE:a1f1826c6dcd,13,3,0.231,GlobalWafers MEMC Malaysia
+PUBLIC_SITE:ef54fdcb3297,9,2,0.222,MCL Monocrystalline Silicon Ingot & Wafer Plant
+PUBLIC_SITE:d0ef24e008fe,9,2,0.222,U.S. Silica Kosse
+PUBLIC_SITE:6ff5b94560a1,9,2,0.222,Changshu HZCM manufacturing site
+PUBLIC_SITE:8f8945440752,9,2,0.222,Akita tungsten plant
+PUBLIC_SITE:f0ddf06c3b0f,9,2,0.222,Mitsui High-tec Shanghai motor-core and leadframe plant
+PUBLIC_SITE:68b8681dfebb,9,2,0.222,Technic Amiens chemical plant
+PUBLIC_SITE:5fb39b73cb5e,10,2,0.2,PCBL Mundra
+EXT:TDK_XIAOGAN,5,1,0.2,TDK Xiaogan Plant
+PUBLIC_SITE:d5ca66e72cae,11,2,0.182,Indium Corporation Jalisco
+UP_TOK_ASO,11,2,0.182,TOK Aso Kumamoto Site
+PUBLIC_SITE:f98562b3def7,11,2,0.182,Photronics Hefei manufacturing
+PUBLIC_SITE:676bdb176583,11,2,0.182,Mosaic Wingate
+ADD_SITE:cmoc_kisanfu,12,2,0.167,CMOC Kisanfu cobalt mine
+EXT:SUNON_KUNSHAN,12,2,0.167,SUNON Kunshan Factory
+UP_SUMCO_IMARI,6,1,0.167,SUMCO Kyushu Factory (Imari Nagahama)
+PUBLIC_SITE:1c73e129b539,13,2,0.154,Dongjin Semichem Hwaseong Plant
+PUBLIC_SITE:bdee7658c327,7,1,0.143,PCBL Durgapur
+PUBLIC_SITE:dc790706e7c2,7,1,0.143,EMD Electronics EMD Performance Materials Hometown Plant
+PUBLIC_SITE:dcd0a692cdcc,8,1,0.125,"McIntosh, Alabama chlor-alkali plant"
+EXT:GBM_KUNSHAN,8,1,0.125,GBM Kunshan EMS Plant
+PUBLIC_SITE:7f9937850255,8,1,0.125,Hamilton coal-tar processing plant
+BASE:TSMC_ABF5,9,1,0.111,TSMC Advanced Backend Fab 5
+PUBLIC_SITE:0f6d9ece0a1a,9,1,0.111,SK Siltron Gumi 1 crystal growth
+PUBLIC_SITE:34f81156c96a,10,1,0.1,Darbond Kunshan Electronic Adhesives Plant
+PUBLIC_SITE:a9434f16bbef,10,1,0.1,Humber refinery
+PUBLIC_SITE:1c90b1a59dc3,10,1,0.1,GlobalWafers MEMC Merano ingots
+PUBLIC_SITE:bfd8026e151f,11,1,0.091,Philippine Manufacturing Murata ceramic-capacitor plant
+PUBLIC_SITE:da8f3e45e5eb,4,0,0.0,BASF Freeport Chemical Complex
+ADD_SITE:cmoc_tfm,2,0,0.0,CMOC Tenke Fungurume copper-cobalt mine

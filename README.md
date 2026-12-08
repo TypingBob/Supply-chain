@@ -8,29 +8,26 @@ GPU supply-chain graph construction and **facility disruption** baseline analysi
 Data/      <- core BOM / vendor JSON inputs
 Code/      <- graph construction helpers (graph_ops, runner)
 update/    <- reviewed structure, facilities, manufacturing times, hubs
-analysis/  <- Part 1: facility Monte Carlo baseline (inspect this for disruption results)
+analysis/  <- Part 1: facility + hub kill Monte Carlo on the master graph
 analysis_part2/ <- Part 2: hub, route and manufacturing-delay disruption on the weighted graph
 Data/master_graph/ <- weighted travel-time master graph (from the travel-time-weights branch)
 ```
 
-## Disruption baseline (`analysis/`)
+## Part 1: facility and hub kills (`analysis/`)
 
-**Kill facilities (not vendors).** Killing a facility removes all of its
-`DELIVERED → READY_TO_SHIP` process edges (keep/remove only — no weight alter)
-and drops it from supply options. Monte Carlo measures GPU **buildability**
-under facility failure rate `f`. Lead-time weight changes are deferred to edge
-percolation.
+Runs on the weighted master graph (`Data/master_graph`): all 565 facilities and
+1,053 hubs (525 airports, 528 seaports) can fail. A killed facility or hub loses
+both of its states, so its inbound transport, its process edge and its outbound
+transport are all removed. Lead time counts transport + process edges (296.4-day
+baseline, same model as Part 2). Monte Carlo at failure rates 0.5%, 1% and 2%.
 
 ```bash
-cd analysis
 pip install -r requirements.txt
-python3 run_facility_analysis.py --quick
-python3 run_facility_analysis.py --trials 1000
+cd analysis && python3 run_kill_analysis.py --trials 1000
 ```
 
-See [`analysis/README.md`](analysis/README.md) for model rules and outputs.
-
-Precomputed figures/CSVs are under `analysis/figures/` and `analysis/outputs/`.
+See [`analysis/README.md`](analysis/README.md) for the model, assumptions and results.
+The first version (198-node BOM, process edges only) is kept in `analysis/legacy_v1/`.
 
 ## Part 2: transport and hub disruption (`analysis_part2/`)
 
