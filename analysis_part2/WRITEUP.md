@@ -14,15 +14,16 @@ transport.
 | | Part 1 (teammate, `analysis/`) | Part 2 (this folder) |
 | --- | --- | --- |
 | What breaks | Facilities (factories, mines) | Airports, seaports, road/air/sea legs, factory speed |
-| Graph | 198-node reviewed BOM with process edges | Weighted travel-time master graph (3,236 nodes, 561,436 edges) tied to the same BOM |
+| Graph | Weighted master graph: 565 facilities + 1,053 hubs (v2 rerun; v1 used a 198-node BOM) | Weighted travel-time master graph (3,236 nodes, 561,436 edges) tied to the same BOM |
 | Question | Can a GPU still be built? | Can it still be built, and **how many extra days** does it take? |
-| Baseline lead time | 249 days (process edges only) | 296.4 days (249 manufacturing + 47.4 transport on the critical path) |
+| Baseline lead time | 296.4 days (v2, transport + process; v1 used 249 days, process edges only) | 296.4 days (249 manufacturing + 47.4 transport on the critical path) |
 
-Part 1's README lists three items as deferred: transport edges that are destroyed or
-slowed, airport and seaport shutdowns, and manufacturing delays. Part 2 covers all
-three. The 249-day figure from Part 1 also falls out of Part 2: it is exactly the
-manufacturing share of our critical path. So the two baselines agree, and transport
-adds 47 days on top.
+Part 1's first version listed three items as deferred: transport edges that are
+destroyed or slowed, airport and seaport shutdowns, and manufacturing delays. Part 2
+covers all three. Part 1 v1 reported a 249-day baseline from process edges only; that is
+exactly the manufacturing share of our critical path. Part 1 has since been rerun on
+this same master graph (`../analysis/`), so both parts now share the 296.4-day
+transport + process baseline.
 
 ## Shared setup (all steps)
 
@@ -39,7 +40,12 @@ the fastest-finishing supplier is chosen.
 **What every scenario reports**
 
 - **Buildable?** Whether a finished card can still be made at all (a finite lead time).
-- **Added days.** The GPU lead time minus 296.4.
+- **Added days.** How many extra days it takes to build one GPU in a scenario,
+  compared with the normal case where nothing is broken. It is the scenario's
+  end-to-end GPU lead time minus the 296.4-day baseline. For example, closing
+  Shenzhen airport raises the lead time from 296.4 to 299.0 days, so added days
+  = +2.6. Zero means no delay. It is only defined when the GPU is still buildable;
+  if it isn't, the scenario counts as "not buildable" instead.
 - **Supply links broken.** We count 4,484 real supplier→buyer pairs: a site that makes
   input *i* and a site that makes a part using *i*. This is how many of those have no
   route left.

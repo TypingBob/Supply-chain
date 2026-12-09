@@ -1,0 +1,746 @@
+{
+  "inventory": {
+    "graph": "Data/master_graph/master_supply_chain_graph_weighted.json.gz",
+    "state_nodes": 3236,
+    "edges": 561436,
+    "entities_at_risk": 1618,
+    "facilities": 565,
+    "facilities_making_bom_components": 373,
+    "airports": 525,
+    "seaports": 528,
+    "bom_components_total": 305,
+    "bom_components_with_sites": 189,
+    "v1_scope_for_comparison": {
+      "bom_nodes": 198,
+      "facilities": 429,
+      "of_which_placeholder_atomic": 122,
+      "hubs": 0,
+      "kill_removed": "process edge only (no transport edges)",
+      "baseline_lead_time_days": 249.0,
+      "baseline_definition": "manufacturing (process) edges only"
+    }
+  },
+  "baseline": {
+    "baseline_lead_time_days": 296.36,
+    "critical_path_manufacturing_days": 249.0,
+    "critical_path_transport_days": 47.36,
+    "critical_path_transport_days_from_legs": 47.37,
+    "critical_path": [
+      {
+        "component": "0",
+        "name": "Discrete graphics card",
+        "site": "PUBLIC_SITE:6c6083f949bf",
+        "ready_day": 296.36,
+        "mfg_days": 10.0,
+        "inbound_transport_days": 2.05,
+        "site_name": "MSI Bao'an Shenzhen Manufacturing Base"
+      },
+      {
+        "component": "1",
+        "name": "Populated graphics-card PCB assembly",
+        "site": "PUBLIC_SITE:659e894449a0",
+        "ready_day": 284.31,
+        "mfg_days": 10.0,
+        "inbound_transport_days": 4.66,
+        "site_name": "PC Partner Dongguan graphics assembly"
+      },
+      {
+        "component": "1.2",
+        "name": "Packaged and tested GPU device",
+        "site": "PUBLIC_SITE:2f4651488486",
+        "ready_day": 269.65,
+        "mfg_days": 21.0,
+        "inbound_transport_days": 4.6,
+        "site_name": "Amkor Technology Incheon Factory"
+      },
+      {
+        "component": "LD:assembly_packaging_testing",
+        "name": "GPU package assembly and test",
+        "site": "PUBLIC_SITE:47c1c83edf48",
+        "ready_day": 244.05,
+        "mfg_days": 21.0,
+        "inbound_transport_days": 4.54,
+        "site_name": "Tongfu Xiamen"
+      },
+      {
+        "component": "LD:logic_die_fabricated",
+        "name": "Fabricated bare GPU die",
+        "site": "PUBLIC_SITE:5e13562482aa",
+        "ready_day": 218.51,
+        "mfg_days": 112.0,
+        "site_name": "NVIDIA GPU Logic Die Foundry Partner Manufacturing Site (TSMC Tainan Fab 18)"
+      },
+      {
+        "component": "LD:fabrication",
+        "name": "Semiconductor wafer fabrication",
+        "site": null,
+        "bridged": true,
+        "inbound_transport_days": 4.58
+      },
+      {
+        "component": "LD:photoresists",
+        "name": "Photoresists",
+        "site": "PUBLIC_SITE:fa7b56f5f804",
+        "ready_day": 101.93,
+        "mfg_days": 12.0,
+        "inbound_transport_days": 4.62,
+        "site_name": "Kempur Microelectronics Photoresist Plant"
+      },
+      {
+        "component": "LD:photoacid_generators",
+        "name": "Photoacid generators (PAGs \u2014 onium fluorosulfonates)",
+        "site": "PUBLIC_SITE:89aeb69113de",
+        "ready_day": 85.31,
+        "mfg_days": 12.0,
+        "inbound_transport_days": 5.13,
+        "site_name": "San-Apro Kyoto Photoacid Generator Plant"
+      },
+      {
+        "component": "LD:sulfuric_acid",
+        "name": "Sulfuric acid",
+        "site": "PUBLIC_SITE:8a1a399bc3e3",
+        "ready_day": 68.19,
+        "mfg_days": 12.0,
+        "inbound_transport_days": 5.12,
+        "site_name": "Niagara Falls, New York chlor-alkali plant"
+      },
+      {
+        "component": "LD:deionized_water_coolant",
+        "name": "Purified process water for coolant/slurry use",
+        "site": "PUBLIC_SITE:b646d210b5c9",
+        "ready_day": 51.07,
+        "mfg_days": 12.0,
+        "inbound_transport_days": 5.03,
+        "site_name": "Kurita Water Industries Kumamoto Ultrapure Water Plant"
+      },
+      {
+        "component": "LD:ion_exchange_resins",
+        "name": "Polystyrene-divinylbenzene ion-exchange resins",
+        "site": "PUBLIC_SITE:73d2c3bfd3cd",
+        "ready_day": 34.04,
+        "mfg_days": 10.0,
+        "inbound_transport_days": 4.99,
+        "site_name": "LANXESS Leverkusen Ion Exchange Resins Plant"
+      },
+      {
+        "component": "LD:ethylene",
+        "name": "Ethylene",
+        "site": "PUBLIC_SITE:5a4de59bc4f2",
+        "ready_day": 19.05,
+        "mfg_days": 10.0,
+        "inbound_transport_days": 2.05,
+        "site_name": "LyondellBasell Channelview North"
+      },
+      {
+        "component": "RAW-NATURAL-GAS",
+        "name": "Natural Gas (Methane / Ethane / Propane & NGLs)",
+        "site": "PUBLIC_SITE:7e62fac73889",
+        "ready_day": 7.0,
+        "mfg_days": 7.0,
+        "site_name": "ExxonMobil Baytown Refinery & Chemical Complex"
+      }
+    ]
+  },
+  "kill_rule": "One draw per facility/hub at rate f. A killed entity loses both states (DELIVERED and READY_TO_SHIP / READY_TO_SENT_OUT): inbound transport, its process (manufacturing or customs/dwell) edge, and outbound transport. Hubs also lose every air/sea leg in or out. Weights are not changed.",
+  "kill_rule_check": {
+    "facility": {
+      "entity": "PUBLIC_SITE:5e13562482aa",
+      "name": "NVIDIA GPU Logic Die Foundry Partner Manufacturing Site (TSMC Tainan Fab 18)",
+      "kind": "facility",
+      "states_killed": [
+        "PUBLIC_SITE:5e13562482aa__DELIVERED",
+        "PUBLIC_SITE:5e13562482aa__READY_TO_SHIP"
+      ],
+      "edges_touching_entity": 11,
+      "edges_removed_by_type": {
+        "hub_to_facility_delivery": 5,
+        "manufacturing_time": 1,
+        "facility_to_hub_outbound": 5,
+        "customs_and_dwell_time": 0,
+        "hub_to_hub_transfer": 0
+      },
+      "edges_left_touching_entity": 0,
+      "components_still_made_at_site": []
+    },
+    "airport": {
+      "entity": "AIRPORT:ZGSZ",
+      "name": "Shenzhen Bao'an International Airport",
+      "kind": "airport",
+      "states_killed": [
+        "AIRPORT:ZGSZ__DELIVERED",
+        "AIRPORT:ZGSZ__READY_TO_SENT_OUT"
+      ],
+      "edges_touching_entity": 1099,
+      "edges_removed_by_type": {
+        "hub_to_facility_delivery": 25,
+        "manufacturing_time": 0,
+        "facility_to_hub_outbound": 25,
+        "customs_and_dwell_time": 1,
+        "hub_to_hub_transfer": 1048
+      },
+      "edges_left_touching_entity": 0
+    }
+  },
+  "failure_rate_assumption": "Each facility and hub fails independently with the same probability f in {0.5%, 1%, 2%}. No industry-wide data on facility outage rates for the GPU supply chain exists, so one uniform rate is applied to every node. Low rates are realistic because most facilities in the GPU supply chain are run by reputable management teams that actively reduce operational risk.",
+  "seed": 7,
+  "trials_per_rate": 1000,
+  "single_facility_knockout": {
+    "facilities_tested": 565,
+    "single_points_of_failure": 64,
+    "spof_list": [
+      [
+        "Almonty Sangdong mine and processing plant",
+        "South Korea",
+        "Wolframite / Scheelite Tungsten Ore"
+      ],
+      [
+        "Amkor Technology Incheon Factory",
+        "South Korea",
+        "Packaged and tested GPU device"
+      ],
+      [
+        "Arai Plant",
+        "Japan",
+        "Fine-pitch BGA package substrate"
+      ],
+      [
+        "Aramco Fadhili gas plant",
+        "Saudi Arabia",
+        "Elemental Sulfur & Pyrite"
+      ],
+      [
+        "BHP Olympic Dam mine and refinery",
+        "Australia",
+        "Electrolytic Grade-A Cathode Copper (99.99% Cu); Refined copper cathodes"
+      ],
+      [
+        "Celanese Bishop Engineering Polymers Plant",
+        "United States",
+        "Polybutylene Terephthalate (PBT) Engineering Resin"
+      ],
+      [
+        "Chemetall New Providence Surface Treatment Plant",
+        "United States",
+        "Disposable Stamping Lubricant & Alkaline Degreaser"
+      ],
+      [
+        "Columbia Chemical Brunswick Manufacturing Plant",
+        "United States",
+        "Anodizing electrolyte and colourant branches"
+      ],
+      [
+        "Constellium Neuf-Brisach Rolled Products Plant",
+        "France",
+        "Rolled Aluminum Alloy 1100 / 3003 Thin Fin Foil"
+      ],
+      [
+        "Covestro Leverkusen Chempark Plant",
+        "Germany",
+        "Acrylic/urethane coating-resin family; Flame-Retardant PC/ABS Structural Shroud Resin"
+      ],
+      [
+        "Denka Omuta Plant",
+        "Japan",
+        "Alumina; High-Purity Spherical Fused Silica (SiO2) Filler; Micronized Alumina (Al2O3) & Boron Nitride (h-BN) Thermal Filler"
+      ],
+      [
+        "EKWB Ljubljana Manufacturing Facility",
+        "Slovenia",
+        "Graphics-card backplate"
+      ],
+      [
+        "ELANTAS Beck Hamburg Plant",
+        "Germany",
+        "Aromatic Polyimide Magnet-Wire Enamel Varnish"
+      ],
+      [
+        "Fralock Valencia specialty materials manufacturing",
+        "United States",
+        "Converted polyester-film insulating liner"
+      ],
+      [
+        "Furukawa Electric Nikko Copper Works",
+        "Japan",
+        "C10200 / C11000 Oxygen-Free Copper Sheet & Seamless Tube"
+      ],
+      [
+        "Gunsan BPA plant",
+        "South Korea",
+        "Bisphenol-A (BPA)"
+      ],
+      [
+        "INEOS Inovyn Tavaux Chemical Complex",
+        "France",
+        "Epichlorohydrin"
+      ],
+      [
+        "Kaiser Trentwood Works",
+        "United States",
+        "Rolled structural aluminium alloy plate"
+      ],
+      [
+        "Kiyomine Metal Industry Precision Stamping Plant",
+        "Japan",
+        "Stamped C5191 Phosphor-Bronze Spring Contacts"
+      ],
+      [
+        "Kure Plant",
+        "Japan",
+        "Disposable Diamond Wafer Dicing Blades & CMP Slurry"
+      ],
+      [
+        "Kurita Water Industries Kumamoto Ultrapure Water Plant",
+        "Japan",
+        "Purified process water for coolant/slurry use"
+      ],
+      [
+        "LANXESS Leverkusen Ion Exchange Resins Plant",
+        "Germany",
+        "Polystyrene-divinylbenzene ion-exchange resins"
+      ],
+      [
+        "La Porte syngas and methanol unit",
+        "United States",
+        "Synthesis gas (CO + H2)"
+      ],
+      [
+        "Linde Phoenix existing on-site gas complex",
+        "United States",
+        "Argon; Nitrogen; Oxygen gas"
+      ],
+      [
+        "Lucas-Milhaupt Cudahy Brazing Alloy Plant",
+        "United States",
+        "Silver-Copper-Phosphorus (BAg-8 / BCuP) Brazing Alloy"
+      ],
+      [
+        "LyondellBasell Channelview North",
+        "United States",
+        "Benzene / BTX aromatics; Ethylene; Propylene (propene)"
+      ],
+      [
+        "MG Chemicals Burlington Manufacturing Plant",
+        "Canada",
+        "Disposable Cupric / Ferric Chloride Etchant Solution"
+      ],
+      [
+        "MP Materials Mountain Pass mine and processing",
+        "United States",
+        "Bastnasite / Monazite Rare-Earth Ore (Nd, Pr, Dy, Y, Ce, La)"
+      ],
+      [
+        "MSI Bao'an Shenzhen Manufacturing Base",
+        "China",
+        "Discrete graphics card"
+      ],
+      [
+        "MacDermid Alpha Electronics Solutions Waterbury Plant",
+        "United States",
+        "Disposable Electroless Nickel & Immersion Gold (ENIG) Bath Chemicals; Electrodeposited copper foil & ENIG chemistry"
+      ],
+      [
+        "Micrometals Anaheim Magnetic Powder Core Plant",
+        "United States",
+        "Pressed soft-magnetic metal-powder core"
+      ],
+      [
+        "MinebeaMitsumi Karuizawa Precision Motor & Bearing Plant",
+        "Japan",
+        "Miniature Chrome-Steel Dual-Ball / Fluid-Dynamic Bearing"
+      ],
+      [
+        "Minsur Pisco smelter and refinery",
+        "Peru",
+        "Refined Tin Ingot & Stannous Sulfate (99.95% Sn)"
+      ],
+      [
+        "Minsur San Rafael mine",
+        "Peru",
+        "Cassiterite Tin Ore"
+      ],
+      [
+        "Molex Lisle Connector Manufacturing Facility",
+        "United States",
+        "DisplayPort"
+      ],
+      [
+        "Monolithic Power Systems Chengdu Manufacturing Facility",
+        "China",
+        "Hall-Effect BLDC Fan Driver IC & Mini FR-4 Sub-Board; VRM Power Stage"
+      ],
+      [
+        "Morgan Advanced Materials Technical Ceramics Plant",
+        "United Kingdom",
+        "Yttria-Stabilized Zirconia (ZrO2) Refractory Ceramic"
+      ],
+      [
+        "NVIDIA GPU Logic Die Foundry Partner Manufacturing Site (TSMC Tainan Fab 18)",
+        "Taiwan",
+        "Fabricated bare GPU die"
+      ],
+      [
+        "Nagaoka factory",
+        "Japan",
+        "Disposable Tungsten-Carbide Micro-Drill & Router Bits"
+      ],
+      [
+        "National Magnetics Group Zanesville Ferrite Plant",
+        "United States",
+        "Nickel-Zinc (Ni-Zn) Ferrite Magnetic Ceramic Powder"
+      ],
+      [
+        "Nippon Atomized Metal Powders Sendai Metal Powder Plant",
+        "Japan",
+        "Atomized Spherical Copper Powder Capillary Wick"
+      ],
+      [
+        "Nippon Steel Kimitsu Works",
+        "Japan",
+        "BOF Carbon & Alloy Steel Billet"
+      ],
+      [
+        "Nuvoton Technology Hsinchu Fab",
+        "Taiwan",
+        "Fabricated 32-Bit ARM Cortex-M Microcontroller Silicon Die"
+      ],
+      [
+        "Orbia Fluor & Energy Materials Juarez / Mining Fluorspar Site",
+        "Mexico",
+        "Fluorspar / Fluorite"
+      ],
+      [
+        "Outokumpu Tornio stainless plant",
+        "Finland",
+        "Austenitic / Martensitic Stainless Steel (Cr-Ni-Fe)"
+      ],
+      [
+        "PC Partner Dongguan graphics assembly",
+        "China",
+        "Populated graphics-card PCB assembly"
+      ],
+      [
+        "Palit Microsystems Dongguan Manufacturing Facility",
+        "China",
+        "Cooler shroud"
+      ],
+      [
+        "Panasonic Industry Copper-Clad Laminate & Prepreg Plant",
+        "Japan",
+        "Copper-Clad FR-4 Laminate Core; FR-4 B-Stage Glass-Epoxy Prepreg Sheet"
+      ],
+      [
+        "RBC Bearings Precision Bearing & Shaft Plant",
+        "United States",
+        "Precision-Ground Stainless Steel Rotor Shaft"
+      ],
+      [
+        "Rio Tinto Boron mine and refinery",
+        "United States",
+        "Borate Minerals (Colemanite / Borax)"
+      ],
+      [
+        "Rochester Silver Works Precious Metals Refinery",
+        "United States",
+        "Refined Electro-Silver & Silver Nitrate (99.99% Ag)"
+      ],
+      [
+        "Rubicon Technology Sapphire Crystal Growth Plant",
+        "United States",
+        "Synthetic Single-Crystal Sapphire & GaAs Epi-Wafers"
+      ],
+      [
+        "Sakai Chemical Sakai Barium & Dielectric Plant",
+        "Japan",
+        "Barite Mineral"
+      ],
+      [
+        "San-Apro Kyoto Photoacid Generator Plant",
+        "Japan",
+        "Photoacid generators (PAGs \u2014 onium fluorosulfonates)"
+      ],
+      [
+        "Semblex Cold-Headed Fastener Plant",
+        "United States",
+        "Cold-Headed Alloy Steel Screws & Spring-Steel Retention Bracket"
+      ],
+      [
+        "Sherwin-Williams Coatings Manufacturing Facility",
+        "United States",
+        "Acrylic-Polyurethane Matte Protective Shroud Coating"
+      ],
+      [
+        "Stallingborough pigment plant",
+        "United Kingdom",
+        "Rutile Titanium Dioxide (TiO2) White Pigment"
+      ],
+      [
+        "TE Connectivity Connector Manufacturing Facility",
+        "United States",
+        "HDMI Port"
+      ],
+      [
+        "Taiyo Holdings Ranzan Solder Mask & Dry Film Plant",
+        "Japan",
+        "Disposable Dry-Film Photoresist & Alkaline Stripper; Epoxy Silkscreen Component Legend Ink; Liquid Photoimageable Epoxy Soldermask Ink"
+      ],
+      [
+        "Taya Group Tainan Magnet Wire Plant",
+        "Taiwan",
+        "Polyimide-enamelled copper winding wire"
+      ],
+      [
+        "Tech Ceramic Technical Ceramics Plant",
+        "Japan",
+        "Ceramic setter or support for firing"
+      ],
+      [
+        "Texas Instruments RFAB (Richardson Wafer Fab)",
+        "United States",
+        "RGB lighting control circuit"
+      ],
+      [
+        "Tharisa mine and concentration plants",
+        "South Africa",
+        "Chromite Ore"
+      ],
+      [
+        "Vale Port Colborne refinery",
+        "Canada",
+        "Electrolytic Nickel & Nickel Sulfate"
+      ]
+    ],
+    "facilities_that_slow_gpu": 6,
+    "top_slowdowns": [
+      [
+        "AGC Electronics EUV mask blank plant",
+        29.537
+      ],
+      [
+        "ExxonMobil Baytown Refinery & Chemical Complex",
+        25.089
+      ],
+      [
+        "Anderson Development Company Adrian plant (Andur prepolymers)",
+        0.137
+      ],
+      [
+        "Superior Felt & Filtration Technical Felt Plant",
+        0.137
+      ],
+      [
+        "Niagara Falls, New York chlor-alkali plant",
+        0.106
+      ],
+      [
+        "Kempur Microelectronics Photoresist Plant",
+        0.063
+      ]
+    ]
+  },
+  "monte_carlo": [
+    {
+      "failure_rate": 0.005,
+      "trials": 1000,
+      "mean_facilities_killed": 2.76,
+      "mean_bom_facilities_killed": 1.81,
+      "mean_hubs_killed": 5.24,
+      "mean_edges_removed": 5563.5,
+      "mean_removed_hub_to_facility_delivery": 31.4,
+      "mean_removed_manufacturing_time": 2.8,
+      "mean_removed_facility_to_hub_outbound": 31.4,
+      "mean_removed_customs_and_dwell_time": 5.2,
+      "mean_removed_hub_to_hub_transfer": 5492.6,
+      "p_buildable": 0.727,
+      "p_buildable_ci95_low": 0.6994,
+      "p_buildable_ci95_high": 0.7546,
+      "baseline_lead_time_days": 296.36,
+      "lead_time_mean_if_buildable": 296.66,
+      "added_days_mean_if_buildable": 0.3,
+      "added_days_median_if_buildable": 0.0,
+      "added_days_p95_if_buildable": 0.03,
+      "added_days_max_if_buildable": 30.25,
+      "p_slower_if_buildable": 0.0536,
+      "top_failure_causes": [
+        [
+          "Acrylic-Polyurethane Matte Protective Shroud Coating",
+          9
+        ],
+        [
+          "Yttria-Stabilized Zirconia (ZrO2) Refractory Ceramic",
+          9
+        ],
+        [
+          "Ceramic setter or support for firing",
+          9
+        ],
+        [
+          "Hall-Effect BLDC Fan Driver IC & Mini FR-4 Sub-Board",
+          9
+        ],
+        [
+          "Austenitic / Martensitic Stainless Steel (Cr-Ni-Fe)",
+          8
+        ],
+        [
+          "Rolled structural aluminium alloy plate",
+          8
+        ],
+        [
+          "BOF Carbon & Alloy Steel Billet",
+          8
+        ],
+        [
+          "Disposable Diamond Wafer Dicing Blades & CMP Slurry",
+          8
+        ],
+        [
+          "Borate Minerals (Colemanite / Borax)",
+          8
+        ],
+        [
+          "Precision-Ground Stainless Steel Rotor Shaft",
+          8
+        ]
+      ],
+      "share_of_failures_with_a_spof_killed": 0.9927,
+      "p_buildable_if_no_spof_killed": 0.9973,
+      "p_no_spof_killed_analytic": 0.7256
+    },
+    {
+      "failure_rate": 0.01,
+      "trials": 1000,
+      "mean_facilities_killed": 5.57,
+      "mean_bom_facilities_killed": 3.64,
+      "mean_hubs_killed": 10.47,
+      "mean_edges_removed": 11092.1,
+      "mean_removed_hub_to_facility_delivery": 63.8,
+      "mean_removed_manufacturing_time": 5.6,
+      "mean_removed_facility_to_hub_outbound": 63.8,
+      "mean_removed_customs_and_dwell_time": 10.5,
+      "mean_removed_hub_to_hub_transfer": 10948.4,
+      "p_buildable": 0.508,
+      "p_buildable_ci95_low": 0.477,
+      "p_buildable_ci95_high": 0.539,
+      "baseline_lead_time_days": 296.36,
+      "lead_time_mean_if_buildable": 296.7,
+      "added_days_mean_if_buildable": 0.35,
+      "added_days_median_if_buildable": 0.0,
+      "added_days_p95_if_buildable": 0.09,
+      "added_days_max_if_buildable": 29.68,
+      "p_slower_if_buildable": 0.1024,
+      "top_failure_causes": [
+        [
+          "Fabricated bare GPU die",
+          17
+        ],
+        [
+          "Acrylic/urethane coating-resin family",
+          16
+        ],
+        [
+          "Flame-Retardant PC/ABS Structural Shroud Resin",
+          16
+        ],
+        [
+          "Disposable Stamping Lubricant & Alkaline Degreaser",
+          16
+        ],
+        [
+          "Atomized Spherical Copper Powder Capillary Wick",
+          15
+        ],
+        [
+          "Alumina",
+          15
+        ],
+        [
+          "High-Purity Spherical Fused Silica (SiO2) Filler",
+          15
+        ],
+        [
+          "Micronized Alumina (Al2O3) & Boron Nitride (h-BN) Thermal Filler",
+          15
+        ],
+        [
+          "Liquid Photoimageable Epoxy Soldermask Ink",
+          14
+        ],
+        [
+          "Rutile Titanium Dioxide (TiO2) White Pigment",
+          14
+        ]
+      ],
+      "share_of_failures_with_a_spof_killed": 0.9959,
+      "p_buildable_if_no_spof_killed": 0.9961,
+      "p_no_spof_killed_analytic": 0.5256
+    },
+    {
+      "failure_rate": 0.02,
+      "trials": 1000,
+      "mean_facilities_killed": 11.3,
+      "mean_bom_facilities_killed": 7.36,
+      "mean_hubs_killed": 20.84,
+      "mean_edges_removed": 21975.4,
+      "mean_removed_hub_to_facility_delivery": 127.5,
+      "mean_removed_manufacturing_time": 11.3,
+      "mean_removed_facility_to_hub_outbound": 127.5,
+      "mean_removed_customs_and_dwell_time": 20.8,
+      "mean_removed_hub_to_hub_transfer": 21688.2,
+      "p_buildable": 0.294,
+      "p_buildable_ci95_low": 0.2658,
+      "p_buildable_ci95_high": 0.3222,
+      "baseline_lead_time_days": 296.36,
+      "lead_time_mean_if_buildable": 297.56,
+      "added_days_mean_if_buildable": 1.2,
+      "added_days_median_if_buildable": 0.0,
+      "added_days_p95_if_buildable": 2.55,
+      "added_days_max_if_buildable": 32.09,
+      "p_slower_if_buildable": 0.2211,
+      "top_failure_causes": [
+        [
+          "Bastnasite / Monazite Rare-Earth Ore (Nd, Pr, Dy, Y, Ce, La)",
+          30
+        ],
+        [
+          "BOF Carbon & Alloy Steel Billet",
+          30
+        ],
+        [
+          "Hall-Effect BLDC Fan Driver IC & Mini FR-4 Sub-Board",
+          26
+        ],
+        [
+          "Elemental Sulfur & Pyrite",
+          24
+        ],
+        [
+          "Miniature Chrome-Steel Dual-Ball / Fluid-Dynamic Bearing",
+          24
+        ],
+        [
+          "Photoacid generators (PAGs \u2014 onium fluorosulfonates)",
+          24
+        ],
+        [
+          "Disposable Tungsten-Carbide Micro-Drill & Router Bits",
+          24
+        ],
+        [
+          "VRM Power Stage",
+          23
+        ],
+        [
+          "Rutile Titanium Dioxide (TiO2) White Pigment",
+          23
+        ],
+        [
+          "Stamped C5191 Phosphor-Bronze Spring Contacts",
+          22
+        ]
+      ],
+      "share_of_failures_with_a_spof_killed": 1.0,
+      "p_buildable_if_no_spof_killed": 1.0,
+      "p_no_spof_killed_analytic": 0.2745
+    }
+  ]
+}

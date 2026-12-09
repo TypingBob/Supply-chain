@@ -5,7 +5,7 @@ from __future__ import annotations
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-REPO = ROOT.parent
+REPO = ROOT.parent.parent
 
 # Inputs
 REVIEWED_JSON = REPO / "update" / "reviewed_supply_chain_structure.json"
