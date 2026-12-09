@@ -1,3 +1,7 @@
+# General Structure:
+Final code and work are in the folders called Code, analysis_part2, part3_edge_percolation
+
+Data creation for the supply chain is in the Data folder
 # Supply-chain
 
 GPU supply-chain graph construction and **facility disruption** baseline analysis.
@@ -12,10 +16,6 @@ analysis/  <- Part 1: facility + hub kill Monte Carlo on the master graph
 analysis_part2/ <- Part 2: hub, route and manufacturing-delay disruption on the weighted graph
 Data/master_graph/ <- weighted travel-time master graph (from the travel-time-weights branch)
 ```
-## General Structure:
-Final code and work are in the folders called Code, analysis_part2, part3_edge_percolation
-
-Data creation for the supply chain is in the Data folder
 
 ## Part 1: facility and hub kills (`analysis/`)
 
