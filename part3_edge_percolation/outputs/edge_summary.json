@@ -1,0 +1,313 @@
+{
+  "graph": "Data/master_graph/master_supply_chain_graph_weighted.json.gz",
+  "facilities": 565,
+  "hubs": 1053,
+  "baseline_lead_time_days": 296.36,
+  "edge_rule": "Each facility's DELIVERED -> READY_TO_SHIP manufacturing_time edge is removed independently with probability f. All transport, hub and customs/dwell edges stay.",
+  "node_rule": "Part 1 v2: each facility and hub fails with probability f and loses every edge touching it.",
+  "seed": 7,
+  "trials_per_rate": 1000,
+  "paired_draw_check": "5000/5000 edge trials cut the same facilities as the matching node trial",
+  "ci_method": "Wilson score 95% interval for P(buildable); normal 95% interval for mean added days",
+  "single_process_edge_cut": {
+    "facilities_tested": 565,
+    "single_points_of_failure": 64,
+    "facilities_that_slow_gpu": 6,
+    "top_slowdowns": [
+      [
+        "AGC Electronics EUV mask blank plant",
+        29.537
+      ],
+      [
+        "ExxonMobil Baytown Refinery & Chemical Complex",
+        25.089
+      ],
+      [
+        "Anderson Development Company Adrian plant (Andur prepolymers)",
+        0.137
+      ],
+      [
+        "Superior Felt & Filtration Technical Felt Plant",
+        0.137
+      ],
+      [
+        "Niagara Falls, New York chlor-alkali plant",
+        0.106
+      ],
+      [
+        "Kempur Microelectronics Photoresist Plant",
+        0.063
+      ],
+      [
+        "Tongfu Xiamen",
+        0.004
+      ],
+      [
+        "Belaruskali Salihorsk potash mines",
+        0.0
+      ],
+      [
+        "BHP Mt Newman JV iron ore mine",
+        0.0
+      ],
+      [
+        "BMA Goonyella Riverside coking coal mine",
+        0.0
+      ]
+    ]
+  },
+  "summary": [
+    {
+      "model": "edge",
+      "failure_rate": 0.005,
+      "trials": 1000,
+      "mean_process_edges_cut": 2.76,
+      "mean_hubs_killed": 0.0,
+      "buildable_trials": 729,
+      "p_buildable": 0.729,
+      "p_buildable_ci95_low": 0.7006,
+      "p_buildable_ci95_high": 0.7556,
+      "p_no_spof_hit_analytic": 0.7256,
+      "share_of_failures_with_a_spof_cut": 1.0,
+      "baseline_lead_time_days": 296.36,
+      "added_days_mean_if_buildable": 0.28,
+      "added_days_ci95_halfwidth": 0.21,
+      "added_days_median_if_buildable": 0.0,
+      "added_days_p95_if_buildable": 0.0,
+      "added_days_max_if_buildable": 30.25,
+      "p_slower_if_buildable": 0.0288
+    },
+    {
+      "model": "edge",
+      "failure_rate": 0.01,
+      "trials": 1000,
+      "mean_process_edges_cut": 5.57,
+      "mean_hubs_killed": 0.0,
+      "buildable_trials": 510,
+      "p_buildable": 0.51,
+      "p_buildable_ci95_low": 0.479,
+      "p_buildable_ci95_high": 0.5409,
+      "p_no_spof_hit_analytic": 0.5256,
+      "share_of_failures_with_a_spof_cut": 1.0,
+      "baseline_lead_time_days": 296.36,
+      "added_days_mean_if_buildable": 0.33,
+      "added_days_ci95_halfwidth": 0.26,
+      "added_days_median_if_buildable": 0.0,
+      "added_days_p95_if_buildable": 0.0,
+      "added_days_max_if_buildable": 29.54,
+      "p_slower_if_buildable": 0.0471
+    },
+    {
+      "model": "edge",
+      "failure_rate": 0.02,
+      "trials": 1000,
+      "mean_process_edges_cut": 11.3,
+      "mean_hubs_killed": 0.0,
+      "buildable_trials": 294,
+      "p_buildable": 0.294,
+      "p_buildable_ci95_low": 0.2666,
+      "p_buildable_ci95_high": 0.323,
+      "p_no_spof_hit_analytic": 0.2745,
+      "share_of_failures_with_a_spof_cut": 1.0,
+      "baseline_lead_time_days": 296.36,
+      "added_days_mean_if_buildable": 1.14,
+      "added_days_ci95_halfwidth": 0.63,
+      "added_days_median_if_buildable": 0.0,
+      "added_days_p95_if_buildable": 0.14,
+      "added_days_max_if_buildable": 31.13,
+      "p_slower_if_buildable": 0.102
+    },
+    {
+      "model": "edge",
+      "failure_rate": 0.03,
+      "trials": 1000,
+      "mean_process_edges_cut": 16.94,
+      "mean_hubs_killed": 0.0,
+      "buildable_trials": 125,
+      "p_buildable": 0.125,
+      "p_buildable_ci95_low": 0.1059,
+      "p_buildable_ci95_high": 0.1469,
+      "p_no_spof_hit_analytic": 0.1424,
+      "share_of_failures_with_a_spof_cut": 0.9977,
+      "baseline_lead_time_days": 296.36,
+      "added_days_mean_if_buildable": 1.59,
+      "added_days_ci95_halfwidth": 1.12,
+      "added_days_median_if_buildable": 0.0,
+      "added_days_p95_if_buildable": 20.68,
+      "added_days_max_if_buildable": 29.54,
+      "p_slower_if_buildable": 0.192
+    },
+    {
+      "model": "edge",
+      "failure_rate": 0.05,
+      "trials": 1000,
+      "mean_process_edges_cut": 28.01,
+      "mean_hubs_killed": 0.0,
+      "buildable_trials": 22,
+      "p_buildable": 0.022,
+      "p_buildable_ci95_low": 0.0146,
+      "p_buildable_ci95_high": 0.0331,
+      "p_no_spof_hit_analytic": 0.0375,
+      "share_of_failures_with_a_spof_cut": 0.999,
+      "baseline_lead_time_days": 296.36,
+      "added_days_mean_if_buildable": 3.44,
+      "added_days_ci95_halfwidth": 3.68,
+      "added_days_median_if_buildable": 0.0,
+      "added_days_p95_if_buildable": 25.09,
+      "added_days_max_if_buildable": 25.09,
+      "p_slower_if_buildable": 0.3182
+    },
+    {
+      "model": "edge",
+      "failure_rate": 0.1,
+      "trials": 1000,
+      "mean_process_edges_cut": 56.39,
+      "mean_hubs_killed": 0.0,
+      "buildable_trials": 0,
+      "p_buildable": 0.0,
+      "p_buildable_ci95_low": 0.0,
+      "p_buildable_ci95_high": 0.0038,
+      "p_no_spof_hit_analytic": 0.0012,
+      "share_of_failures_with_a_spof_cut": 1.0,
+      "baseline_lead_time_days": 296.36,
+      "added_days_mean_if_buildable": null,
+      "added_days_ci95_halfwidth": null,
+      "added_days_median_if_buildable": null,
+      "added_days_p95_if_buildable": null,
+      "added_days_max_if_buildable": null,
+      "p_slower_if_buildable": null
+    },
+    {
+      "model": "node",
+      "failure_rate": 0.005,
+      "trials": 1000,
+      "mean_process_edges_cut": 2.76,
+      "mean_hubs_killed": 5.24,
+      "buildable_trials": 727,
+      "p_buildable": 0.727,
+      "p_buildable_ci95_low": 0.6986,
+      "p_buildable_ci95_high": 0.7537,
+      "p_no_spof_hit_analytic": 0.7256,
+      "share_of_failures_with_a_spof_cut": 0.9927,
+      "baseline_lead_time_days": 296.36,
+      "added_days_mean_if_buildable": 0.3,
+      "added_days_ci95_halfwidth": 0.21,
+      "added_days_median_if_buildable": 0.0,
+      "added_days_p95_if_buildable": 0.03,
+      "added_days_max_if_buildable": 30.25,
+      "p_slower_if_buildable": 0.0536
+    },
+    {
+      "model": "node",
+      "failure_rate": 0.01,
+      "trials": 1000,
+      "mean_process_edges_cut": 5.57,
+      "mean_hubs_killed": 10.47,
+      "buildable_trials": 508,
+      "p_buildable": 0.508,
+      "p_buildable_ci95_low": 0.477,
+      "p_buildable_ci95_high": 0.5389,
+      "p_no_spof_hit_analytic": 0.5256,
+      "share_of_failures_with_a_spof_cut": 0.9959,
+      "baseline_lead_time_days": 296.36,
+      "added_days_mean_if_buildable": 0.35,
+      "added_days_ci95_halfwidth": 0.26,
+      "added_days_median_if_buildable": 0.0,
+      "added_days_p95_if_buildable": 0.09,
+      "added_days_max_if_buildable": 29.68,
+      "p_slower_if_buildable": 0.1024
+    },
+    {
+      "model": "node",
+      "failure_rate": 0.02,
+      "trials": 1000,
+      "mean_process_edges_cut": 11.3,
+      "mean_hubs_killed": 20.84,
+      "buildable_trials": 294,
+      "p_buildable": 0.294,
+      "p_buildable_ci95_low": 0.2666,
+      "p_buildable_ci95_high": 0.323,
+      "p_no_spof_hit_analytic": 0.2745,
+      "share_of_failures_with_a_spof_cut": 1.0,
+      "baseline_lead_time_days": 296.36,
+      "added_days_mean_if_buildable": 1.2,
+      "added_days_ci95_halfwidth": 0.64,
+      "added_days_median_if_buildable": 0.0,
+      "added_days_p95_if_buildable": 2.55,
+      "added_days_max_if_buildable": 32.09,
+      "p_slower_if_buildable": 0.2211
+    },
+    {
+      "model": "node",
+      "failure_rate": 0.03,
+      "trials": 1000,
+      "mean_process_edges_cut": 16.94,
+      "mean_hubs_killed": 31.64,
+      "buildable_trials": 122,
+      "p_buildable": 0.122,
+      "p_buildable_ci95_low": 0.1031,
+      "p_buildable_ci95_high": 0.1437,
+      "p_no_spof_hit_analytic": 0.1424,
+      "share_of_failures_with_a_spof_cut": 0.9943,
+      "baseline_lead_time_days": 296.36,
+      "added_days_mean_if_buildable": 1.72,
+      "added_days_ci95_halfwidth": 1.15,
+      "added_days_median_if_buildable": 0.0,
+      "added_days_p95_if_buildable": 23.99,
+      "added_days_max_if_buildable": 29.54,
+      "p_slower_if_buildable": 0.3361
+    },
+    {
+      "model": "node",
+      "failure_rate": 0.05,
+      "trials": 1000,
+      "mean_process_edges_cut": 28.01,
+      "mean_hubs_killed": 53.08,
+      "buildable_trials": 20,
+      "p_buildable": 0.02,
+      "p_buildable_ci95_low": 0.013,
+      "p_buildable_ci95_high": 0.0307,
+      "p_no_spof_hit_analytic": 0.0375,
+      "share_of_failures_with_a_spof_cut": 0.9969,
+      "baseline_lead_time_days": 296.36,
+      "added_days_mean_if_buildable": 3.81,
+      "added_days_ci95_halfwidth": 4.02,
+      "added_days_median_if_buildable": 0.07,
+      "added_days_p95_if_buildable": 25.1,
+      "added_days_max_if_buildable": 25.12,
+      "p_slower_if_buildable": 0.65
+    }
+  ],
+  "paired_differences": {
+    "0.005": {
+      "trials": 1000,
+      "edge_ok_node_fail": 2,
+      "edge_fail_node_ok": 0,
+      "both_ok_node_slower": 18
+    },
+    "0.01": {
+      "trials": 1000,
+      "edge_ok_node_fail": 2,
+      "edge_fail_node_ok": 0,
+      "both_ok_node_slower": 32
+    },
+    "0.02": {
+      "trials": 1000,
+      "edge_ok_node_fail": 0,
+      "edge_fail_node_ok": 0,
+      "both_ok_node_slower": 40
+    },
+    "0.03": {
+      "trials": 1000,
+      "edge_ok_node_fail": 3,
+      "edge_fail_node_ok": 0,
+      "both_ok_node_slower": 23
+    },
+    "0.05": {
+      "trials": 1000,
+      "edge_ok_node_fail": 2,
+      "edge_fail_node_ok": 0,
+      "both_ok_node_slower": 8
+    }
+  }
+}
