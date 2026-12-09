@@ -1,0 +1,9 @@
+tier,sites,likely_days,added_days_if_+50%,saved_days_if_-25%
+frontend_semiconductor_wafer_fab,65,45.0,56.0,28.0
+specialty_chemicals_and_materials,117,12.0,24.0,12.0
+backend_packaging_and_substrates,35,21.0,21.0,10.5
+general_industrial_manufacturing,136,10.0,15.0,7.5
+pcb_and_electronics_assembly,38,10.0,5.0,2.5
+raw_material_extraction_and_prep,97,7.0,3.5,1.75
+metals_refining_and_alloy_processing,59,14.0,0.0,0.0
+thermal_electromechanical_components,18,8.0,0.0,0.0

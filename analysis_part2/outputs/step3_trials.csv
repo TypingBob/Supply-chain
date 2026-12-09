@@ -1,0 +1,801 @@
+mode,rate,trial,edges_hit,buildable,lead_time_days,added_days,supply_links_broken,supply_link_mean_added_days,supply_link_max_added_days,sites_isolated,components_unproducible,first_components_lost
+destroy,0.05,0,27825,True,296.38200005100003,0.023000000000024556,111,0.007196432655842677,8.564000001999998,0,0,
+destroy,0.05,1,28203,True,298.89700005300006,2.5380000020000466,0,0.011472792152096376,8.564000001999998,0,0,
+destroy,0.05,2,28004,True,296.359000051,0.0,0,0.012200713649866224,14.365000002000002,0,0,
+destroy,0.05,3,27698,True,296.359000051,0.0,0,0.01596833184790365,12.497000002,0,0,
+destroy,0.05,4,27837,True,296.38100005100006,0.022000000000048203,0,0.016884701160570916,8.645000002,0,0,
+destroy,0.05,5,27984,True,296.36700005100005,0.008000000000038199,0,0.007790365745762736,12.022000002000002,0,0,
+destroy,0.05,6,27903,True,298.907000053,2.5480000019999807,0,0.004688224799732331,2.5230000020000003,0,0,
+destroy,0.05,7,27812,True,296.359000051,0.0,0,0.03566703836173054,15.989000001999983,0,0,
+destroy,0.05,8,27885,True,296.42400005100006,0.06500000000005457,0,0.01358206958206959,12.212000002,0,0,
+destroy,0.05,9,28083,True,296.359000051,0.0,0,0.016309099020517394,12.423000002000002,0,0,
+destroy,0.05,10,27938,True,296.38100005100006,0.022000000000048203,0,0.06631913470160569,35.604,0,0,
+destroy,0.05,11,27915,True,296.36200005100005,0.0030000000000427463,0,0.009964763605263154,12.423000002000002,0,0,
+destroy,0.05,12,27772,True,296.398000051,0.03899999999998727,0,0.006947368422390725,2.5030000019999994,0,0,
+destroy,0.05,13,27995,True,296.38200005100003,0.023000000000024556,0,0.008142283676181975,12.289000002000002,0,0,
+destroy,0.05,14,28023,True,296.377000051,0.01799999999997226,0,0.014578055308206946,8.536000002000002,0,0,
+destroy,0.05,15,28064,True,296.359000051,0.0,0,0.017227475469669934,12.423000002000002,0,0,
+destroy,0.05,16,27810,True,296.359000051,0.0,6,0.005938142028137554,2.464000002,0,0,
+destroy,0.05,17,28236,True,296.359000051,0.0,0,0.007904995540142746,2.4240000020000005,0,0,
+destroy,0.05,18,27950,True,296.37500005100003,0.016000000000019554,61,0.016593714675107406,14.365000002000002,0,0,
+destroy,0.05,19,28049,True,296.38700005100003,0.02800000000002001,0,0.023607270296610184,33.884,0,0,
+destroy,0.05,20,27996,True,296.375000051,0.01599999999996271,0,0.009637377342105251,12.423000002000002,0,0,
+destroy,0.05,21,28085,True,296.420000051,0.06099999999997863,0,0.007308206958965205,2.575000002,0,0,
+destroy,0.05,22,27751,False,,,7,0.011702479339736437,14.066000002000001,0,7,Disposable Electroless Nickel & Immersion Gold (ENIG) Bath Chemicals; Electrodeposited copper foil & ENIG chemistry; Packaged and tested GPU device; RGB lighting control circuit
+destroy,0.05,23,27941,True,296.359000051,0.0,0,0.1443893844790366,41.74999999999999,0,0,
+destroy,0.05,24,28064,True,296.38200005100003,0.023000000000024556,0,0.015647636041034804,12.423000002000002,0,0,
+destroy,0.05,25,27965,False,,,4,0.010160267858035718,2.533000001999998,0,10,Disposable Cupric / Ferric Chloride Etchant Solution; Hall-Effect BLDC Fan Driver IC & Mini FR-4 Sub-Board; Microcontroller; Packaged and tested GPU device; RGB LED; VRM Power Stage
+destroy,0.05,26,28080,True,296.36300005100003,0.004000000000019099,0,0.015236842106601254,8.915000002,0,0,
+destroy,0.05,27,28400,True,296.417000051,0.057999999999992724,0,0.020071141839875104,12.423000002000002,0,0,
+destroy,0.05,28,27802,True,296.37500005100003,0.016000000000019554,0,0.014106155219892953,12.212000002,0,0,
+destroy,0.05,29,28018,True,296.441000051,0.08199999999999363,13,0.013273316932677257,12.293000002,0,0,
+destroy,0.05,30,27919,True,296.38200005100003,0.023000000000024556,15,0.009849854554038955,2.5150000020000003,0,0,
+destroy,0.05,31,28090,True,296.384000051,0.024999999999977263,19,0.014988353864277732,14.365000002000002,0,0,
+destroy,0.05,32,28092,True,296.359000051,0.0,0,0.006736842106155224,8.645000002,0,0,
+destroy,0.05,33,28195,True,296.393000051,0.033999999999991815,4,0.010267857143303525,12.212000002,0,0,
+destroy,0.05,34,28203,True,296.391000051,0.031999999999982265,0,0.00895071364897414,8.667000001999995,0,0,
+destroy,0.05,35,27827,True,296.38100005100006,0.022000000000048203,10,0.014676128745194472,14.365000002000002,0,3,Lead frames; Soda-lime glass; Sodium silicate (water glass)
+destroy,0.05,36,28080,True,296.37700005100004,0.018000000000029104,0,0.012761596789919678,14.066000002000001,0,0,
+destroy,0.05,37,27822,True,296.44400005100005,0.08500000000003638,0,0.007353479036574441,1.1360000000000028,0,0,
+destroy,0.05,38,27836,True,296.37700005100004,0.018000000000029104,5,0.21247153382585396,37.323,0,0,
+destroy,0.05,39,28110,True,296.36200005100005,0.0030000000000427463,0,0.015337421945584271,8.530000001999998,0,0,
+destroy,0.05,40,28049,True,296.359000051,0.0,0,0.004252899198037465,2.4790000020000007,0,0,
+destroy,0.05,41,27835,True,296.36200005100005,0.0030000000000427463,26,0.009279497532974423,8.558000002,0,0,
+destroy,0.05,42,28075,True,296.40300005100005,0.04400000000003956,0,0.015764942017395193,12.212000002,0,0,
+destroy,0.05,43,27656,True,296.426000051,0.06700000000000728,1,0.005289092126254727,2.500000002,0,1,Sodium silicate (water glass)
+destroy,0.05,44,28040,True,298.908000053,2.549000002000014,4,0.02380825892991067,5.133000000000003,0,0,
+destroy,0.05,45,27876,True,296.38100005100006,0.022000000000048203,0,0.023340990190454936,12.022000002000002,0,0,
+destroy,0.05,46,28182,True,296.401000051,0.04199999999997317,0,0.01198059768242638,12.423000002000002,0,0,
+destroy,0.05,47,27480,True,296.36500005100004,0.006000000000028649,0,0.011321587868421036,5.420999999999999,0,0,
+destroy,0.05,48,27828,True,296.359000051,0.0,0,0.019162132026761827,12.212000002,0,0,
+destroy,0.05,49,27783,True,296.388000051,0.028999999999996362,0,0.0064326494206065924,12.289000002000002,0,0,
+destroy,0.05,50,27769,True,296.359000051,0.0,2,0.0734120928165997,39.15699999999999,0,1,Silicon-carbide abrasive lapping slurry
+destroy,0.05,51,28104,True,296.38200005100003,0.023000000000024556,0,0.013463871544157015,8.536000002000002,0,0,
+destroy,0.05,52,27836,True,296.37500005100003,0.016000000000019554,0,0.015881132918822465,14.066000002000001,0,0,
+destroy,0.05,53,27897,True,298.915000053,2.556000002000019,0,0.009460749332738643,14.066000002000001,0,0,
+destroy,0.05,54,27979,True,296.36300005100003,0.004000000000019099,0,0.011113960750223006,12.423000002000002,0,0,
+destroy,0.05,55,28118,True,296.359000051,0.0,4,0.006037053571428589,3.011000000000003,0,0,
+destroy,0.05,56,27586,True,296.37900005100005,0.020000000000038654,0,0.007665700267618186,1.0129999999999981,0,0,
+destroy,0.05,57,28280,True,298.90000005300004,2.5410000020000325,4,0.009821651787499995,8.502000002000003,0,0,
+destroy,0.05,58,27754,True,296.37700005100004,0.018000000000029104,0,0.016572256914362135,8.645000002,0,0,
+destroy,0.05,59,27968,True,296.368000051,0.009000000000014552,0,0.011243755575825165,5.420999999999999,0,0,
+destroy,0.05,60,27935,True,296.369000051,0.009999999999990905,6,0.014189370255471205,12.289000002000002,0,0,
+destroy,0.05,61,27902,False,,,3,0.006744923009149728,4.795000000000002,0,5,High-Purity Barium Titanate (BaTiO3) Dielectric Powder; Populated graphics-card PCB assembly; RGB lighting control circuit
+destroy,0.05,62,28148,True,296.400000051,0.04099999999999682,13,0.01686311787430106,14.066000002000001,0,0,
+destroy,0.05,63,28035,True,296.359000051,0.0,0,0.007269179304192725,0.5210000000000008,0,0,
+destroy,0.05,64,27924,True,296.379000051,0.01999999999998181,15,0.015623629448198739,14.365000002000002,0,0,
+destroy,0.05,65,27860,True,298.87400005300003,2.515000002000022,6,0.0203320678901295,9.596000002000004,0,0,
+destroy,0.05,66,27805,True,296.429000051,0.06999999999999318,0,0.00918398751159677,14.365000002000002,0,0,
+destroy,0.05,67,28100,True,296.36200005100005,0.0030000000000427463,0,0.009472346119982161,8.564000001999998,0,0,
+destroy,0.05,68,28041,True,296.369000051,0.009999999999990905,9,0.1046254748639106,38.734,0,0,
+destroy,0.05,69,27749,True,296.359000051,0.0,0,0.0067060660129348365,8.564000001999998,0,0,
+destroy,0.05,70,27815,True,296.368000051,0.009000000000014552,17,0.014498544886948782,14.066000002000001,0,0,
+destroy,0.05,71,28122,True,296.379000051,0.01999999999998181,4,0.01603437500133924,12.212000002,0,0,
+destroy,0.05,72,27900,True,296.359000051,0.0,0,0.008198929527653881,12.423000002000002,0,0,
+destroy,0.05,73,27856,False,,,12,0.0066424418609123395,8.645000002,0,3,Discrete graphics card; Precision-Ground Stainless Steel Rotor Shaft
+destroy,0.05,74,27866,True,296.38900005100004,0.03000000000002956,0,0.006670383586529863,2.5220000020000004,0,0,
+destroy,0.05,75,27575,True,296.378000051,0.019000000000005457,0,0.012364406780553085,12.212000002,0,0,
+destroy,0.05,76,27648,True,296.375000051,0.01599999999996271,0,0.01737109723595006,14.365000002000002,0,0,
+destroy,0.05,77,27949,True,296.37500005100003,0.016000000000019554,24,0.009254708521076226,12.212000002,0,0,
+destroy,0.05,78,27836,True,296.36300005100003,0.004000000000019099,0,0.013742863514719005,1.264000000000003,0,0,
+destroy,0.05,79,27952,True,296.416000051,0.05700000000001637,0,0.00965432649509361,8.536000002000012,0,0,
+destroy,0.05,80,27774,True,296.359000051,0.0,0,0.007618644068242681,8.560000002000002,0,0,
+destroy,0.05,81,27789,True,296.375000051,0.01599999999996271,0,0.008364406780553106,8.500000001999993,0,0,
+destroy,0.05,82,27783,True,298.908000053,2.549000002000014,0,0.010998884925958952,8.536000002000002,0,0,
+destroy,0.05,83,27988,True,296.359000051,0.0,0,0.013926404997769815,14.066000002000001,0,0,
+destroy,0.05,84,28156,True,296.36200005100005,0.0030000000000427463,0,0.012506467441570069,12.293000002,0,0,
+destroy,0.05,85,28118,True,296.359000051,0.0,0,0.010044380017841255,5.420999999999999,0,0,
+destroy,0.05,86,28187,True,296.375000051,0.01599999999996271,0,0.012692016057983917,2.522000002,0,0,
+destroy,0.05,87,28360,True,296.359000051,0.0,0,0.019669937557091878,14.066000002000001,0,0,
+destroy,0.05,88,27956,True,296.41100005100003,0.05200000000002092,0,0.015811106156110644,14.066000002000001,0,0,
+destroy,0.05,89,27888,True,298.904000053,2.5450000019999948,6,0.01002411791067439,5.005000000000003,0,0,
+destroy,0.05,90,27940,True,296.359000051,0.0,0,0.015304861731043734,8.576000002000008,0,0,
+destroy,0.05,91,27975,False,,,1,0.009955387018068203,3.022999999999996,0,1,Discrete graphics card
+destroy,0.05,92,28114,True,296.395000051,0.036000000000001364,0,0.012621766282337205,14.066000002000001,0,0,
+destroy,0.05,93,27877,True,296.379000051,0.01999999999998181,0,0.015433095451382668,12.423000002000002,0,0,
+destroy,0.05,94,27892,True,296.379000051,0.01999999999998181,0,0.0074052185553077085,4.795999999999999,0,0,
+destroy,0.05,95,28084,True,296.379000051,0.01999999999998181,0,0.012244424622212337,12.423000002000002,0,0,
+destroy,0.05,96,28077,True,296.378000051,0.019000000000005457,0,0.016094781445584315,12.423000002000002,0,0,
+destroy,0.05,97,27834,True,296.36200005100005,0.0030000000000427463,9,0.006549273743463689,8.536000002000002,0,3,Copper; Tantalum
+destroy,0.05,98,27937,False,,,1,0.012185366942226227,12.212000002,0,2,Populated graphics-card PCB assembly
+destroy,0.05,99,27908,True,296.36500005100004,0.006000000000028649,0,0.013196922392506678,8.659000001999999,0,0,
+destroy,0.1,0,56222,True,296.39500005100007,0.03600000000005821,0,0.02979772524933094,38.919000000000004,0,0,
+destroy,0.1,1,56134,False,,,7,0.015398257764127763,8.507000002000002,1,8,Ceramic setter or support for firing; Cerium-Doped Yttrium Aluminum Garnet (YAG:Ce) Phosphor; Populated graphics-card PCB assembly; RGB lighting control circuit
+destroy,0.1,2,56107,True,296.395000051,0.036000000000001364,24,0.022172197311659207,12.453000002000001,0,0,
+destroy,0.1,3,55930,True,296.36300005100003,0.004000000000019099,28,0.020822935370287246,12.293000002,0,0,
+destroy,0.1,4,55952,True,298.933000053,2.574000001999991,3,0.016831957154206625,8.500000001999993,0,2,Cerium-Doped Yttrium Aluminum Garnet (YAG:Ce) Phosphor
+destroy,0.1,5,56045,True,296.416000051,0.05700000000001637,5,0.034077695916499284,29.681999999999995,0,0,
+destroy,0.1,6,55945,False,,,25,0.030982507293115066,8.595000002000003,0,14,Austenitic / Martensitic Stainless Steel (Cr-Ni-Fe); DisplayPort; Graphics-card I/O mounting bracket; HDMI Port; Hall-Effect BLDC Fan Driver IC & Mini FR-4 Sub-Board; Laminated electrical-steel stator core; RGB LED; VRM Power Stage
+destroy,0.1,7,56033,True,296.359000051,0.0,5,0.030748827866041547,12.423000002000002,0,0,
+destroy,0.1,8,56071,False,,,16,0.026338854076544314,14.365000002000002,0,9,Metallic sodium; Polyimide-enamelled copper winding wire; Populated graphics-card PCB assembly; Soda-lime glass; Sodium silicate (water glass)
+destroy,0.1,9,56206,False,,,2,0.062103748330655975,38.147,0,4,Liquid Photoimageable Epoxy Soldermask Ink; Populated graphics-card PCB assembly; RGB lighting control circuit
+destroy,0.1,10,55757,False,,,31,0.03617314170581631,11.522000001999999,0,10,High-Purity Barium Titanate (BaTiO3) Dielectric Powder; Populated graphics-card PCB assembly; RGB lighting control circuit; Stamped C5191 Phosphor-Bronze Spring Contacts
+destroy,0.1,11,55648,True,296.398000051,0.03899999999998727,0,0.035989518291703826,12.423000002000002,0,0,
+destroy,0.1,12,56540,True,296.40000005100006,0.04100000000005366,0,0.029995539699821605,12.032000002,0,0,
+destroy,0.1,13,56134,True,298.89200005300006,2.533000002000051,3,0.029884623971434956,14.386000002,0,0,
+destroy,0.1,14,56118,False,,,39,0.03280719910371204,12.497000002,0,19,Alumina; High-Purity Spherical Fused Silica (SiO2) Filler; Micronized Alumina (Al2O3) & Boron Nitride (h-BN) Thermal Filler; Packaged and tested GPU device
+destroy,0.1,15,56319,False,,,7,0.03896984588340407,14.066000002000001,0,1,Discrete graphics card
+destroy,0.1,16,56042,True,296.40300005100005,0.04400000000003956,2,0.03754618474252565,14.091000002,0,0,
+destroy,0.1,17,56104,True,296.380000051,0.021000000000015007,4,0.03078147321830357,8.769000001999999,0,0,
+destroy,0.1,18,55895,True,296.391000051,0.031999999999982265,0,0.12839763604148077,35.114999999999995,0,0,
+destroy,0.1,19,55899,False,,,20,0.04672759857302865,12.423000002000002,0,2,Discrete graphics card; RGB lighting control circuit
+destroy,0.1,20,56044,False,,,5,0.03777137754275505,14.066000002000001,0,6,Liquid Photoimageable Epoxy Soldermask Ink; Populated graphics-card PCB assembly; RGB lighting control circuit; Soda-lime glass; Sodium silicate (water glass)
+destroy,0.1,21,56092,False,,,15,0.028085701501902007,14.091000002,0,9,Alloy 42 strip (Fe-Ni42); Disposable Electroless Nickel & Immersion Gold (ENIG) Bath Chemicals; Electrodeposited copper foil & ENIG chemistry; Packaged and tested GPU device; RGB lighting control circuit
+destroy,0.1,22,55718,True,296.36500005100004,0.006000000000028649,2,0.0473813029919679,18.642,0,0,
+destroy,0.1,23,55993,True,296.513000051,0.15399999999999636,10,0.03723133661600355,14.066000002000001,0,0,
+destroy,0.1,24,56262,True,296.40600005100004,0.047000000000025466,0,0.01918800178590547,12.423000002000002,0,0,
+destroy,0.1,25,55661,False,,,5,0.03007189104889485,8.564000001999998,0,1,Discrete graphics card
+destroy,0.1,26,56244,False,,,25,0.024910293790535994,8.720000002000006,0,4,Graphics-card backplate; Nickel-Zinc (Ni-Zn) Ferrite Magnetic Ceramic Powder; Populated graphics-card PCB assembly
+destroy,0.1,27,56038,False,,,6,0.026619472982134882,8.972000001999987,0,7,Populated graphics-card PCB assembly; RGB lighting control circuit; Yttria-Stabilized Zirconia (ZrO2) Refractory Ceramic
+destroy,0.1,28,55768,True,296.37500005100003,0.016000000000019554,7,0.019362072817958483,12.212000002,0,0,
+destroy,0.1,29,56297,False,,,23,0.026203541808114763,11.522000001999999,0,8,Nickel-Zinc (Ni-Zn) Ferrite Magnetic Ceramic Powder; Populated graphics-card PCB assembly; Stamped C5191 Phosphor-Bronze Spring Contacts
+destroy,0.1,30,55750,True,296.517000051,0.15800000000001546,0,0.03824241748884927,14.091000002,0,0,
+destroy,0.1,31,56353,False,,,3,0.12459830395759873,36.998999999999995,0,8,Microcontroller; Populated graphics-card PCB assembly; RGB LED; Refined Electro-Silver & Silver Nitrate (99.99% Ag); VRM Power Stage
+destroy,0.1,32,55890,True,296.553000051,0.19400000000001683,24,0.02767421524977581,9.306000001999998,0,0,
+destroy,0.1,33,56145,True,298.920000053,2.5610000020000143,0,0.04811418376717214,37.84100000000001,0,0,
+destroy,0.1,34,56305,True,296.36300005100003,0.004000000000019099,2,0.03372735386434628,14.365000002000002,0,0,
+destroy,0.1,35,55980,True,296.38700005100003,0.02800000000002001,9,0.03593027933273745,14.365000002000002,1,0,
+destroy,0.1,36,55881,True,296.40000005100006,0.04100000000005366,3,0.03377616603749168,12.289000002000002,0,0,
+destroy,0.1,37,56336,True,296.482000051,0.12299999999999045,53,0.06520266306477092,14.066000002000001,0,0,
+destroy,0.1,38,55915,True,296.369000051,0.009999999999990905,0,0.028331846570026745,14.066000002000001,0,0,
+destroy,0.1,39,56247,False,,,14,0.17623668904205814,40.66999999999999,0,3,Nickel-Zinc (Ni-Zn) Ferrite Magnetic Ceramic Powder; Populated graphics-card PCB assembly
+destroy,0.1,40,56040,False,,,26,0.031028263800807535,12.293000002,0,4,Discrete graphics card; HDMI Port; Precision-Ground Stainless Steel Rotor Shaft
+destroy,0.1,41,55984,True,296.437000051,0.07799999999997453,9,0.023066145253631275,12.423000002000002,0,0,
+destroy,0.1,42,55984,True,299.067000053,2.7080000020000057,48,0.02801194770333636,35.845,0,0,
+destroy,0.1,43,55790,False,,,7,0.024621621623408543,12.293000002,0,4,Polyimide-enamelled copper winding wire; Populated graphics-card PCB assembly
+destroy,0.1,44,56233,False,,,2,0.041954484610441795,14.206000002000001,0,4,Liquid Photoimageable Epoxy Soldermask Ink; Populated graphics-card PCB assembly; RGB lighting control circuit
+destroy,0.1,45,55824,True,296.36500005100004,0.006000000000028649,24,0.030741255608968628,12.423000002000002,0,0,
+destroy,0.1,46,56098,True,296.393000051,0.033999999999991815,9,0.023028379890055885,8.572000002,0,0,
+destroy,0.1,47,56159,True,296.41500005100005,0.05600000000004002,6,0.022297007594908446,12.212000002,0,0,
+destroy,0.1,48,55892,True,299.84100005100004,3.4820000000000277,7,0.20972905964261784,41.006,0,0,
+destroy,0.1,49,56144,True,296.402000051,0.043000000000006366,0,0.1640575379161463,39.358999999999995,0,0,
+destroy,0.1,50,55995,True,296.400000051,0.04099999999999682,5,0.012699263229292263,8.55000000199999,0,0,
+destroy,0.1,51,56064,True,298.924000053,2.5650000019999766,0,0.023632917041926858,12.212000002,0,0,
+destroy,0.1,52,56180,True,296.41800005100004,0.05900000000002592,26,0.014869223867653665,2.5600000019999998,0,0,
+destroy,0.1,53,55829,True,298.87400005300003,2.515000002000022,20,0.024670474914874597,14.365000002000002,0,5,Copper; Soda-lime glass; Sodium silicate (water glass); Tantalum
+destroy,0.1,54,56101,True,296.40600005100004,0.047000000000025466,17,0.031773897473024414,11.912000002000001,0,0,
+destroy,0.1,55,56583,False,,,7,0.11680880053696675,37.054,0,3,Discrete graphics card; RGB LED; Synthetic Single-Crystal Sapphire & GaAs Epi-Wafers
+destroy,0.1,56,55929,True,296.359000051,0.0,19,0.04525755879641657,14.386000002,0,0,
+destroy,0.1,57,55926,True,296.39900005100003,0.040000000000020464,1,0.30920120455275485,35.80599999999999,0,0,
+destroy,0.1,58,56268,False,,,47,0.08983637593148526,38.64599999999999,0,5,Aromatic Polyimide Magnet-Wire Enamel Varnish; Populated graphics-card PCB assembly
+destroy,0.1,59,56616,False,,,37,0.062136046776703396,37.664,1,19,Aromatic Polyimide Magnet-Wire Enamel Varnish; Conductive silver flakes / Au-Sn solder alloy; Copper alloy strip (Cu-Fe-Ni-Sn-Zn); Microcontroller; Miniature Chrome-Steel Dual-Ball / Fluid-Dynamic Bearing; Populated graphics-card PCB assembly; Refined Tin Ingot & Stannous Sulfate (99.95% Sn); VRM Power Stage
+destroy,0.1,60,56229,False,,,35,0.03845336031198024,14.365000002000002,0,1,Discrete graphics card
+destroy,0.1,61,56147,False,,,3,0.02832537380272263,12.293000002,0,2,Atomized Spherical Copper Powder Capillary Wick; Discrete graphics card
+destroy,0.1,62,55741,True,296.408000051,0.04899999999997817,52,0.02805482852256316,12.293000002,0,0,
+destroy,0.1,63,55893,True,296.36200005100005,0.0030000000000427463,0,0.024229482607493302,8.537000002000006,0,0,
+destroy,0.1,64,55790,True,296.470000051,0.11099999999999,24,0.16484641255964125,40.795,0,0,
+destroy,0.1,65,56185,True,296.41000005100005,0.051000000000044565,20,0.034266129034498195,12.217000001999999,0,1,Sodium silicate (water glass)
+destroy,0.1,66,55976,False,,,2,0.029598839807675147,11.434000000000001,0,6,Ceramic setter or support for firing; Populated graphics-card PCB assembly; RGB lighting control circuit
+destroy,0.1,67,55766,True,296.436000051,0.07699999999999818,0,0.017285236396520957,9.624,0,0,
+destroy,0.1,68,55843,True,296.43700005100004,0.07800000000003138,9,0.046096983244692705,35.845,0,0,
+destroy,0.1,69,55847,False,,,52,0.06172134476669678,33.979000000000006,1,72,"Cerium-Doped Yttrium Aluminum Garnet (YAG:Ce) Phosphor; Disposable Tungsten-Carbide Micro-Drill & Router Bits; Fabricated bare GPU die; Industrial Acids, Alkalis & Plating Salts (H2SO4, HCl, FeCl3, NaOH, Cyanides); Micronized Alumina (Al2O3) & Boron Nitride (h-BN) Thermal Filler; Precision-Ground Stainless Steel Rotor Shaft; Rolled Aluminum Alloy 1100 / 3003 Thin Fin Foil; Rolled structural aluminium alloy plate; Sulfuric acid"
+destroy,0.1,70,55960,False,,,12,0.03165071556797852,12.212000002,0,21,BOF Carbon & Alloy Steel Billet; Hall-Effect BLDC Fan Driver IC & Mini FR-4 Sub-Board; Microcontroller; RGB LED; Rolled Aluminum Alloy 1100 / 3003 Thin Fin Foil; VRM Power Stage
+destroy,0.1,71,55969,True,296.537000051,0.17799999999999727,1,0.02435199643408428,14.066000002000001,0,0,
+destroy,0.1,72,55354,True,296.359000051,0.0,0,0.0491596788635147,12.217000001999999,0,0,
+destroy,0.1,73,56026,True,296.42500005100004,0.06600000000003092,0,0.20676806423371988,41.74999999999999,0,0,
+destroy,0.1,74,56082,True,296.43200005100005,0.07300000000003593,13,0.05055312011048986,33.661,0,0,
+destroy,0.1,75,55649,True,296.36200005100005,0.0030000000000427463,0,0.047689339879125776,14.662,0,0,
+destroy,0.1,76,55868,True,296.40800005100004,0.049000000000035016,0,0.023614852810437115,8.500000001999993,0,0,
+destroy,0.1,77,56063,True,296.51900005100003,0.160000000000025,4,0.030851116075000018,12.423000002000002,0,0,
+destroy,0.1,78,56448,True,296.40500005100006,0.04600000000004911,0,0.03137689563024084,8.536000002000002,0,0,
+destroy,0.1,79,55986,True,296.40900005099996,0.049999999999954525,1,0.021567477136738806,14.505000002000003,0,0,
+destroy,0.1,80,56398,False,,,19,0.06444344905307949,37.664,0,20,BOF Carbon & Alloy Steel Billet; Hall-Effect BLDC Fan Driver IC & Mini FR-4 Sub-Board; Microcontroller; RGB LED; VRM Power Stage
+destroy,0.1,81,55646,False,,,40,0.03045364536813685,12.293000002,0,5,High-Purity Barium Titanate (BaTiO3) Dielectric Powder; Populated graphics-card PCB assembly; RGB lighting control circuit
+destroy,0.1,82,56028,True,298.900000053,2.5410000019999757,0,0.040659232833630696,12.423000002000002,0,0,
+destroy,0.1,83,55985,False,,,2,0.026501115576528317,9.739000002000001,0,6,Ceramic setter or support for firing; Populated graphics-card PCB assembly; RGB lighting control circuit
+destroy,0.1,84,55577,True,296.39900005100003,0.040000000000020464,2,0.9523746095515394,40.873,0,0,
+destroy,0.1,85,55730,False,,,19,0.042647480407614784,12.289000002000002,0,2,Discrete graphics card; RGB lighting control circuit
+destroy,0.1,86,56471,False,,,12,0.029857110918157456,12.217000001999999,0,3,Discrete graphics card; RGB LED; Synthetic Single-Crystal Sapphire & GaAs Epi-Wafers
+destroy,0.1,87,56329,True,296.404000051,0.045000000000015916,0,0.10046387154460301,31.06299999999999,0,0,
+destroy,0.1,88,56361,True,296.383000051,0.02400000000000091,4,0.04059620536026783,23.788000000000004,0,0,
+destroy,0.1,89,55574,False,,,3,0.168831957157331,41.0,0,4,Anodizing electrolyte and colourant branches
+destroy,0.1,90,55924,False,,,27,0.02625420686829705,14.365000002000002,0,3,Acrylic-Polyurethane Matte Protective Shroud Coating
+destroy,0.1,91,56498,True,296.407000051,0.04800000000000182,0,0.16945606601739513,38.594999999999985,0,0,
+destroy,0.1,92,55682,True,296.38100005100006,0.022000000000048203,8,0.22040214477345843,38.787000000000006,0,2,Conductive silver flakes / Au-Sn solder alloy
+destroy,0.1,93,56082,True,296.38100005100006,0.022000000000048203,17,0.027207074101634206,14.365000002000002,0,1,Cerium oxide (ceria) abrasive particles
+destroy,0.1,94,55961,False,,,22,0.025931196774540543,8.659000001999999,0,5,Discrete graphics card; Fabricated 32-Bit ARM Cortex-M Microcontroller Silicon Die; Lead frames
+destroy,0.1,95,56323,False,,,22,0.23249775885880775,38.80899999999999,0,3,Nickel-Zinc (Ni-Zn) Ferrite Magnetic Ceramic Powder; Populated graphics-card PCB assembly
+destroy,0.1,96,56135,False,,,7,0.0188932320772839,14.365000002000002,0,6,Ceramic setter or support for firing; Populated graphics-card PCB assembly; RGB lighting control circuit
+destroy,0.1,97,55749,True,296.47300005100004,0.11400000000003274,51,0.04056372659914278,14.066000002000001,0,0,
+destroy,0.1,98,55647,True,296.457000051,0.09800000000001319,7,0.025365423277194554,14.066000002000001,0,1,Silicon-carbide abrasive lapping slurry
+destroy,0.1,99,55946,True,296.44700005100003,0.08800000000002228,5,0.03168876981870955,12.212000002,0,0,
+destroy,0.2,0,112228,False,,,40,0.07941269128982896,12.293000002,0,3,Discrete graphics card; Miniature Chrome-Steel Dual-Ball / Fluid-Dynamic Bearing
+destroy,0.2,1,112371,False,,,84,1.092306590933182,40.39399999999999,0,18,Austenitic / Martensitic Stainless Steel (Cr-Ni-Fe); Graphics-card I/O mounting bracket; Hall-Effect BLDC Fan Driver IC & Mini FR-4 Sub-Board; Laminated electrical-steel stator core; Miniature Chrome-Steel Dual-Ball / Fluid-Dynamic Bearing; RGB LED; Stamped C5191 Phosphor-Bronze Spring Contacts; VRM Power Stage
+destroy,0.2,2,112218,False,,,91,0.8689467334623264,47.25300000199999,0,8,High-Purity Barium Titanate (BaTiO3) Dielectric Powder; Populated graphics-card PCB assembly; Precision-Ground Stainless Steel Rotor Shaft; RGB lighting control circuit; Silicon-carbide abrasive lapping slurry
+destroy,0.2,3,112102,False,,,108,0.3647438300100549,40.669000000000004,0,26,BOF Carbon & Alloy Steel Billet; Hall-Effect BLDC Fan Driver IC & Mini FR-4 Sub-Board; Metallic sodium; Microcontroller; RGB LED; Refined Electro-Silver & Silver Nitrate (99.99% Ag); Silicon-carbide abrasive lapping slurry; VRM Power Stage
+destroy,0.2,4,112457,False,,,57,0.3765202168809578,45.375000002,0,3,Discrete graphics card; Precision-Ground Stainless Steel Rotor Shaft
+destroy,0.2,5,112201,False,,,78,0.1769965955751248,39.09899999999999,1,20,Anodizing electrolyte and colourant branches; Connector; DisplayPort; Disposable Diamond Wafer Dicing Blades & CMP Slurry; Disposable Electroless Nickel & Immersion Gold (ENIG) Bath Chemicals; Fastener Set; Graphics-card I/O mounting bracket; HDMI Port; Lead frames; Packaged and tested GPU device; Sintered BaTiO3 Ceramic & Nickel Internal Electrode MLCC Chip
+destroy,0.2,6,111987,False,,,113,0.3816247998480896,48.85200000199999,0,13,Disposable Stamping Lubricant & Alkaline Degreaser
+destroy,0.2,7,111801,False,,,168,0.18372706211584802,43.006,0,11,Fine-pitch BGA package substrate; Packaged and tested GPU device; Precision-Ground Stainless Steel Rotor Shaft; RGB lighting control circuit; Yttria-Stabilized Zirconia (ZrO2) Refractory Ceramic
+destroy,0.2,8,111960,False,,,68,0.15991711959239127,39.318999999999996,1,25,Electrolytic Grade-A Cathode Copper (99.99% Cu); Packaged and tested GPU device; Synthetic Single-Crystal Sapphire & GaAs Epi-Wafers
+destroy,0.2,9,112244,False,,,55,0.30266290361165055,41.117999999999995,0,9,Aromatic Polyimide Magnet-Wire Enamel Varnish; HDMI Port; Hall-Effect BLDC Fan Driver IC & Mini FR-4 Sub-Board; Packaged and tested GPU device; VRM Power Stage
+destroy,0.2,10,111804,False,,,54,0.38862392779187355,38.522999999999996,0,21,BOF Carbon & Alloy Steel Billet; Hall-Effect BLDC Fan Driver IC & Mini FR-4 Sub-Board; Liquid Photoimageable Epoxy Soldermask Ink; Microcontroller; RGB LED; VRM Power Stage
+destroy,0.2,11,112329,False,,,113,0.22909380006771904,42.670000002,2,8,Austenitic / Martensitic Stainless Steel (Cr-Ni-Fe); Populated graphics-card PCB assembly; Pressed soft-magnetic metal-powder core
+destroy,0.2,12,111454,False,,,70,0.21445491619755322,42.26999999999999,0,7,Aromatic Polyimide Magnet-Wire Enamel Varnish; Copper alloy strip (Cu-Fe-Ni-Sn-Zn); Populated graphics-card PCB assembly
+destroy,0.2,13,111854,False,,,59,0.1417642938047458,23.416,0,11,Disposable Cupric / Ferric Chloride Etchant Solution; Fabricated 32-Bit ARM Cortex-M Microcontroller Silicon Die; Hall-Effect BLDC Fan Driver IC & Mini FR-4 Sub-Board; Packaged and tested GPU device; RGB LED; VRM Power Stage
+destroy,0.2,14,112246,True,296.409000051,0.05000000000001137,52,0.296976534311823,37.181,0,1,Lead frames
+destroy,0.2,15,111870,True,296.438000051,0.07900000000000773,67,0.25641204438623494,40.80299999999999,0,0,
+destroy,0.2,16,112118,False,,,70,0.3853769823556864,40.727,0,21,BOF Carbon & Alloy Steel Billet; Hall-Effect BLDC Fan Driver IC & Mini FR-4 Sub-Board; Lead frames; Microcontroller; RGB LED; VRM Power Stage
+destroy,0.2,17,111938,False,,,63,0.543637412375933,42.87399999999999,0,10,Disposable Cupric / Ferric Chloride Etchant Solution; Hall-Effect BLDC Fan Driver IC & Mini FR-4 Sub-Board; Microcontroller; Packaged and tested GPU device; RGB LED; VRM Power Stage
+destroy,0.2,18,111565,False,,,71,0.238310219830954,41.766,0,5,Fine-pitch BGA package substrate; Packaged and tested GPU device; RGB lighting control circuit
+destroy,0.2,19,111355,False,,,76,0.3871132032826678,47.685000001999995,0,8,Anodizing electrolyte and colourant branches; Cerium oxide (ceria) abrasive particles; Populated graphics-card PCB assembly; RGB lighting control circuit; Sintered BaTiO3 Ceramic & Nickel Internal Electrode MLCC Chip
+destroy,0.2,20,112001,True,296.42900005100006,0.07000000000005002,59,0.1349611299728814,20.566000004000003,0,2,Conductive silver flakes / Au-Sn solder alloy
+destroy,0.2,21,112162,False,,,63,0.7561130966057453,42.354000000000006,0,5,Fine-pitch BGA package substrate; Packaged and tested GPU device; RGB lighting control circuit
+destroy,0.2,22,112508,False,,,167,0.33235626595737777,39.69799999999999,1,4,Discrete graphics card; Potassium heptafluorotantalate (K2TaF7)
+destroy,0.2,23,111281,False,,,91,0.12534441159298884,13.991000002,1,9,Packaged and tested GPU device; Phosphoric acid; Stamped C5191 Phosphor-Bronze Spring Contacts
+destroy,0.2,24,112003,True,321.211000053,24.85200000200001,40,0.5348928893172818,43.404999999999994,0,2,Soda-lime glass; Sodium silicate (water glass)
+destroy,0.2,25,112355,False,,,94,0.16938747155079723,22.818000002,0,1,Discrete graphics card
+destroy,0.2,26,112055,False,,,49,0.566530101480496,44.101,0,5,Acrylic/urethane coating-resin family; Flame-Retardant PC/ABS Structural Shroud Resin
+destroy,0.2,27,111808,False,,,54,0.13904401807449207,37.69,0,4,Polyimide-enamelled copper winding wire; Populated graphics-card PCB assembly
+destroy,0.2,28,112465,False,,,95,0.3046372750271132,39.344,1,11,Acrylic/urethane coating-resin family; Aromatic Polyimide Magnet-Wire Enamel Varnish; Flame-Retardant PC/ABS Structural Shroud Resin; Populated graphics-card PCB assembly; RGB LED; Synthetic Single-Crystal Sapphire & GaAs Epi-Wafers
+destroy,0.2,29,111805,False,,,45,0.2510500112957873,37.91100000000001,0,4,Polyimide-enamelled copper winding wire; Populated graphics-card PCB assembly
+destroy,0.2,30,111443,False,,,34,0.3453321348507865,37.64,0,6,Connector; DisplayPort; Graphics-card backplate; HDMI Port
+destroy,0.2,31,111898,False,,,55,0.2590329645856852,40.75899999999999,0,8,Anodizing electrolyte and colourant branches; Liquid Photoimageable Epoxy Soldermask Ink; Packaged and tested GPU device; RGB lighting control circuit
+destroy,0.2,32,112563,False,,,48,0.36667425611045995,36.684,1,19,Disposable Stamping Lubricant & Alkaline Degreaser; Liquid Photoimageable Epoxy Soldermask Ink; Polyimide-enamelled copper winding wire; RGB LED; RGB lighting control circuit; Synthetic Single-Crystal Sapphire & GaAs Epi-Wafers; Trichlorosilane
+destroy,0.2,33,111877,False,,,41,0.1892345262363268,37.711,0,13,Disposable Electroless Nickel & Immersion Gold (ENIG) Bath Chemicals; Electrodeposited copper foil & ENIG chemistry; Hydrofluoric acid; Miniature Chrome-Steel Dual-Ball / Fluid-Dynamic Bearing; Packaged and tested GPU device; RGB lighting control circuit
+destroy,0.2,34,112159,False,,,84,0.9944172727509092,40.996000002,0,4,Atomized Spherical Copper Powder Capillary Wick; Nickel-Zinc (Ni-Zn) Ferrite Magnetic Ceramic Powder; Populated graphics-card PCB assembly
+destroy,0.2,35,112172,False,,,38,0.34915114712190737,41.403999999999996,0,5,Atomized Spherical Copper Powder Capillary Wick; Discrete graphics card; Metallic sodium
+destroy,0.2,36,112251,True,296.50200005100004,0.1430000000000291,149,0.40045651673956173,39.722,0,1,Trichlorosilane
+destroy,0.2,37,111944,False,,,134,0.28697448278114945,40.795,0,33,Acrylic-Polyurethane Matte Protective Shroud Coating; Alumina; Disposable Stamping Lubricant & Alkaline Degreaser; High-Purity Spherical Fused Silica (SiO2) Filler; Micronized Alumina (Al2O3) & Boron Nitride (h-BN) Thermal Filler; Packaged and tested GPU device; Potassium heptafluorotantalate (K2TaF7)
+destroy,0.2,38,111697,False,,,35,0.13898179368936842,25.784999999999997,0,6,Stamped C5191 Phosphor-Bronze Spring Contacts
+destroy,0.2,39,111924,False,,,63,0.3219192490612983,41.74999999999999,1,40,Alumina; BOF Carbon & Alloy Steel Billet; Board-side auxiliary power connector assembly; Electrolytic Nickel & Nickel Sulfate; High-Purity Spherical Fused Silica (SiO2) Filler; Micronized Alumina (Al2O3) & Boron Nitride (h-BN) Thermal Filler; Nickel-Zinc (Ni-Zn) Ferrite Magnetic Ceramic Powder; Packaged and tested GPU device; RGB LED
+destroy,0.2,40,111719,False,,,131,0.49161773492028493,45.50900000199999,1,17,Cerium-Doped Yttrium Aluminum Garnet (YAG:Ce) Phosphor; Copper-Clad FR-4 Laminate Core; FR-4 B-Stage Glass-Epoxy Prepreg Sheet; Populated graphics-card PCB assembly; Potassium heptafluorotantalate (K2TaF7); RGB lighting control circuit; Stamped C5191 Phosphor-Bronze Spring Contacts
+destroy,0.2,41,111771,False,,,75,0.1660328872937174,35.469,0,9,Cerium oxide (ceria) abrasive particles; Fabricated 32-Bit ARM Cortex-M Microcontroller Silicon Die; Liquid Photoimageable Epoxy Soldermask Ink; Miniature Chrome-Steel Dual-Ball / Fluid-Dynamic Bearing; Populated graphics-card PCB assembly
+destroy,0.2,42,112089,False,,,61,0.1387942573172055,38.267999999999994,0,7,Connector; DisplayPort; HDMI Port; Packaged and tested GPU device
+destroy,0.2,43,111816,False,,,90,0.35416977699499314,39.39999999999999,0,5,High-Purity Barium Titanate (BaTiO3) Dielectric Powder; Populated graphics-card PCB assembly; RGB lighting control circuit
+destroy,0.2,44,112360,False,,,52,0.49044968413718426,39.00099999999999,0,3,Populated graphics-card PCB assembly; Pressed soft-magnetic metal-powder core
+destroy,0.2,45,112020,True,298.99100005300005,2.6320000020000407,92,0.14891575593624776,23.994,1,1,Lead frames
+destroy,0.2,46,111921,False,,,93,0.1821159189510363,37.18199999999999,0,8,Copper alloy strip (Cu-Fe-Ni-Sn-Zn); Populated graphics-card PCB assembly; Pressed soft-magnetic metal-powder core; Rolled structural aluminium alloy plate
+destroy,0.2,47,111609,False,,,132,0.38643060664338236,48.234000001999995,0,16,Disposable Cupric / Ferric Chloride Etchant Solution; Fine-pitch BGA package substrate; HDMI Port; Hall-Effect BLDC Fan Driver IC & Mini FR-4 Sub-Board; Metallic sodium; Microcontroller; Packaged and tested GPU device; Polyimide-enamelled copper winding wire; RGB LED; VRM Power Stage
+destroy,0.2,48,112014,False,,,35,0.2577392672748932,43.006,0,5,Fine-pitch BGA package substrate; Packaged and tested GPU device; RGB lighting control circuit
+destroy,0.2,49,112089,False,,,26,0.14669403321713773,40.81,1,6,Disposable Tungsten-Carbide Micro-Drill & Router Bits; Packaged and tested GPU device; RGB lighting control circuit
+destroy,0.2,50,111974,True,299.0540000530001,2.6950000020000857,89,0.3505465301711035,42.341,1,3,Isopropyl alcohol; Lead frames; Trichlorosilane
+destroy,0.2,51,112091,False,,,45,0.3308711421757152,40.37,0,11,Disposable Diamond Wafer Dicing Blades & CMP Slurry; Fabricated 32-Bit ARM Cortex-M Microcontroller Silicon Die; Metallic sodium; Populated graphics-card PCB assembly; Silicon-carbide abrasive lapping slurry
+destroy,0.2,52,111661,False,,,26,0.12507985646029612,34.37,0,9,Ceramic setter or support for firing; Populated graphics-card PCB assembly; RGB lighting control circuit; Rolled Aluminum Alloy 1100 / 3003 Thin Fin Foil; Soda-lime glass; Sodium silicate (water glass)
+destroy,0.2,53,111626,False,,,94,0.6116138952405468,43.805000002,0,5,Hall-Effect BLDC Fan Driver IC & Mini FR-4 Sub-Board; Populated graphics-card PCB assembly; VRM Power Stage
+destroy,0.2,54,112146,False,,,23,1.0016825824052904,40.36299999999999,1,14,Hall-Effect BLDC Fan Driver IC & Mini FR-4 Sub-Board; Microcontroller; Polyimide-enamelled copper winding wire; Populated graphics-card PCB assembly; Refined Tin Ingot & Stannous Sulfate (99.95% Sn); VRM Power Stage
+destroy,0.2,55,111887,False,,,94,0.46286902052528467,40.696000000000005,0,24,Anodizing electrolyte and colourant branches; BOF Carbon & Alloy Steel Billet; Fine-pitch BGA package substrate; Hall-Effect BLDC Fan Driver IC & Mini FR-4 Sub-Board; Microcontroller; RGB LED; VRM Power Stage
+destroy,0.2,56,112290,False,,,36,0.4196537770071942,42.191000001999996,1,6,Discrete graphics card; Potassium heptafluorotantalate (K2TaF7); RGB LED; Synthetic Single-Crystal Sapphire & GaAs Epi-Wafers
+destroy,0.2,57,112163,False,,,44,0.6568304054360361,44.620000000000005,0,12,Connector; DisplayPort; Disposable Electroless Nickel & Immersion Gold (ENIG) Bath Chemicals; Electrodeposited copper foil & ENIG chemistry; HDMI Port; Lead frames; Packaged and tested GPU device; RGB lighting control circuit
+destroy,0.2,58,111955,False,,,49,0.41798015786245774,51.352000002,0,11,Copper-Clad FR-4 Laminate Core; FR-4 B-Stage Glass-Epoxy Prepreg Sheet; Metallic sodium; Populated graphics-card PCB assembly; RGB lighting control circuit; Sintered BaTiO3 Ceramic & Nickel Internal Electrode MLCC Chip
+destroy,0.2,59,112094,False,,,208,0.23194714688821325,41.251,0,1,Discrete graphics card
+destroy,0.2,60,112226,False,,,108,0.44984872031535644,43.656000002000006,2,38,Atomized Spherical Copper Powder Capillary Wick; C10200 / C11000 Oxygen-Free Copper Sheet & Seamless Tube; Coal tar pitch binder; Copper; Copper alloy strip (Cu-Fe-Ni-Sn-Zn); Copper-Clad FR-4 Laminate Core; Drawn ultra-fine Au/Cu/Pd-Cu/Al wire; Electrodeposited copper foil & ENIG chemistry; Fabricated 32-Bit ARM Cortex-M Microcontroller Silicon Die; Fine-pitch BGA package substrate; Miniature Chrome-Steel Dual-Ball / Fluid-Dynamic Bearing; Packaged and tested GPU device; Polyimide-enamelled copper winding wire; Silver-Copper-Phosphorus (BAg-8 / BCuP) Brazing Alloy; Soda-lime glass; Sodium silicate (water glass); Stamped C5191 Phosphor-Bronze Spring Contacts; Synthetic / ultra-pure fused quartz glass; Tantalum; Trichlorosilane; Ultrafine Gold / Pd-Coated Copper Bonding Wire
+destroy,0.2,61,111739,False,,,108,1.1624958866773305,43.239999999999995,1,11,Austenitic / Martensitic Stainless Steel (Cr-Ni-Fe); Cerium oxide (ceria) abrasive particles; Lead frames; Nickel-Zinc (Ni-Zn) Ferrite Magnetic Ceramic Powder; Populated graphics-card PCB assembly; Pressed soft-magnetic metal-powder core
+destroy,0.2,62,112290,False,,,55,0.27145811697855055,39.565,0,10,Graphics-card backplate; Microcontroller; Phosphine dopant gas; Populated graphics-card PCB assembly; RGB LED; Refined Electro-Silver & Silver Nitrate (99.99% Ag); VRM Power Stage
+destroy,0.2,63,112056,True,330.938000051,34.57900000000001,59,0.5146011299661017,50.86000000199999,1,0,
+destroy,0.2,64,111884,True,296.469000051,0.11000000000001364,29,0.17737845120089785,38.67999999999999,1,8,Copper; High-purity aluminium metal feedstock; Soda-lime glass; Sodium silicate (water glass); Tantalum
+destroy,0.2,65,112097,False,,,63,0.949321646706175,40.318000000000005,0,27,Electrolytic Grade-A Cathode Copper (99.99% Cu); Packaged and tested GPU device; Yttria-Stabilized Zirconia (ZrO2) Refractory Ceramic
+destroy,0.2,66,111796,False,,,21,0.12576630072103964,34.721,0,1,Discrete graphics card
+destroy,0.2,67,111831,False,,,23,0.16027079133064337,18.465,0,4,Cerium oxide (ceria) abrasive particles; Graphics-card I/O mounting bracket
+destroy,0.2,68,111348,False,,,161,0.20519962989960666,41.25899999999999,1,14,C10200 / C11000 Oxygen-Free Copper Sheet & Seamless Tube; Microcontroller; Populated graphics-card PCB assembly; Potassium heptafluorotantalate (K2TaF7); Stamped C5191 Phosphor-Bronze Spring Contacts; VRM Power Stage
+destroy,0.2,69,111996,True,308.733000053,12.374000002000002,24,0.21699192827668162,38.374,0,1,Lead frames
+destroy,0.2,70,111836,True,296.498000051,0.13900000000001,23,0.3878262721591571,41.403999999999996,1,0,
+destroy,0.2,71,112518,False,,,111,0.79423485024697,50.804000001999995,0,5,Liquid Photoimageable Epoxy Soldermask Ink; Populated graphics-card PCB assembly; RGB lighting control circuit; Sintered BaTiO3 Ceramic & Nickel Internal Electrode MLCC Chip
+destroy,0.2,72,112149,False,,,32,0.28606693624079066,40.845,0,8,Microcontroller; Populated graphics-card PCB assembly; RGB LED; Refined Electro-Silver & Silver Nitrate (99.99% Ag); VRM Power Stage
+destroy,0.2,73,112089,False,,,67,0.41930201496853065,43.24499999999999,1,9,Disposable Diamond Wafer Dicing Blades & CMP Slurry; Populated graphics-card PCB assembly; RGB LED; Rutile Titanium Dioxide (TiO2) White Pigment
+destroy,0.2,74,111873,False,,,232,0.6232916274891815,43.205,0,5,Conductive silver flakes / Au-Sn solder alloy; Discrete graphics card; Precision-Ground Stainless Steel Rotor Shaft
+destroy,0.2,75,112354,False,,,35,0.40735738372308383,46.222000002,0,6,Acrylic-Polyurethane Matte Protective Shroud Coating; RGB LED; Synthetic Single-Crystal Sapphire & GaAs Epi-Wafers; Trichlorosilane
+destroy,0.2,76,111550,False,,,64,0.6731058823796381,43.404999999999994,0,12,Copper-Clad FR-4 Laminate Core; FR-4 B-Stage Glass-Epoxy Prepreg Sheet; Populated graphics-card PCB assembly; RGB lighting control circuit; Stamped C5191 Phosphor-Bronze Spring Contacts
+destroy,0.2,77,111770,False,,,67,0.5426180665813901,42.016999999999996,0,9,Acrylic/urethane coating-resin family; Flame-Retardant PC/ABS Structural Shroud Resin; Populated graphics-card PCB assembly; Potassium heptafluorotantalate (K2TaF7)
+destroy,0.2,78,112128,False,,,116,0.11020902017078756,12.217000001999999,0,3,Populated graphics-card PCB assembly; Pressed soft-magnetic metal-powder core
+destroy,0.2,79,111697,False,,,70,0.15748867242954243,23.435,0,23,BOF Carbon & Alloy Steel Billet; Copper alloy strip (Cu-Fe-Ni-Sn-Zn); Hall-Effect BLDC Fan Driver IC & Mini FR-4 Sub-Board; Microcontroller; RGB LED; Synthetic Single-Crystal Sapphire & GaAs Epi-Wafers; VRM Power Stage
+destroy,0.2,80,111496,False,,,55,0.3635836532233009,43.006,2,18,Aromatic Polyimide Magnet-Wire Enamel Varnish; Conductive silver flakes / Au-Sn solder alloy; Copper alloy strip (Cu-Fe-Ni-Sn-Zn); Microcontroller; Populated graphics-card PCB assembly; Refined Tin Ingot & Stannous Sulfate (99.95% Sn); VRM Power Stage
+destroy,0.2,81,112145,False,,,84,0.4831645454827272,42.55000000199999,0,3,Discrete graphics card; HDMI Port; Rolled Aluminum Alloy 1100 / 3003 Thin Fin Foil
+destroy,0.2,82,112546,False,,,32,0.0828393980408805,19.245000002,0,2,Discrete graphics card; Silver-Copper-Phosphorus (BAg-8 / BCuP) Brazing Alloy
+destroy,0.2,83,111941,True,296.48100005099997,0.12199999999995725,44,0.08681599100810812,14.066000002000001,1,0,
+destroy,0.2,84,111755,False,,,44,0.17920202704504506,39.446999999999996,0,13,Alloy 42 strip (Fe-Ni42); Disposable Tungsten-Carbide Micro-Drill & Router Bits; Graphics-card backplate; High-purity tungsten powder; Packaged and tested GPU device; Precision-Ground Stainless Steel Rotor Shaft; RGB lighting control circuit; Sputtering targets
+destroy,0.2,85,111508,True,299.949000051,3.589999999999975,8,0.5836990616916891,42.892,0,0,
+destroy,0.2,86,111622,False,,,162,0.24864229526654325,38.64599999999999,1,18,Austenitic / Martensitic Stainless Steel (Cr-Ni-Fe); Coal tar pitch binder; Graphics-card backplate; Metallic sodium; Nickel-Zinc (Ni-Zn) Ferrite Magnetic Ceramic Powder; Populated graphics-card PCB assembly; Pressed soft-magnetic metal-powder core; Synthetic / ultra-pure fused quartz glass; Trichlorosilane
+destroy,0.2,87,111879,False,,,43,0.3824091421067327,46.43500000199999,0,16,Austenitic / Martensitic Stainless Steel (Cr-Ni-Fe); DisplayPort; Graphics-card I/O mounting bracket; HDMI Port; Hall-Effect BLDC Fan Driver IC & Mini FR-4 Sub-Board; Laminated electrical-steel stator core; Microcontroller; RGB LED; VRM Power Stage
+destroy,0.2,88,111691,False,,,106,0.29999908636866146,39.41700000000001,0,12,Acrylic-Polyurethane Matte Protective Shroud Coating; Disposable Cupric / Ferric Chloride Etchant Solution; Hall-Effect BLDC Fan Driver IC & Mini FR-4 Sub-Board; Microcontroller; Packaged and tested GPU device; RGB LED; VRM Power Stage
+destroy,0.2,89,111942,False,,,25,0.24263063468939228,41.782000000000004,0,5,Discrete graphics card; Fabricated 32-Bit ARM Cortex-M Microcontroller Silicon Die; Sodium silicate (water glass)
+destroy,0.2,90,112256,False,,,52,0.6996915613984656,40.800999999999995,1,4,Liquid Photoimageable Epoxy Soldermask Ink; Populated graphics-card PCB assembly; RGB lighting control circuit
+destroy,0.2,91,111970,False,,,57,0.11199593406189297,29.473999999999997,0,8,Alloy 42 strip (Fe-Ni42); Disposable Tungsten-Carbide Micro-Drill & Router Bits; Packaged and tested GPU device; RGB lighting control circuit
+destroy,0.2,92,111897,True,299.11100005300005,2.7520000020000452,40,0.2273679118127813,34.55100000000001,0,2,Cerium oxide (ceria) abrasive particles; Potassium hydroxide
+destroy,0.2,93,111927,False,,,32,0.36295979337286605,41.74999999999999,0,11,Acrylic/urethane coating-resin family; Flame-Retardant PC/ABS Structural Shroud Resin; High-purity aluminium metal feedstock; Nickel-Zinc (Ni-Zn) Ferrite Magnetic Ceramic Powder; Populated graphics-card PCB assembly
+destroy,0.2,94,111993,False,,,119,0.7613780068925544,40.907999999999994,2,9,C10200 / C11000 Oxygen-Free Copper Sheet & Seamless Tube; Cold-Headed Alloy Steel Screws & Spring-Steel Retention Bracket; Disposable Diamond Wafer Dicing Blades & CMP Slurry; Populated graphics-card PCB assembly
+destroy,0.2,95,111601,False,,,250,0.26812470478743505,40.38899999999999,0,29,BOF Carbon & Alloy Steel Billet; Connector; Copper-Clad FR-4 Laminate Core; FR-4 B-Stage Glass-Epoxy Prepreg Sheet; Fine-pitch BGA package substrate; Glass-reinforced LCP connector insulator; Microcontroller; Micronized Alumina (Al2O3) & Boron Nitride (h-BN) Thermal Filler; Packaged and tested GPU device; Pressed soft-magnetic metal-powder core; RGB LED; VRM Power Stage
+destroy,0.2,96,111449,False,,,136,0.25628449863385466,40.916999999999994,0,6,Copper alloy strip (Cu-Fe-Ni-Sn-Zn); Discrete graphics card; Fabricated 32-Bit ARM Cortex-M Microcontroller Silicon Die
+destroy,0.2,97,111481,True,296.42300005100003,0.06400000000002137,5,1.0605713329015405,41.111000002,0,0,
+destroy,0.2,98,111698,False,,,58,1.135681879818798,40.38299999999999,1,6,Populated graphics-card PCB assembly; RGB LED; RGB lighting control circuit; Rutile Titanium Dioxide (TiO2) White Pigment
+destroy,0.2,99,111786,False,,,90,1.0368072371629493,47.045000002,0,14,Anodizing electrolyte and colourant branches; Coal tar pitch binder; Copper alloy strip (Cu-Fe-Ni-Sn-Zn); Liquid Photoimageable Epoxy Soldermask Ink; Populated graphics-card PCB assembly; RGB lighting control circuit; Synthetic / ultra-pure fused quartz glass; Trichlorosilane
+destroy,0.3,0,167736,False,,,143,1.5438979498820546,47.069000001999996,1,13,Ceramic setter or support for firing; High-Purity Barium Titanate (BaTiO3) Dielectric Powder; High-purity aluminium metal feedstock; Metallic sodium; Populated graphics-card PCB assembly; RGB lighting control circuit
+destroy,0.3,1,167811,False,,,224,0.9272495306150235,39.614,0,21,Acrylic-Polyurethane Matte Protective Shroud Coating; Alloy 42 strip (Fe-Ni42); C10200 / C11000 Oxygen-Free Copper Sheet & Seamless Tube; DisplayPort; Disposable Cupric / Ferric Chloride Etchant Solution; Hall-Effect BLDC Fan Driver IC & Mini FR-4 Sub-Board; Microcontroller; Packaged and tested GPU device; RGB LED; Refined Electro-Silver & Silver Nitrate (99.99% Ag); Sodium silicate (water glass); Tantalum; VRM Power Stage
+destroy,0.3,2,167597,False,,,216,0.6605838801354263,42.266,4,26,BOF Carbon & Alloy Steel Billet; Disposable Electroless Nickel & Immersion Gold (ENIG) Bath Chemicals; Electrodeposited copper foil & ENIG chemistry; Hall-Effect BLDC Fan Driver IC & Mini FR-4 Sub-Board; Microcontroller; Nickel-Zinc (Ni-Zn) Ferrite Magnetic Ceramic Powder; Packaged and tested GPU device; RGB LED; Rolled Aluminum Alloy 1100 / 3003 Thin Fin Foil; VRM Power Stage
+destroy,0.3,3,167943,False,,,74,0.5460981860371882,46.22700000199999,3,9,Populated graphics-card PCB assembly; RGB LED; RGB lighting control circuit; Synthetic Single-Crystal Sapphire & GaAs Epi-Wafers; Yttria-Stabilized Zirconia (ZrO2) Refractory Ceramic
+destroy,0.3,4,168003,False,,,191,1.3479776381136732,46.213000001999994,1,18,Anodizing electrolyte and colourant branches; Atomized Spherical Copper Powder Capillary Wick; Cerium-Doped Yttrium Aluminum Garnet (YAG:Ce) Phosphor; Lead frames; Liquid Photoimageable Epoxy Soldermask Ink; Miniature Chrome-Steel Dual-Ball / Fluid-Dynamic Bearing; Populated graphics-card PCB assembly; RGB lighting control circuit; Stamped C5191 Phosphor-Bronze Spring Contacts
+destroy,0.3,5,168426,False,,,114,0.8243604120059498,46.26300000199999,3,22,Alloy 42 strip (Fe-Ni42); Atomized Spherical Copper Powder Capillary Wick; Conductive silver flakes / Au-Sn solder alloy; Copper alloy strip (Cu-Fe-Ni-Sn-Zn); Hall-Effect BLDC Fan Driver IC & Mini FR-4 Sub-Board; Microcontroller; Packaged and tested GPU device; Polyimide-enamelled copper winding wire; Refined Tin Ingot & Stannous Sulfate (99.95% Sn); Silver-Copper-Phosphorus (BAg-8 / BCuP) Brazing Alloy; VRM Power Stage
+destroy,0.3,6,167909,False,,,204,0.6106873832588785,43.475,3,15,Cerium-Doped Yttrium Aluminum Garnet (YAG:Ce) Phosphor; Connector; DisplayPort; HDMI Port; High-purity tungsten powder; Populated graphics-card PCB assembly; RGB LED; RGB lighting control circuit; Rolled Aluminum Alloy 1100 / 3003 Thin Fin Foil; Rutile Titanium Dioxide (TiO2) White Pigment; Sputtering targets
+destroy,0.3,7,167884,False,,,86,0.7026759891527967,51.35200000200001,3,5,Cooler shroud; Lead frames; Soda-lime glass; Sodium silicate (water glass)
+destroy,0.3,8,167735,False,,,241,0.5861263257968418,42.341,1,12,Acrylic-Polyurethane Matte Protective Shroud Coating; Aromatic Polyimide Magnet-Wire Enamel Varnish; Copper-Clad FR-4 Laminate Core; FR-4 B-Stage Glass-Epoxy Prepreg Sheet; Phosphoric acid; Populated graphics-card PCB assembly; RGB lighting control circuit
+destroy,0.3,9,167850,False,,,182,0.8401655045030217,45.98300000200001,2,17,Acrylic/urethane coating-resin family; Flame-Retardant PC/ABS Structural Shroud Resin; Lead frames; Petroleum needle coke; Silicon-carbide abrasive lapping slurry; Silver-Copper-Phosphorus (BAg-8 / BCuP) Brazing Alloy; Synthetic / ultra-pure fused quartz glass; Trichlorosilane
+destroy,0.3,10,168004,False,,,138,1.3487913024316611,44.709000002,0,31,BOF Carbon & Alloy Steel Billet; Graphics-card backplate; Hall-Effect BLDC Fan Driver IC & Mini FR-4 Sub-Board; Lead frames; Metallic sodium; Microcontroller; Potassium hydroxide; RGB LED; Soda-lime glass; VRM Power Stage; Yttria-Stabilized Zirconia (ZrO2) Refractory Ceramic
+destroy,0.3,11,168284,False,,,222,1.3287580948826843,48.66400000199999,3,11,Aromatic Polyimide Magnet-Wire Enamel Varnish; Atomized Spherical Copper Powder Capillary Wick; Fine-pitch BGA package substrate; Miniature Chrome-Steel Dual-Ball / Fluid-Dynamic Bearing; Packaged and tested GPU device; RGB lighting control circuit; Sodium silicate (water glass)
+destroy,0.3,12,168216,False,,,187,2.580407260982546,50.49700000199999,4,26,Austenitic / Martensitic Stainless Steel (Cr-Ni-Fe); DisplayPort; Drawn ultra-fine Au/Cu/Pd-Cu/Al wire; Ethylene / propylene glycol carrier; Graphics-card I/O mounting bracket; HDMI Port; Hall-Effect BLDC Fan Driver IC & Mini FR-4 Sub-Board; Laminated electrical-steel stator core; RGB LED; RGB lighting control circuit; Rolled structural aluminium alloy plate; Rutile Titanium Dioxide (TiO2) White Pigment; Sputtering targets; VRM Power Stage
+destroy,0.3,13,168011,False,,,145,1.280679649771837,47.305000002,0,21,Cerium-Doped Yttrium Aluminum Garnet (YAG:Ce) Phosphor; Connector; Copper; DisplayPort; Disposable Diamond Wafer Dicing Blades & CMP Slurry; HDMI Port; High-purity aluminium metal feedstock; Populated graphics-card PCB assembly; Potassium heptafluorotantalate (K2TaF7); Soda-lime glass; Sodium silicate (water glass)
+destroy,0.3,14,168327,False,,,198,1.0363765749636025,51.41500000199999,3,24,Blower Motor; Cerium oxide (ceria) abrasive particles; Cerium-Doped Yttrium Aluminum Garnet (YAG:Ce) Phosphor; Copper; High-Purity Barium Titanate (BaTiO3) Dielectric Powder; Microcontroller; Populated graphics-card PCB assembly; RGB LED; Stamped C5191 Phosphor-Bronze Spring Contacts; Synthetic Single-Crystal Sapphire & GaAs Epi-Wafers; Tantalum; VRM Power Stage; Yttria-Stabilized Zirconia (ZrO2) Refractory Ceramic
+destroy,0.3,15,168016,False,,,188,0.6375402701038175,43.118000001999995,1,17,Alloy 42 strip (Fe-Ni42); Ceramic setter or support for firing; Connector; DisplayPort; Graphics-card backplate; HDMI Port; Populated graphics-card PCB assembly; Potassium hydroxide; Precision-Ground Stainless Steel Rotor Shaft; RGB lighting control circuit; Sodium silicate (water glass)
+destroy,0.3,16,168660,False,,,185,1.3574870900949056,49.257000002000005,3,30,BOF Carbon & Alloy Steel Billet; Ceramic setter or support for firing; Copper alloy strip (Cu-Fe-Ni-Sn-Zn); Disposable Stamping Lubricant & Alkaline Degreaser; Hall-Effect BLDC Fan Driver IC & Mini FR-4 Sub-Board; High-Purity Barium Titanate (BaTiO3) Dielectric Powder; Microcontroller; RGB LED; VRM Power Stage
+destroy,0.3,17,168276,False,,,206,0.546983871054231,44.416000002000004,2,19,Disposable Stamping Lubricant & Alkaline Degreaser; GPU package assembly and test; Potassium heptafluorotantalate (K2TaF7); Silver-Copper-Phosphorus (BAg-8 / BCuP) Brazing Alloy
+destroy,0.3,18,168274,False,,,133,1.2502776374272582,49.090000002,4,21,Ceramic setter or support for firing; Copper-Clad FR-4 Laminate Core; FR-4 B-Stage Glass-Epoxy Prepreg Sheet; Fabricated bare GPU die; HDMI Port; High-Purity Barium Titanate (BaTiO3) Dielectric Powder; Metallic sodium; Miniature Chrome-Steel Dual-Ball / Fluid-Dynamic Bearing; Photoresists; Potassium heptafluorotantalate (K2TaF7); RGB lighting control circuit
+destroy,0.3,19,167632,False,,,189,1.4411925495580908,50.73400000199999,4,31,Alumina; Ceramic setter or support for firing; Copper-Clad FR-4 Laminate Core; Disposable Electroless Nickel & Immersion Gold (ENIG) Bath Chemicals; Disposable Tungsten-Carbide Micro-Drill & Router Bits; Electrodeposited copper foil & ENIG chemistry; FR-4 B-Stage Glass-Epoxy Prepreg Sheet; Fabricated 32-Bit ARM Cortex-M Microcontroller Silicon Die; High-Purity Barium Titanate (BaTiO3) Dielectric Powder; High-Purity Spherical Fused Silica (SiO2) Filler; Micronized Alumina (Al2O3) & Boron Nitride (h-BN) Thermal Filler; Packaged and tested GPU device; Phosphine dopant gas; Trichlorosilane
+destroy,0.3,20,167984,False,,,123,0.7593058932556753,44.637000002,1,20,Acrylic-Polyurethane Matte Protective Shroud Coating; Disposable Stamping Lubricant & Alkaline Degreaser; Microcontroller; Packaged and tested GPU device; Potassium hydroxide; VRM Power Stage
+destroy,0.3,21,168505,False,,,97,1.3954962390116252,49.063000001999995,0,33,Ceramic setter or support for firing; Disposable Stamping Lubricant & Alkaline Degreaser; Electrolytic Grade-A Cathode Copper (99.99% Cu); Packaged and tested GPU device; Rutile Titanium Dioxide (TiO2) White Pigment
+destroy,0.3,22,167340,False,,,209,0.8206210527153216,48.019000002,0,16,Copper-Clad FR-4 Laminate Core; Disposable Electroless Nickel & Immersion Gold (ENIG) Bath Chemicals; Disposable Tungsten-Carbide Micro-Drill & Router Bits; Electrodeposited copper foil & ENIG chemistry; FR-4 B-Stage Glass-Epoxy Prepreg Sheet; Packaged and tested GPU device; Potassium heptafluorotantalate (K2TaF7); RGB lighting control circuit; Sintered BaTiO3 Ceramic & Nickel Internal Electrode MLCC Chip
+destroy,0.3,23,168096,False,,,243,1.1451768451667061,46.021000002,1,8,Copper; Fine-pitch BGA package substrate; Packaged and tested GPU device; RGB lighting control circuit; Tantalum
+destroy,0.3,24,168233,False,,,152,1.7638127886592796,52.020000001999996,3,43,Anodizing electrolyte and colourant branches; Atomized Spherical Copper Powder Capillary Wick; BOF Carbon & Alloy Steel Billet; C10200 / C11000 Oxygen-Free Copper Sheet & Seamless Tube; Copper; Copper alloy strip (Cu-Fe-Ni-Sn-Zn); Copper-Clad FR-4 Laminate Core; Drawn ultra-fine Au/Cu/Pd-Cu/Al wire; Electrodeposited copper foil & ENIG chemistry; Fabricated 32-Bit ARM Cortex-M Microcontroller Silicon Die; Fine-pitch BGA package substrate; Packaged and tested GPU device; Polyimide-enamelled copper winding wire; Silver-Copper-Phosphorus (BAg-8 / BCuP) Brazing Alloy; Stamped C5191 Phosphor-Bronze Spring Contacts; Tantalum; Ultrafine Gold / Pd-Coated Copper Bonding Wire
+destroy,0.3,25,168457,False,,,114,0.9108663616343249,46.11100000200001,0,26,BOF Carbon & Alloy Steel Billet; Hall-Effect BLDC Fan Driver IC & Mini FR-4 Sub-Board; Microcontroller; Packaged and tested GPU device; RGB LED; Silver-Copper-Phosphorus (BAg-8 / BCuP) Brazing Alloy; VRM Power Stage; Yttria-Stabilized Zirconia (ZrO2) Refractory Ceramic
+destroy,0.3,26,167970,False,,,313,0.8304128507158954,48.72600000199999,2,34,Alloy 42 strip (Fe-Ni42); Atomized Spherical Copper Powder Capillary Wick; C10200 / C11000 Oxygen-Free Copper Sheet & Seamless Tube; Cold-Headed Alloy Steel Screws & Spring-Steel Retention Bracket; Copper; Copper alloy strip (Cu-Fe-Ni-Sn-Zn); Copper-Clad FR-4 Laminate Core; Drawn ultra-fine Au/Cu/Pd-Cu/Al wire; Electrodeposited copper foil & ENIG chemistry; Fabricated 32-Bit ARM Cortex-M Microcontroller Silicon Die; Fine-pitch BGA package substrate; Miniature Chrome-Steel Dual-Ball / Fluid-Dynamic Bearing; Packaged and tested GPU device; Polyimide-enamelled copper winding wire; Refined Electro-Silver & Silver Nitrate (99.99% Ag); Sputtering targets; Stamped C5191 Phosphor-Bronze Spring Contacts; Ultrafine Gold / Pd-Coated Copper Bonding Wire
+destroy,0.3,27,167924,False,,,180,0.7733413105218402,50.80400000199999,1,23,Conductive silver flakes / Au-Sn solder alloy; Copper; Copper alloy strip (Cu-Fe-Ni-Sn-Zn); Fine-pitch BGA package substrate; High-purity tungsten powder; Microcontroller; Packaged and tested GPU device; Polyimide-enamelled copper winding wire; Refined Tin Ingot & Stannous Sulfate (99.95% Sn); Tantalum; VRM Power Stage
+destroy,0.3,28,167974,False,,,237,0.9900223688062162,47.347000001999994,4,25,BOF Carbon & Alloy Steel Billet; Copper alloy strip (Cu-Fe-Ni-Sn-Zn); Disposable Cupric / Ferric Chloride Etchant Solution; Disposable Diamond Wafer Dicing Blades & CMP Slurry; Hall-Effect BLDC Fan Driver IC & Mini FR-4 Sub-Board; Packaged and tested GPU device; RGB LED
+destroy,0.3,29,167953,False,,,107,1.1177265251044093,42.87399999999999,4,29,Alumina; Copper alloy strip (Cu-Fe-Ni-Sn-Zn); High-Purity Spherical Fused Silica (SiO2) Filler; Micronized Alumina (Al2O3) & Boron Nitride (h-BN) Thermal Filler; Packaged and tested GPU device; Phosphoric acid; Synthetic / ultra-pure fused quartz glass; Trichlorosilane; Yttria-Stabilized Zirconia (ZrO2) Refractory Ceramic
+destroy,0.3,30,168395,False,,,217,1.6580056246641668,45.725000002,2,16,Acrylic/urethane coating-resin family; Atomized Spherical Copper Powder Capillary Wick; Fabricated 32-Bit ARM Cortex-M Microcontroller Silicon Die; Flame-Retardant PC/ABS Structural Shroud Resin; Miniature Chrome-Steel Dual-Ball / Fluid-Dynamic Bearing; Nickel-Zinc (Ni-Zn) Ferrite Magnetic Ceramic Powder; Populated graphics-card PCB assembly; Potassium hydroxide; RGB LED; Synthetic Single-Crystal Sapphire & GaAs Epi-Wafers
+destroy,0.3,31,167687,False,,,195,1.1698335277080905,45.146,1,16,Disposable Stamping Lubricant & Alkaline Degreaser; Graphics-card backplate; Polybutylene Terephthalate (PBT) Engineering Resin; Rolled Aluminum Alloy 1100 / 3003 Thin Fin Foil
+destroy,0.3,32,168111,False,,,192,0.43710740921528424,41.251,3,15,Alloy 42 strip (Fe-Ni42); Disposable Tungsten-Carbide Micro-Drill & Router Bits; Graphics-card backplate; Packaged and tested GPU device; RGB lighting control circuit; Silicon-carbide abrasive lapping slurry; Sputtering targets; Yttria-Stabilized Zirconia (ZrO2) Refractory Ceramic
+destroy,0.3,33,167683,False,,,167,0.7581095669228631,48.094000001999994,3,20,Cerium-Doped Yttrium Aluminum Garnet (YAG:Ce) Phosphor; Conductive silver flakes / Au-Sn solder alloy; Copper-Clad FR-4 Laminate Core; Disposable Cupric / Ferric Chloride Etchant Solution; FR-4 B-Stage Glass-Epoxy Prepreg Sheet; High-purity tungsten powder; Microcontroller; Packaged and tested GPU device; RGB LED; Sintered BaTiO3 Ceramic & Nickel Internal Electrode MLCC Chip; Sputtering targets; Trichlorosilane; VRM Power Stage
+destroy,0.3,34,168318,False,,,234,1.2683569412696472,47.902000001999994,1,12,Fabricated 32-Bit ARM Cortex-M Microcontroller Silicon Die; Populated graphics-card PCB assembly; Potassium heptafluorotantalate (K2TaF7); Yttria-Stabilized Zirconia (ZrO2) Refractory Ceramic
+destroy,0.3,35,167426,False,,,143,1.226362589374338,46.35300000199999,2,16,Conductive silver flakes / Au-Sn solder alloy; Connector; Disposable Electroless Nickel & Immersion Gold (ENIG) Bath Chemicals; Electrodeposited copper foil & ENIG chemistry; Fabricated 32-Bit ARM Cortex-M Microcontroller Silicon Die; Glass-reinforced LCP connector insulator; Packaged and tested GPU device
+destroy,0.3,36,168062,False,,,257,1.0128881003804115,46.021000001999994,3,26,Acrylic/urethane coating-resin family; Austenitic / Martensitic Stainless Steel (Cr-Ni-Fe); DisplayPort; Fine-pitch BGA package substrate; Flame-Retardant PC/ABS Structural Shroud Resin; Graphics-card I/O mounting bracket; HDMI Port; Hall-Effect BLDC Fan Driver IC & Mini FR-4 Sub-Board; Laminated electrical-steel stator core; Microcontroller; Packaged and tested GPU device; RGB LED; VRM Power Stage; Yttria-Stabilized Zirconia (ZrO2) Refractory Ceramic
+destroy,0.3,37,167985,False,,,125,0.8253214041018582,47.91500000199999,1,5,Conductive silver flakes / Au-Sn solder alloy; Discrete graphics card; Miniature Chrome-Steel Dual-Ball / Fluid-Dynamic Bearing
+destroy,0.3,38,168209,False,,,193,1.4187685855068748,49.403000002,2,21,C10200 / C11000 Oxygen-Free Copper Sheet & Seamless Tube; Copper alloy strip (Cu-Fe-Ni-Sn-Zn); Graphics-card backplate; High-Purity Barium Titanate (BaTiO3) Dielectric Powder; Populated graphics-card PCB assembly; RGB LED; RGB lighting control circuit; Rolled Aluminum Alloy 1100 / 3003 Thin Fin Foil; Sodium silicate (water glass); Stamped C5191 Phosphor-Bronze Spring Contacts; Synthetic Single-Crystal Sapphire & GaAs Epi-Wafers; Yttria-Stabilized Zirconia (ZrO2) Refractory Ceramic
+destroy,0.3,39,167979,False,,,209,1.3323094737759065,43.925000002000004,1,28,Acrylic-Polyurethane Matte Protective Shroud Coating; Atomized Spherical Copper Powder Capillary Wick; Copper-Clad FR-4 Laminate Core; Disposable Cupric / Ferric Chloride Etchant Solution; Disposable Stamping Lubricant & Alkaline Degreaser; FR-4 B-Stage Glass-Epoxy Prepreg Sheet; Microcontroller; Miniature Chrome-Steel Dual-Ball / Fluid-Dynamic Bearing; Packaged and tested GPU device; RGB LED; Tantalum; VRM Power Stage
+destroy,0.3,40,168284,False,,,201,1.8483009573625964,43.125000002,3,13,Anodizing electrolyte and colourant branches; Copper; Metallic sodium; Stamped C5191 Phosphor-Bronze Spring Contacts
+destroy,0.3,41,167849,False,,,348,1.6650360252374277,42.79400000200001,5,12,Austenitic / Martensitic Stainless Steel (Cr-Ni-Fe); Populated graphics-card PCB assembly; Potassium heptafluorotantalate (K2TaF7); Pressed soft-magnetic metal-powder core; Trichlorosilane
+destroy,0.3,42,167775,False,,,165,1.0734681640310257,44.409000002,3,72,"Cerium-Doped Yttrium Aluminum Garnet (YAG:Ce) Phosphor; Disposable Tungsten-Carbide Micro-Drill & Router Bits; Fabricated bare GPU die; Industrial Acids, Alkalis & Plating Salts (H2SO4, HCl, FeCl3, NaOH, Cyanides); Micronized Alumina (Al2O3) & Boron Nitride (h-BN) Thermal Filler; Precision-Ground Stainless Steel Rotor Shaft; Rolled Aluminum Alloy 1100 / 3003 Thin Fin Foil; Rolled structural aluminium alloy plate; Sulfuric acid"
+destroy,0.3,43,168083,False,,,176,2.224525069744197,47.110000002,5,29,Anodizing electrolyte and colourant branches; Blower Motor; Cerium oxide (ceria) abrasive particles; Cerium-Doped Yttrium Aluminum Garnet (YAG:Ce) Phosphor; Connector; DisplayPort; Disposable Diamond Wafer Dicing Blades & CMP Slurry; Disposable Electroless Nickel & Immersion Gold (ENIG) Bath Chemicals; Electrodeposited copper foil & ENIG chemistry; HDMI Port; High-Purity Barium Titanate (BaTiO3) Dielectric Powder; Packaged and tested GPU device; RGB LED; Sputtering targets; Synthetic Single-Crystal Sapphire & GaAs Epi-Wafers; Yttria-Stabilized Zirconia (ZrO2) Refractory Ceramic
+destroy,0.3,44,167851,False,,,147,0.6555702099054647,44.321000002,1,13,Copper alloy strip (Cu-Fe-Ni-Sn-Zn); Fine-pitch BGA package substrate; Populated graphics-card PCB assembly; Pressed soft-magnetic metal-powder core; RGB lighting control circuit; Soda-lime glass; Sodium silicate (water glass); Yttria-Stabilized Zirconia (ZrO2) Refractory Ceramic
+destroy,0.3,45,168247,False,,,135,1.4916974018022533,51.577000002000005,4,19,Ceramic setter or support for firing; Copper alloy strip (Cu-Fe-Ni-Sn-Zn); Disposable Cupric / Ferric Chloride Etchant Solution; Hall-Effect BLDC Fan Driver IC & Mini FR-4 Sub-Board; Metallic sodium; Microcontroller; Packaged and tested GPU device; Potassium heptafluorotantalate (K2TaF7); RGB LED; VRM Power Stage
+destroy,0.3,46,167539,False,,,106,1.2071459571576062,45.426000001999995,3,54,Austenitic / Martensitic Stainless Steel (Cr-Ni-Fe); Benzene / BTX aromatics; DisplayPort; Disposable Tungsten-Carbide Micro-Drill & Router Bits; Ethylene; Fabricated bare GPU die; Graphics-card I/O mounting bracket; HDMI Port; Hall-Effect BLDC Fan Driver IC & Mini FR-4 Sub-Board; High-purity tungsten powder; Hydrogen peroxide (electronic grade); Laminated electrical-steel stator core; Microcontroller; Propylene (propene); RGB LED; Refined Electro-Silver & Silver Nitrate (99.99% Ag); Rolled structural aluminium alloy plate; VRM Power Stage
+destroy,0.3,47,168266,False,,,211,1.65416896804821,49.299000002,4,10,Miniature Chrome-Steel Dual-Ball / Fluid-Dynamic Bearing; Soda-lime glass; Sodium silicate (water glass); Stamped C5191 Phosphor-Bronze Spring Contacts
+destroy,0.3,48,167777,False,,,116,0.9150874543260074,47.66800000199999,3,8,Ceramic setter or support for firing; HDMI Port; Populated graphics-card PCB assembly; RGB lighting control circuit; Trichlorosilane
+destroy,0.3,49,167917,False,,,185,0.5694742964708072,40.81,3,14,Acrylic/urethane coating-resin family; Disposable Cupric / Ferric Chloride Etchant Solution; Flame-Retardant PC/ABS Structural Shroud Resin; Hall-Effect BLDC Fan Driver IC & Mini FR-4 Sub-Board; Microcontroller; Packaged and tested GPU device; RGB LED; VRM Power Stage
+destroy,0.3,50,168218,False,,,359,1.2585384243374542,45.16600000200001,3,44,BOF Carbon & Alloy Steel Billet; Electrolytic Grade-A Cathode Copper (99.99% Cu); FR-4 B-Stage Glass-Epoxy Prepreg Sheet; Glass-reinforced LCP connector insulator; Lead frames; Nickel-Zinc (Ni-Zn) Ferrite Magnetic Ceramic Powder; Packaged and tested GPU device; Potassium heptafluorotantalate (K2TaF7); Pressed soft-magnetic metal-powder core; Refined Tin Ingot & Stannous Sulfate (99.95% Sn); Silicon-carbide abrasive lapping slurry; Soda-lime glass
+destroy,0.3,51,167605,False,,,261,1.5972808430883259,43.67700000199999,6,10,Austenitic / Martensitic Stainless Steel (Cr-Ni-Fe); Populated graphics-card PCB assembly; Pressed soft-magnetic metal-powder core; Silicon-carbide abrasive lapping slurry; Sodium silicate (water glass)
+destroy,0.3,52,167605,False,,,264,0.6182590048402843,42.670000001999995,2,9,Hall-Effect BLDC Fan Driver IC & Mini FR-4 Sub-Board; Liquid Photoimageable Epoxy Soldermask Ink; Polyimide-enamelled copper winding wire; Populated graphics-card PCB assembly; RGB lighting control circuit; Rolled Aluminum Alloy 1100 / 3003 Thin Fin Foil; VRM Power Stage
+destroy,0.3,53,167587,False,,,264,2.544876066466351,49.315000001999984,5,20,Acrylic-Polyurethane Matte Protective Shroud Coating; Alloy 42 strip (Fe-Ni42); Disposable Diamond Wafer Dicing Blades & CMP Slurry; Disposable Tungsten-Carbide Micro-Drill & Router Bits; Miniature Chrome-Steel Dual-Ball / Fluid-Dynamic Bearing; Packaged and tested GPU device; Stamped C5191 Phosphor-Bronze Spring Contacts
+destroy,0.3,54,167533,False,,,160,0.7149831175809436,40.684999999999995,2,32,Acrylic-Polyurethane Matte Protective Shroud Coating; Alloy 42 strip (Fe-Ni42); Anodizing electrolyte and colourant branches; C10200 / C11000 Oxygen-Free Copper Sheet & Seamless Tube; Disposable Diamond Wafer Dicing Blades & CMP Slurry; Disposable Electroless Nickel & Immersion Gold (ENIG) Bath Chemicals; Disposable Stamping Lubricant & Alkaline Degreaser; High-Purity Barium Titanate (BaTiO3) Dielectric Powder; Packaged and tested GPU device; Precision-Ground Stainless Steel Rotor Shaft; RGB LED; Synthetic Single-Crystal Sapphire & GaAs Epi-Wafers
+destroy,0.3,55,168277,False,,,60,1.2502949820384268,46.178000002000005,1,22,Conductive silver flakes / Au-Sn solder alloy; Copper alloy strip (Cu-Fe-Ni-Sn-Zn); Disposable Electroless Nickel & Immersion Gold (ENIG) Bath Chemicals; Electrodeposited copper foil & ENIG chemistry; Microcontroller; Packaged and tested GPU device; RGB LED; Refined Tin Ingot & Stannous Sulfate (99.95% Sn); Rutile Titanium Dioxide (TiO2) White Pigment; VRM Power Stage
+destroy,0.3,56,168069,False,,,129,1.2658105626580942,46.87600000199999,0,31,Disposable Cupric / Ferric Chloride Etchant Solution; Electrolytic Grade-A Cathode Copper (99.99% Cu); High-Purity Barium Titanate (BaTiO3) Dielectric Powder; Lead frames; Metallic magnesium; Packaged and tested GPU device; Rolled Aluminum Alloy 1100 / 3003 Thin Fin Foil; Sputtering targets
+destroy,0.3,57,167278,False,,,337,1.0375387027706777,43.48700000200001,1,26,BOF Carbon & Alloy Steel Billet; C10200 / C11000 Oxygen-Free Copper Sheet & Seamless Tube; Disposable Electroless Nickel & Immersion Gold (ENIG) Bath Chemicals; Electrodeposited copper foil & ENIG chemistry; Hall-Effect BLDC Fan Driver IC & Mini FR-4 Sub-Board; Microcontroller; Packaged and tested GPU device; RGB LED; Rolled Aluminum Alloy 1100 / 3003 Thin Fin Foil; VRM Power Stage
+destroy,0.3,58,167714,False,,,117,0.971513624996107,42.699000002000005,1,12,Connector; Copper alloy strip (Cu-Fe-Ni-Sn-Zn); DisplayPort; Fine-pitch BGA package substrate; Graphics-card backplate; HDMI Port; Packaged and tested GPU device; RGB lighting control circuit
+destroy,0.3,59,168324,False,,,222,0.8512517598301268,50.86200000199999,1,8,Cerium oxide (ceria) abrasive particles; Coal tar pitch binder; Discrete graphics card; Rolled Aluminum Alloy 1100 / 3003 Thin Fin Foil; Synthetic / ultra-pure fused quartz glass; Trichlorosilane
+destroy,0.3,60,168304,False,,,327,1.4773163339975943,46.836000001999984,4,22,Acrylic-Polyurethane Matte Protective Shroud Coating; Austenitic / Martensitic Stainless Steel (Cr-Ni-Fe); Copper alloy strip (Cu-Fe-Ni-Sn-Zn); Disposable Stamping Lubricant & Alkaline Degreaser; Miniature Chrome-Steel Dual-Ball / Fluid-Dynamic Bearing; Polyimide-enamelled copper winding wire; Pressed soft-magnetic metal-powder core
+destroy,0.3,61,168271,False,,,339,0.6988004825944512,40.76500000000001,3,25,Acrylic-Polyurethane Matte Protective Shroud Coating; Austenitic / Martensitic Stainless Steel (Cr-Ni-Fe); Connector; Copper-Clad FR-4 Laminate Core; DisplayPort; FR-4 B-Stage Glass-Epoxy Prepreg Sheet; Graphics-card I/O mounting bracket; Graphics-card backplate; HDMI Port; Laminated electrical-steel stator core; Microcontroller; Miniature Chrome-Steel Dual-Ball / Fluid-Dynamic Bearing; RGB LED; Sputtering targets; VRM Power Stage
+destroy,0.3,62,167572,False,,,235,0.8243796188406683,52.55400000199999,1,8,Copper; HDMI Port; Populated graphics-card PCB assembly; RGB LED; Synthetic Single-Crystal Sapphire & GaAs Epi-Wafers; Tantalum
+destroy,0.3,63,167632,False,,,197,1.1319314206596687,44.101000002,1,18,Conductive silver flakes / Au-Sn solder alloy; Hall-Effect BLDC Fan Driver IC & Mini FR-4 Sub-Board; High-purity aluminium metal feedstock; Nickel-Zinc (Ni-Zn) Ferrite Magnetic Ceramic Powder; Populated graphics-card PCB assembly; Silver-Copper-Phosphorus (BAg-8 / BCuP) Brazing Alloy; Stamped C5191 Phosphor-Bronze Spring Contacts; VRM Power Stage
+destroy,0.3,64,168513,False,,,244,0.9790490566896227,48.06300000199999,4,42,Atomized Spherical Copper Powder Capillary Wick; Austenitic / Martensitic Stainless Steel (Cr-Ni-Fe); C10200 / C11000 Oxygen-Free Copper Sheet & Seamless Tube; Copper; Copper alloy strip (Cu-Fe-Ni-Sn-Zn); Copper-Clad FR-4 Laminate Core; Disposable Stamping Lubricant & Alkaline Degreaser; Drawn ultra-fine Au/Cu/Pd-Cu/Al wire; Electrodeposited copper foil & ENIG chemistry; Fabricated 32-Bit ARM Cortex-M Microcontroller Silicon Die; Fine-pitch BGA package substrate; Miniature Chrome-Steel Dual-Ball / Fluid-Dynamic Bearing; Packaged and tested GPU device; Polyimide-enamelled copper winding wire; Rolled structural aluminium alloy plate; Silver-Copper-Phosphorus (BAg-8 / BCuP) Brazing Alloy; Synthetic Single-Crystal Sapphire & GaAs Epi-Wafers; Tantalum; Ultrafine Gold / Pd-Coated Copper Bonding Wire
+destroy,0.3,65,168098,False,,,128,0.5623989899972451,42.12300000200001,3,18,Coal tar pitch binder; Cold-Headed Alloy Steel Screws & Spring-Steel Retention Bracket; High-purity tungsten powder; Isopropyl alcohol; Phosphine dopant gas; Populated graphics-card PCB assembly; RGB lighting control circuit; Sputtering targets; Synthetic / ultra-pure fused quartz glass; Trichlorosilane; Yttria-Stabilized Zirconia (ZrO2) Refractory Ceramic
+destroy,0.3,66,168420,False,,,131,1.1914847232896852,45.228000002,1,27,Copper-Clad FR-4 Laminate Core; Disposable Electroless Nickel & Immersion Gold (ENIG) Bath Chemicals; Electrodeposited copper foil & ENIG chemistry; FR-4 B-Stage Glass-Epoxy Prepreg Sheet; High-Purity Barium Titanate (BaTiO3) Dielectric Powder; Microcontroller; Packaged and tested GPU device; Potassium heptafluorotantalate (K2TaF7); RGB LED; Refined Electro-Silver & Silver Nitrate (99.99% Ag); Refined Tin Ingot & Stannous Sulfate (99.95% Sn); VRM Power Stage
+destroy,0.3,67,168167,False,,,142,0.44229548601796403,41.405,1,6,Liquid Photoimageable Epoxy Soldermask Ink; Populated graphics-card PCB assembly; RGB lighting control circuit; Soda-lime glass; Sodium silicate (water glass)
+destroy,0.3,68,168251,False,,,215,2.028621222843289,49.14400000199999,3,34,Aromatic Polyimide Magnet-Wire Enamel Varnish; BOF Carbon & Alloy Steel Billet; Fabricated 32-Bit ARM Cortex-M Microcontroller Silicon Die; Hall-Effect BLDC Fan Driver IC & Mini FR-4 Sub-Board; High-purity aluminium metal feedstock; Lead frames; RGB LED; Refined Tin Ingot & Stannous Sulfate (99.95% Sn); Sodium silicate (water glass); Trichlorosilane; VRM Power Stage
+destroy,0.3,69,167970,False,,,282,1.147628034359353,47.542000001999995,6,3,Acrylic-Polyurethane Matte Protective Shroud Coating
+destroy,0.3,70,167731,False,,,170,1.6900454335516923,46.92400000199999,4,23,Alloy 42 strip (Fe-Ni42); Disposable Cupric / Ferric Chloride Etchant Solution; Graphics-card backplate; Hall-Effect BLDC Fan Driver IC & Mini FR-4 Sub-Board; Microcontroller; Packaged and tested GPU device; Phosphoric acid; Potassium heptafluorotantalate (K2TaF7); RGB LED; Silver-Copper-Phosphorus (BAg-8 / BCuP) Brazing Alloy; Stamped C5191 Phosphor-Bronze Spring Contacts; VRM Power Stage
+destroy,0.3,71,167883,False,,,194,1.1637160840456877,48.761000002,2,7,Atomized Spherical Copper Powder Capillary Wick; Copper; Fine-pitch BGA package substrate; Populated graphics-card PCB assembly; Tantalum
+destroy,0.3,72,168123,False,,,135,0.8160388596008278,45.295000002,3,9,Acrylic/urethane coating-resin family; Flame-Retardant PC/ABS Structural Shroud Resin; Lead frames; Sodium silicate (water glass); Tantalum
+destroy,0.3,73,168137,False,,,116,0.8987740385787546,45.422000002000004,1,16,Aromatic Polyimide Magnet-Wire Enamel Varnish; Austenitic / Martensitic Stainless Steel (Cr-Ni-Fe); DisplayPort; Graphics-card I/O mounting bracket; HDMI Port; Hall-Effect BLDC Fan Driver IC & Mini FR-4 Sub-Board; Laminated electrical-steel stator core; RGB LED; VRM Power Stage
+destroy,0.3,74,167773,False,,,313,1.2486010550194198,51.40100000199999,3,10,Copper alloy strip (Cu-Fe-Ni-Sn-Zn); Fabricated 32-Bit ARM Cortex-M Microcontroller Silicon Die; High-Purity Barium Titanate (BaTiO3) Dielectric Powder; Phosphine dopant gas; Populated graphics-card PCB assembly
+destroy,0.3,75,168039,False,,,133,1.0202440819108252,50.854000002,1,17,Alloy 42 strip (Fe-Ni42); C10200 / C11000 Oxygen-Free Copper Sheet & Seamless Tube; Copper-Clad FR-4 Laminate Core; Disposable Cupric / Ferric Chloride Etchant Solution; FR-4 B-Stage Glass-Epoxy Prepreg Sheet; HDMI Port; Microcontroller; Packaged and tested GPU device; RGB LED; Silver-Copper-Phosphorus (BAg-8 / BCuP) Brazing Alloy; VRM Power Stage
+destroy,0.3,76,167917,False,,,224,0.7938448357643193,46.992000002,3,28,BOF Carbon & Alloy Steel Billet; Hall-Effect BLDC Fan Driver IC & Mini FR-4 Sub-Board; Microcontroller; Potassium heptafluorotantalate (K2TaF7); RGB LED; Rolled Aluminum Alloy 1100 / 3003 Thin Fin Foil; Rolled structural aluminium alloy plate; Sodium silicate (water glass); VRM Power Stage
+destroy,0.3,77,167558,False,,,221,0.546090781209477,45.433000002000014,3,26,Disposable Cupric / Ferric Chloride Etchant Solution; Disposable Stamping Lubricant & Alkaline Degreaser; Fine-pitch BGA package substrate; Hall-Effect BLDC Fan Driver IC & Mini FR-4 Sub-Board; High-Purity Barium Titanate (BaTiO3) Dielectric Powder; Microcontroller; Packaged and tested GPU device; RGB LED; Rolled Aluminum Alloy 1100 / 3003 Thin Fin Foil; Sodium silicate (water glass); Synthetic Single-Crystal Sapphire & GaAs Epi-Wafers; VRM Power Stage
+destroy,0.3,78,168369,False,,,180,0.6942848514065985,44.34500000199999,2,24,Anodizing electrolyte and colourant branches; Austenitic / Martensitic Stainless Steel (Cr-Ni-Fe); Board-side auxiliary power connector assembly; DisplayPort; Disposable Diamond Wafer Dicing Blades & CMP Slurry; Disposable Electroless Nickel & Immersion Gold (ENIG) Bath Chemicals; Graphics-card I/O mounting bracket; HDMI Port; Lead frames; Miniature Chrome-Steel Dual-Ball / Fluid-Dynamic Bearing; Packaged and tested GPU device; Sintered BaTiO3 Ceramic & Nickel Internal Electrode MLCC Chip
+destroy,0.3,79,167982,False,,,91,0.9937323014746187,46.21000000199999,2,10,Copper alloy strip (Cu-Fe-Ni-Sn-Zn); Populated graphics-card PCB assembly; Pressed soft-magnetic metal-powder core; RGB LED; RGB lighting control circuit; Rutile Titanium Dioxide (TiO2) White Pigment; Synthetic Single-Crystal Sapphire & GaAs Epi-Wafers
+destroy,0.3,80,167595,False,,,193,0.7625460266735026,42.682000001999995,3,76,"Cerium-Doped Yttrium Aluminum Garnet (YAG:Ce) Phosphor; Disposable Tungsten-Carbide Micro-Drill & Router Bits; Fabricated bare GPU die; High-purity aluminium metal feedstock; Industrial Acids, Alkalis & Plating Salts (H2SO4, HCl, FeCl3, NaOH, Cyanides); Micronized Alumina (Al2O3) & Boron Nitride (h-BN) Thermal Filler; Precision-Ground Stainless Steel Rotor Shaft; Rolled Aluminum Alloy 1100 / 3003 Thin Fin Foil; Rolled structural aluminium alloy plate; Silicon-carbide abrasive lapping slurry; Sulfuric acid"
+destroy,0.3,81,167236,False,,,247,1.2326927071814964,48.898000001999996,3,12,Cerium-Doped Yttrium Aluminum Garnet (YAG:Ce) Phosphor; Cold-Headed Alloy Steel Screws & Spring-Steel Retention Bracket; Disposable Electroless Nickel & Immersion Gold (ENIG) Bath Chemicals; Electrodeposited copper foil & ENIG chemistry; Packaged and tested GPU device; Pressed soft-magnetic metal-powder core; RGB lighting control circuit
+destroy,0.3,82,167515,False,,,243,1.7722874323187927,49.016000002000006,1,30,Board-side auxiliary power connector assembly; Conductive silver flakes / Au-Sn solder alloy; DisplayPort; Electrolytic Nickel & Nickel Sulfate; Fastener Set; Graphics-card I/O mounting bracket; HDMI Port; Hydrofluoric acid; Lead frames; Packaged and tested GPU device; Rolled structural aluminium alloy plate; Silicon-carbide abrasive lapping slurry; Soda-lime glass; Titanium tetrachloride
+destroy,0.3,83,167920,False,,,115,0.9818677043849852,44.342000002,1,6,Conductive silver flakes / Au-Sn solder alloy; Rolled structural aluminium alloy plate
+destroy,0.3,84,167702,False,,,180,1.3288022770446095,47.19100000199999,2,29,Acrylic-Polyurethane Matte Protective Shroud Coating; Connector; Copper-Clad FR-4 Laminate Core; Disposable Cupric / Ferric Chloride Etchant Solution; FR-4 B-Stage Glass-Epoxy Prepreg Sheet; Fastener Set; Fine-pitch BGA package substrate; Glass-reinforced LCP connector insulator; Graphics-card I/O mounting bracket; High-Purity Barium Titanate (BaTiO3) Dielectric Powder; Microcontroller; Micronized Alumina (Al2O3) & Boron Nitride (h-BN) Thermal Filler; Packaged and tested GPU device; Polyimide-enamelled copper winding wire; Potassium heptafluorotantalate (K2TaF7); RGB LED; VRM Power Stage
+destroy,0.3,85,167809,False,,,321,1.5108395388834974,46.899000002,1,22,Anodizing electrolyte and colourant branches; Disposable Stamping Lubricant & Alkaline Degreaser; Polyimide-enamelled copper winding wire; RGB LED; RGB lighting control circuit; Rutile Titanium Dioxide (TiO2) White Pigment; Sintered BaTiO3 Ceramic & Nickel Internal Electrode MLCC Chip
+destroy,0.3,86,167603,False,,,177,1.0033501277840724,44.458000002,2,17,Cold-Headed Alloy Steel Screws & Spring-Steel Retention Bracket; Copper-Clad FR-4 Laminate Core; Disposable Electroless Nickel & Immersion Gold (ENIG) Bath Chemicals; Electrodeposited copper foil & ENIG chemistry; FR-4 B-Stage Glass-Epoxy Prepreg Sheet; Packaged and tested GPU device; Polyimide-enamelled copper winding wire; RGB lighting control circuit; Rolled structural aluminium alloy plate
+destroy,0.3,87,167990,False,,,148,1.121270987173893,44.45000000200001,3,22,C10200 / C11000 Oxygen-Free Copper Sheet & Seamless Tube; Conductive silver flakes / Au-Sn solder alloy; Copper alloy strip (Cu-Fe-Ni-Sn-Zn); Fabricated 32-Bit ARM Cortex-M Microcontroller Silicon Die; Polyimide-enamelled copper winding wire; Populated graphics-card PCB assembly; Potassium heptafluorotantalate (K2TaF7); Refined Tin Ingot & Stannous Sulfate (99.95% Sn); VRM Power Stage
+destroy,0.3,88,167791,False,,,327,1.7402386337248013,46.836000002,2,22,Austenitic / Martensitic Stainless Steel (Cr-Ni-Fe); DisplayPort; Fine-pitch BGA package substrate; Graphics-card I/O mounting bracket; HDMI Port; Hall-Effect BLDC Fan Driver IC & Mini FR-4 Sub-Board; Laminated electrical-steel stator core; Lead frames; Microcontroller; Nickel-Zinc (Ni-Zn) Ferrite Magnetic Ceramic Powder; Packaged and tested GPU device; RGB LED; Rolled Aluminum Alloy 1100 / 3003 Thin Fin Foil; Sodium silicate (water glass); VRM Power Stage
+destroy,0.3,89,167464,False,,,282,1.0177434555887672,48.299000002,2,23,Aromatic Polyimide Magnet-Wire Enamel Varnish; Disposable Electroless Nickel & Immersion Gold (ENIG) Bath Chemicals; Disposable Stamping Lubricant & Alkaline Degreaser; Electrodeposited copper foil & ENIG chemistry; Packaged and tested GPU device; RGB LED; RGB lighting control circuit; Sputtering targets; Synthetic Single-Crystal Sapphire & GaAs Epi-Wafers
+destroy,0.3,90,168574,False,,,236,0.8657375236228814,42.511000002,4,40,Atomized Spherical Copper Powder Capillary Wick; C10200 / C11000 Oxygen-Free Copper Sheet & Seamless Tube; Copper; Copper alloy strip (Cu-Fe-Ni-Sn-Zn); Copper-Clad FR-4 Laminate Core; Disposable Electroless Nickel & Immersion Gold (ENIG) Bath Chemicals; Drawn ultra-fine Au/Cu/Pd-Cu/Al wire; Electrodeposited copper foil & ENIG chemistry; Fabricated 32-Bit ARM Cortex-M Microcontroller Silicon Die; Fabricated bare GPU die; Graphics-card backplate; High-Purity Barium Titanate (BaTiO3) Dielectric Powder; Miniature Chrome-Steel Dual-Ball / Fluid-Dynamic Bearing; Photoresists; Polyimide-enamelled copper winding wire; Pressed soft-magnetic metal-powder core; Silicon-carbide abrasive lapping slurry; Silver-Copper-Phosphorus (BAg-8 / BCuP) Brazing Alloy; Sodium silicate (water glass); Sputtering targets; Stamped C5191 Phosphor-Bronze Spring Contacts; Ultrafine Gold / Pd-Coated Copper Bonding Wire
+destroy,0.3,91,167740,False,,,326,0.8803831169812407,44.343000002000004,5,37,Alloy 42 strip (Fe-Ni42); Aromatic Polyimide Magnet-Wire Enamel Varnish; Austenitic / Martensitic Stainless Steel (Cr-Ni-Fe); Bisphenol-A (BPA); Connector; Copper-Clad FR-4 Laminate Core; FR-4 B-Stage Glass-Epoxy Prepreg Sheet; Fine-pitch BGA package substrate; Glass-reinforced LCP connector insulator; Graphics-card I/O mounting bracket; High-Purity Barium Titanate (BaTiO3) Dielectric Powder; Laminated electrical-steel stator core; Liquid Photoimageable Epoxy Soldermask Ink; Microcontroller; Micronized Alumina (Al2O3) & Boron Nitride (h-BN) Thermal Filler; Miniature Chrome-Steel Dual-Ball / Fluid-Dynamic Bearing; Packaged and tested GPU device; RGB LED; Sodium silicate (water glass); VRM Power Stage
+destroy,0.3,92,168253,False,,,143,1.120949320536282,45.49100000200001,0,10,Copper-Clad FR-4 Laminate Core; FR-4 B-Stage Glass-Epoxy Prepreg Sheet; Populated graphics-card PCB assembly; Potassium heptafluorotantalate (K2TaF7); RGB lighting control circuit
+destroy,0.3,93,168420,False,,,175,1.0328097007352053,44.844000002,2,25,Acrylic/urethane coating-resin family; Flame-Retardant PC/ABS Structural Shroud Resin; High-purity tungsten powder; Lead frames; Microcontroller; Packaged and tested GPU device; Potassium heptafluorotantalate (K2TaF7); RGB LED; Sintered BaTiO3 Ceramic & Nickel Internal Electrode MLCC Chip; Soda-lime glass; Sodium silicate (water glass); Stamped C5191 Phosphor-Bronze Spring Contacts; Synthetic Single-Crystal Sapphire & GaAs Epi-Wafers; VRM Power Stage
+destroy,0.3,94,167882,False,,,151,1.0305331180244635,44.509000002,0,45,Anodizing electrolyte and colourant branches; Benzene / BTX aromatics; Ceramic setter or support for firing; Ethylene; Fabricated bare GPU die; Hydrogen peroxide (electronic grade); Propylene (propene); RGB lighting control circuit; Silver-Copper-Phosphorus (BAg-8 / BCuP) Brazing Alloy; Stamped C5191 Phosphor-Bronze Spring Contacts
+destroy,0.3,95,167760,False,,,287,1.5133307125003574,46.522000002,4,9,Cold-Headed Alloy Steel Screws & Spring-Steel Retention Bracket; Hall-Effect BLDC Fan Driver IC & Mini FR-4 Sub-Board; Populated graphics-card PCB assembly; RGB LED; Synthetic Single-Crystal Sapphire & GaAs Epi-Wafers; VRM Power Stage
+destroy,0.3,96,168089,False,,,296,1.6669818529842408,51.574000002,6,24,Alumina; High-Purity Spherical Fused Silica (SiO2) Filler; Micronized Alumina (Al2O3) & Boron Nitride (h-BN) Thermal Filler; Nickel-Zinc (Ni-Zn) Ferrite Magnetic Ceramic Powder; Packaged and tested GPU device; Yttria-Stabilized Zirconia (ZrO2) Refractory Ceramic
+destroy,0.3,97,167920,False,,,156,1.6117689465120149,50.248000002,3,16,Atomized Spherical Copper Powder Capillary Wick; Austenitic / Martensitic Stainless Steel (Cr-Ni-Fe); C10200 / C11000 Oxygen-Free Copper Sheet & Seamless Tube; Disposable Electroless Nickel & Immersion Gold (ENIG) Bath Chemicals; Electrodeposited copper foil & ENIG chemistry; Isopropyl alcohol; Packaged and tested GPU device; RGB lighting control circuit; Trichlorosilane
+destroy,0.3,98,167494,False,,,117,1.242009846670941,44.559000002,1,12,Atomized Spherical Copper Powder Capillary Wick; C10200 / C11000 Oxygen-Free Copper Sheet & Seamless Tube; Disposable Tungsten-Carbide Micro-Drill & Router Bits; Packaged and tested GPU device; RGB LED; RGB lighting control circuit; Silicon-carbide abrasive lapping slurry; Sintered BaTiO3 Ceramic & Nickel Internal Electrode MLCC Chip; Synthetic Single-Crystal Sapphire & GaAs Epi-Wafers
+destroy,0.3,99,168214,False,,,166,1.451238999630848,43.99300000200001,2,29,Acrylic-Polyurethane Matte Protective Shroud Coating; Alloy 42 strip (Fe-Ni42); BOF Carbon & Alloy Steel Billet; Cerium oxide (ceria) abrasive particles; Glass-reinforced LCP connector insulator; Hall-Effect BLDC Fan Driver IC & Mini FR-4 Sub-Board; High-Purity Barium Titanate (BaTiO3) Dielectric Powder; Liquid Photoimageable Epoxy Soldermask Ink; Microcontroller; RGB LED; VRM Power Stage
+alter,0.05,0,28068,True,296.404000051,0.045000000000015916,0,0.032313648346873246,8.636859173486727,0,0,
+alter,0.05,1,27989,True,296.385000051,0.02600000000001046,0,0.019398489937368438,3.9736224872495285,0,0,
+alter,0.05,2,27943,True,296.378000051,0.019000000000005457,0,0.012696505048184125,3.612220938996714,0,0,
+alter,0.05,3,28258,True,296.359000051,0.0,0,0.009597963906801423,2.4980000020000004,0,0,
+alter,0.05,4,28017,True,296.36500005100004,0.006000000000028649,0,0.01371628774265136,3.022999999999996,0,0,
+alter,0.05,5,27892,True,296.36200005100005,0.0030000000000427463,0,0.019496531340832183,6.661178030741996,0,0,
+alter,0.05,6,28170,True,296.359000051,0.0,0,0.014992737277230052,1.1151106302615759,0,0,
+alter,0.05,7,28198,True,296.40500005100006,0.04600000000004911,0,0.010109122843518214,0.7573073268910573,0,0,
+alter,0.05,8,28222,True,296.8641710462666,0.5051709952666101,0,0.01751048623531552,2.716644434680063,0,0,
+alter,0.05,9,28055,True,296.383000051,0.02400000000000091,0,0.0156485564108604,2.8781076651571027,0,0,
+alter,0.05,10,27904,True,296.407000051,0.04800000000000182,0,0.009719790156346646,2.0547521549605943,0,0,
+alter,0.05,11,27952,True,296.411000051,0.051999999999964075,0,0.027961927613087606,1.1877569418686136,0,0,
+alter,0.05,12,28009,True,296.38100005100006,0.022000000000048203,0,0.04307611669324169,5.466000000000015,0,0,
+alter,0.05,13,27901,True,296.37700005100004,0.018000000000029104,0,0.010667224507335121,2.3716661674514743,0,0,
+alter,0.05,14,28230,True,296.89262852092196,0.5336284699219505,0,0.027551600029562563,3.067278248416045,0,0,
+alter,0.05,15,28165,True,296.38100005100006,0.022000000000048203,0,0.05151898830952084,7.5563718174406596,0,0,
+alter,0.05,16,28190,True,298.931000053,2.5720000019999816,0,0.05024985328713967,4.752268401663827,0,0,
+alter,0.05,17,28211,True,296.49500005100003,0.1360000000000241,0,0.013551901473906459,3.8235688433481982,0,0,
+alter,0.05,18,28084,True,296.523000051,0.16399999999998727,0,0.023698555378096023,2.3339999999999996,0,0,
+alter,0.05,19,28340,True,296.369000051,0.009999999999990905,0,0.018038110254838334,1.6427974502848492,0,0,
+alter,0.05,20,27967,True,296.416000051,0.05700000000001637,0,0.013065484075659821,1.0719999999999992,0,0,
+alter,0.05,21,28073,True,296.359000051,0.0,0,0.05580520356064896,4.25258286324312,0,0,
+alter,0.05,22,28004,True,296.47200005100007,0.11300000000005639,0,0.02350406825546683,0.718,0,0,
+alter,0.05,23,28024,True,296.6443665976914,0.28536654669136396,0,0.008356075691471752,0.6935370130130414,0,0,
+alter,0.05,24,28035,True,296.37700005100004,0.018000000000029104,0,0.02044092455808928,0.6240571613030257,0,0,
+alter,0.05,25,27928,True,296.359000051,0.0,0,0.011065463021486855,4.007657776072122,0,0,
+alter,0.05,26,27948,True,296.37900005100005,0.020000000000038654,0,0.025057368913291612,5.476999999999997,0,0,
+alter,0.05,27,28041,True,296.398000051,0.03899999999998727,0,0.01600856134507926,2.0709477403922723,0,0,
+alter,0.05,28,27933,True,296.359000051,0.0,0,0.015522992286362784,2.4313052614036827,0,0,
+alter,0.05,29,28269,True,296.471000051,0.11199999999996635,0,0.049437028348544305,11.407950158763427,0,0,
+alter,0.05,30,28072,True,296.375000051,0.01599999999996271,0,0.014658252743735061,2.372,0,0,
+alter,0.05,31,28158,True,296.368000051,0.009000000000014552,0,0.04224186941444425,5.510616199153901,0,0,
+alter,0.05,32,28103,True,296.42000005100005,0.06100000000003547,0,0.013616123723493325,2.890771092191294,0,0,
+alter,0.05,33,27788,True,296.36300005100003,0.004000000000019099,0,0.01986511207868031,5.420999999999999,0,0,
+alter,0.05,34,28190,True,296.377000051,0.01799999999997226,0,0.016019714538207448,7.636225317301094,0,0,
+alter,0.05,35,27922,True,296.92077932679086,0.5617792757908546,0,0.01019629182090382,0.5878766733035556,0,0,
+alter,0.05,36,28051,True,296.48300005100003,0.12400000000002365,0,0.019817046556544357,1.1617180818487292,0,0,
+alter,0.05,37,27986,True,296.37500005100003,0.016000000000019554,0,0.0145563611190358,3.084981463399174,0,0,
+alter,0.05,38,28206,True,296.380000051,0.021000000000015007,0,0.08737293230336891,6.265656122977962,0,0,
+alter,0.05,39,28334,True,296.390000051,0.03100000000000591,0,0.02093642877379827,6.31992523816027,0,0,
+alter,0.05,40,27946,True,296.391000051,0.031999999999982265,0,0.02095330630623267,5.450999999999993,0,0,
+alter,0.05,41,27998,True,296.614000051,0.25499999999999545,0,0.030982127912211672,3.29587931508064,0,0,
+alter,0.05,42,27912,True,296.359000051,0.0,0,0.018042011282981243,2.566000002000001,0,0,
+alter,0.05,43,27699,True,296.36300005100003,0.004000000000019099,0,0.013044912986040845,1.9520000000000053,0,0,
+alter,0.05,44,28166,True,296.359000051,0.0,0,0.018827135008926573,5.407385529157921,0,0,
+alter,0.05,45,28203,True,296.485000051,0.12599999999997635,0,0.017756765826633922,1.013789172365442,0,0,
+alter,0.05,46,28078,True,296.36300005100003,0.004000000000019099,0,0.021761435078491355,4.000018684313311,0,0,
+alter,0.05,47,28109,True,296.402000051,0.043000000000006366,0,0.017666767903789633,8.341738687630532,0,0,
+alter,0.05,48,28232,True,296.38100005100006,0.022000000000048203,0,0.0368190985148206,8.412283982273856,0,0,
+alter,0.05,49,27740,True,296.36300005100003,0.004000000000019099,0,0.011446313971360297,7.704389895070779,0,0,
+alter,0.05,50,27855,True,296.536000051,0.17699999999996407,0,0.01241059915531317,0.6829999999999998,0,0,
+alter,0.05,51,27853,True,296.465000051,0.10599999999999454,0,0.012015057412449124,1.031000000000006,0,0,
+alter,0.05,52,28094,True,296.36900005100006,0.010000000000047748,0,0.0254951875368983,4.976999999999997,0,0,
+alter,0.05,53,27989,True,296.45100005100005,0.09200000000004138,0,0.012738957848900181,8.014801119590295,0,0,
+alter,0.05,54,28108,True,296.359000051,0.0,0,0.015350573978628932,1.2149999999999999,0,0,
+alter,0.05,55,28132,True,296.359000051,0.0,0,0.02328911174847516,2.4240000020000005,0,0,
+alter,0.05,56,28146,True,296.74281233480144,0.38381228380143284,0,0.014450620809258225,3.5599993847705287,0,0,
+alter,0.05,57,27942,True,296.379000051,0.01999999999998181,0,0.012605414919657386,8.2531211411087,0,0,
+alter,0.05,58,28181,True,296.36300005100003,0.004000000000019099,0,0.01906300471989452,3.8011154336095467,0,0,
+alter,0.05,59,28175,True,296.415000051,0.055999999999983174,0,0.017570326545788804,6.929534123399108,0,0,
+alter,0.05,60,28152,True,296.405000051,0.04599999999999227,0,0.0260347391678376,9.452035710650978,0,0,
+alter,0.05,61,27993,True,296.511000051,0.1519999999999868,0,0.015717271381474014,1.0665824504266146,0,0,
+alter,0.05,62,28294,True,296.397000051,0.038000000000010914,0,0.01319959696854986,0.8545338373966302,0,0,
+alter,0.05,63,27937,True,296.40100005100004,0.04200000000003001,0,0.012428893781748999,2.519468673315963,0,0,
+alter,0.05,64,28277,True,296.407000051,0.04800000000000182,0,0.010690914580255452,0.7390000000000008,0,0,
+alter,0.05,65,28158,True,296.510000051,0.15100000000001046,0,0.012549296269913466,1.0033598088217488,0,0,
+alter,0.05,66,28058,True,296.36500005100004,0.006000000000028649,0,0.01420154576032281,1.1726093756593272,0,0,
+alter,0.05,67,28055,True,296.433000051,0.07400000000001228,0,0.02469331171897315,2.9331264941194846,0,0,
+alter,0.05,68,27932,True,296.36200005100005,0.0030000000000427463,0,0.01428410841039149,3.487760722975601,0,0,
+alter,0.05,69,28241,True,296.37500005100003,0.016000000000019554,0,0.00891909590832875,1.0719999999999992,0,0,
+alter,0.05,70,28503,True,296.359000051,0.0,0,0.03250911107340549,8.279625024851029,0,0,
+alter,0.05,71,27957,True,296.393000051,0.033999999999991815,0,0.021521593622306448,8.499000002000002,0,0,
+alter,0.05,72,27910,True,296.359000051,0.0,0,0.01653188103395161,5.420999999999999,0,0,
+alter,0.05,73,28157,True,296.384000051,0.024999999999977263,0,0.021121484027350968,1.9758325262984533,0,0,
+alter,0.05,74,28084,True,296.36700005100005,0.008000000000038199,0,0.019422818773508585,1.9520000000000053,0,0,
+alter,0.05,75,28181,True,296.359000051,0.0,0,0.027979028516003514,4.47903849971847,0,0,
+alter,0.05,76,28312,True,298.1598877812964,1.800887730296381,0,0.015255407897919097,3.7505797824563176,0,0,
+alter,0.05,77,28023,True,298.6115885992566,2.252588548256597,0,0.049112262949197204,5.7856735407356155,0,0,
+alter,0.05,78,28115,True,296.359000051,0.0,0,0.013303084294086661,3.415497772701084,0,0,
+alter,0.05,79,28300,True,296.359000051,0.0,0,0.02490860013282423,5.005000000000003,0,0,
+alter,0.05,80,28071,True,296.359000051,0.0,0,0.013480120167640478,7.321081030012579,0,0,
+alter,0.05,81,27868,True,296.379000051,0.01999999999998181,0,0.01393499905978026,3.1771329898109713,0,0,
+alter,0.05,82,27823,True,296.380000051,0.021000000000015007,0,0.011516144492280287,1.720758835797621,0,0,
+alter,0.05,83,28200,True,296.8428125080153,0.48381245701528997,0,0.013168011670995525,6.909189550464728,0,0,
+alter,0.05,84,28224,True,296.390000051,0.03100000000000591,0,0.027589416335278314,9.4118041718232,0,0,
+alter,0.05,85,28210,True,296.41000005100005,0.051000000000044565,0,0.077065578457404,7.3732511144076724,0,0,
+alter,0.05,86,28223,True,296.495000051,0.13599999999996726,0,0.0299064661585798,7.314296425775073,0,0,
+alter,0.05,87,28287,True,296.359000051,0.0,0,0.011195750697581578,2.5575422656858144,0,0,
+alter,0.05,88,28052,True,296.36200005100005,0.0030000000000427463,0,0.011751843321885058,5.001660644277653,0,0,
+alter,0.05,89,27910,True,296.443000051,0.08400000000000318,0,0.021973616914111226,6.993247996785215,0,0,
+alter,0.05,90,27830,True,296.37100005100007,0.012000000000057298,0,0.010122099857867793,8.560000002000002,0,0,
+alter,0.05,91,27933,True,296.469000051,0.11000000000001364,0,0.016620438380046676,5.953673746945817,0,0,
+alter,0.05,92,27960,True,296.359000051,0.0,0,0.07395127648512709,9.061247722827808,0,0,
+alter,0.05,93,27912,True,296.517000051,0.15800000000001546,0,0.01363433195260386,5.450999999999993,0,0,
+alter,0.05,94,27894,True,296.383000051,0.02400000000000091,0,0.016375123514399615,8.564000001999998,0,0,
+alter,0.05,95,28126,True,296.36500005100004,0.006000000000028649,0,0.01266261262439954,3.147967612101022,0,0,
+alter,0.05,96,28178,True,296.36500005100004,0.006000000000028649,0,0.020427790219283117,5.571279540494238,0,0,
+alter,0.05,97,28240,True,296.36500005100004,0.006000000000028649,0,0.013129930637518761,0.7680000000000007,0,0,
+alter,0.05,98,27870,True,296.36500005100004,0.006000000000028649,0,0.01630040294211881,6.354340675210125,0,0,
+alter,0.05,99,28018,True,296.36300005100003,0.004000000000019099,0,0.024320478963795168,1.955999999999996,0,0,
+alter,0.1,0,56498,True,296.463000051,0.103999999999985,0,0.0358969556506398,3.785776106459309,0,0,
+alter,0.1,1,55893,True,296.43400005100006,0.07500000000004547,0,0.03737049296314885,5.701503097890729,0,0,
+alter,0.1,2,55958,True,296.41800005100004,0.05900000000002592,0,0.05718485473926974,6.6827040096358346,0,0,
+alter,0.1,3,55943,True,296.7449374710818,0.38593742008180243,0,0.056404785100260015,8.100141433172393,0,0,
+alter,0.1,4,56394,True,296.410000051,0.05099999999998772,0,0.0525057930635373,7.474849403676636,0,0,
+alter,0.1,5,55981,True,297.0204554507511,0.6614553997511052,0,0.08799843260809333,11.806693141098688,0,0,
+alter,0.1,6,56161,True,298.05435236253726,1.695352311537249,0,0.06486811326541035,7.645149624908846,0,0,
+alter,0.1,7,56257,True,296.483000051,0.1239999999999668,0,0.049818766522069007,9.159547643582364,0,0,
+alter,0.1,8,56280,True,296.707000051,0.3480000000000132,0,0.09055515666255445,8.500000001999993,0,0,
+alter,0.1,9,56508,True,296.395000051,0.036000000000001364,0,0.0722797530022785,8.560000002000002,0,0,
+alter,0.1,10,56047,True,296.56400005100005,0.20500000000004093,0,0.0995676126886618,7.431008667331909,0,0,
+alter,0.1,11,56178,True,296.597000051,0.23799999999999955,0,0.06655910133200284,9.707263593534762,0,0,
+alter,0.1,12,56252,True,296.410000051,0.05099999999998772,0,0.04202054793749433,9.023000002,0,0,
+alter,0.1,13,55893,True,296.41800005100004,0.05900000000002592,0,0.05308214576135166,6.089689667753859,0,0,
+alter,0.1,14,56057,True,296.8515405494462,0.4925404984462034,0,0.05142553320655836,6.320508866589346,0,0,
+alter,0.1,15,56171,True,298.357887615261,1.998887564260997,0,0.04266017599849313,7.935689049624273,0,0,
+alter,0.1,16,56390,True,296.504000051,0.1449999999999818,0,0.04041741027164156,8.569000001999996,0,0,
+alter,0.1,17,56105,True,296.381000051,0.02199999999999136,0,0.04111204490851982,7.530176077096847,0,0,
+alter,0.1,18,56313,True,296.44700005100003,0.08800000000002228,0,0.051307894397759055,8.499000002000002,0,0,
+alter,0.1,19,55915,True,296.537000051,0.17799999999999727,0,0.04428801431807048,8.138810194017296,0,0,
+alter,0.1,20,55708,True,296.45100005100005,0.09200000000004138,0,0.045218449575788404,8.070411727290896,0,0,
+alter,0.1,21,56274,True,296.67900005100006,0.32000000000005,0,0.04805068464415489,7.096056514683799,0,0,
+alter,0.1,22,55786,True,296.369000051,0.009999999999990905,0,0.05176486188771635,7.781074904822617,0,0,
+alter,0.1,23,56031,True,296.470000051,0.11099999999999,0,0.05173477000674606,4.78200334872281,0,0,
+alter,0.1,24,56039,True,297.63260227288197,1.2736022218819585,0,0.05486384749357486,6.246696112555927,0,0,
+alter,0.1,25,56377,True,296.856099021384,0.49709897038400186,0,0.16868771521815917,16.261366845416156,0,0,
+alter,0.1,26,56291,True,296.473000051,0.1139999999999759,0,0.0697430302236363,7.594111829625881,0,0,
+alter,0.1,27,56239,True,296.37500005100003,0.016000000000019554,0,0.04861708435738144,6.398340355034037,0,0,
+alter,0.1,28,56082,True,296.7272994618331,0.36829941083311724,0,0.03082277983174954,5.450999999999993,0,0,
+alter,0.1,29,56139,True,296.359000051,0.0,0,0.047441483128240904,8.560000002000002,0,0,
+alter,0.1,30,56046,True,296.395000051,0.036000000000001364,0,0.07188583949020849,7.356494893197542,0,0,
+alter,0.1,31,55566,True,296.53100005100004,0.17200000000002547,0,0.058471256405866145,6.431875277284721,0,0,
+alter,0.1,32,55513,True,296.43800005099996,0.07899999999995089,0,0.08391279401090464,8.809134991620091,0,0,
+alter,0.1,33,56342,True,296.53500005100005,0.17600000000004457,0,0.07519773435993608,4.37651089243996,0,0,
+alter,0.1,34,56091,True,296.50900005100004,0.1500000000000341,0,0.034225960859107014,8.500000001999997,0,0,
+alter,0.1,35,56084,True,296.418000051,0.05899999999996908,0,0.05618073595795389,9.397117343624068,0,0,
+alter,0.1,36,55846,True,296.80886503270096,0.449864981700955,0,0.04477473247653758,7.673259812213523,0,0,
+alter,0.1,37,55601,True,296.359000051,0.0,0,0.05418868595632446,6.085054677432755,0,0,
+alter,0.1,38,55745,True,296.498000051,0.13900000000001,0,0.054458108915228336,5.506636994225925,0,0,
+alter,0.1,39,56460,True,296.556000051,0.19700000000000273,0,0.0468860382709144,8.564000002000007,0,0,
+alter,0.1,40,56060,True,296.7846486615322,0.4256486105321642,0,0.07039066165487023,4.294332612009729,0,0,
+alter,0.1,41,56559,True,297.02080104000527,0.6618009890052576,0,0.037662675529248985,7.302033610537752,0,0,
+alter,0.1,42,56054,True,296.417000051,0.057999999999992724,0,0.04189669316403355,5.420999999999999,0,0,
+alter,0.1,43,55748,True,298.92183499537254,2.5628349443725256,0,0.064851194885996,9.026112261714601,0,0,
+alter,0.1,44,56051,True,296.37500005100003,0.016000000000019554,0,0.1422561070413797,9.868564886359238,0,0,
+alter,0.1,45,56055,True,296.55500005100004,0.19600000000002638,0,0.06078883616717806,8.656385687951882,0,0,
+alter,0.1,46,55953,True,296.446000051,0.08699999999998909,0,0.04137863317987734,8.022999018449227,0,0,
+alter,0.1,47,55894,True,296.45900005100003,0.10000000000002274,0,0.10873904942810485,6.266422344105337,0,0,
+alter,0.1,48,55917,True,296.486000051,0.12700000000000955,0,0.0342284741832815,7.023358800916512,0,0,
+alter,0.1,49,56038,True,296.7731245511977,0.4141245001977154,0,0.07309012682058388,8.726857664250332,0,0,
+alter,0.1,50,55902,True,296.49000005100004,0.13100000000002865,0,0.06057086228002901,8.560000002000002,0,0,
+alter,0.1,51,56124,True,296.456000051,0.09699999999997999,0,0.038407158493366664,3.628885432460571,0,0,
+alter,0.1,52,56379,True,296.46200005099996,0.1029999999999518,0,0.0602002708127365,7.286201255128017,0,0,
+alter,0.1,53,55939,True,297.57198418984643,1.2129841388464229,0,0.06800410829599932,8.911943890910976,0,0,
+alter,0.1,54,55689,True,296.497000051,0.1379999999999768,0,0.045799823539158485,8.990982364898422,0,0,
+alter,0.1,55,55953,True,296.75701909414965,0.3980190431496453,0,0.10356666809272251,10.488805916763553,0,0,
+alter,0.1,56,55957,True,296.547000051,0.18799999999998818,0,0.027009922999320805,5.779736859377865,0,0,
+alter,0.1,57,55670,True,296.8113074990294,0.45230744802938716,0,0.08022674930764552,9.270926993461444,0,0,
+alter,0.1,58,56166,True,296.388000051,0.028999999999996362,0,0.05618503284581567,9.327157951814659,0,0,
+alter,0.1,59,56171,True,296.74700005100004,0.38800000000003365,0,0.061884215828879645,8.721922878908174,0,0,
+alter,0.1,60,55926,True,296.407000051,0.04800000000000182,0,0.0388690027490249,9.571279423396938,0,0,
+alter,0.1,61,55981,True,296.388000051,0.028999999999996362,0,0.062394695338124,7.499299443970166,0,0,
+alter,0.1,62,56228,True,296.70333711622516,0.3443370652251474,0,0.03140741581186616,5.010517216681123,0,0,
+alter,0.1,63,55899,True,296.43000005100004,0.07100000000002638,0,0.04698572592741275,4.154451705892896,0,0,
+alter,0.1,64,56184,True,296.43500005100003,0.07600000000002183,0,0.03756085072303505,8.332991572826653,0,0,
+alter,0.1,65,56224,True,296.428000051,0.06900000000001683,0,0.09936134717758335,9.746442860766273,0,0,
+alter,0.1,66,55860,True,296.9223495042275,0.5633494532274881,0,0.06948749622571349,8.196158981802668,0,0,
+alter,0.1,67,55627,True,296.359000051,0.0,0,0.03783611115974269,9.166391107061715,0,0,
+alter,0.1,68,55983,True,297.62844303449737,1.2694429834973562,0,0.056273562863865374,5.429000000000002,0,0,
+alter,0.1,69,55818,True,296.89476741690027,0.5357673659002558,0,0.049560877045198404,8.509000001999986,0,0,
+alter,0.1,70,56246,True,296.476000051,0.11700000000001864,0,0.052748557592527626,4.795999999999999,0,0,
+alter,0.1,71,56081,True,296.70056713926976,0.34156708826975546,0,0.06341683530665404,13.261936291959728,0,0,
+alter,0.1,72,55864,True,298.98600005300005,2.6270000020000452,0,0.10212609819553481,10.313242547881913,0,0,
+alter,0.1,73,55808,True,296.385000051,0.02600000000001046,0,0.05955448863931596,6.77403898599756,0,0,
+alter,0.1,74,56153,True,296.49700005100004,0.13800000000003365,0,0.050498600423382084,8.531000001999995,0,0,
+alter,0.1,75,56149,True,297.05745869232663,0.6984586413266243,0,0.08607065684470146,9.01088182270756,0,0,
+alter,0.1,76,56140,True,296.39900005100003,0.040000000000020464,0,0.05654180790386692,6.4332866011642835,0,0,
+alter,0.1,77,56042,True,296.6067219365223,0.24772188552231,0,0.054568224690356854,5.709618964970275,0,0,
+alter,0.1,78,55840,True,296.76890124158484,0.4099011905848329,0,0.06443329416701536,3.980513461972187,0,0,
+alter,0.1,79,55828,True,296.44900005100004,0.09000000000003183,0,0.08704552973269702,9.018808565837347,0,0,
+alter,0.1,80,56285,True,299.36599061482394,3.0069905638239334,0,0.08764150039974164,2.674396723790867,0,0,
+alter,0.1,81,56221,True,296.39900005100003,0.040000000000020464,0,0.04749583754795798,8.129786786617231,0,0,
+alter,0.1,82,56295,True,296.61744025373434,0.25844020273433443,0,0.031211969847233043,2.8289455344644874,0,0,
+alter,0.1,83,56050,True,298.5273326736389,2.1683326226389,0,0.06724363263194234,6.319644135953997,0,0,
+alter,0.1,84,55937,True,296.9494560184667,0.5904559674667098,0,0.2557427084517737,7.448858341655175,0,0,
+alter,0.1,85,55885,True,296.44600005100006,0.08700000000004593,0,0.06192894656251552,8.521000001999994,0,0,
+alter,0.1,86,55971,True,297.7522889000627,1.3932888490626851,0,0.05508962380791553,8.544000002000004,0,0,
+alter,0.1,87,56181,True,296.8392385755966,0.48023852459658656,0,0.14826326990492658,16.028389612585812,0,0,
+alter,0.1,88,55761,True,296.79461881232476,0.4356187613247471,0,0.042592424432363385,5.420999999999999,0,0,
+alter,0.1,89,56131,True,296.383000051,0.02400000000000091,0,0.061293639680886455,8.829000002000004,0,0,
+alter,0.1,90,56067,True,296.9038020457238,0.5448019947237981,0,0.18803982310239545,13.516768215890416,0,0,
+alter,0.1,91,56423,True,296.93880270284814,0.5798026518481265,0,0.0702983537455061,8.504000002000002,0,0,
+alter,0.1,92,56193,True,296.79614663253585,0.43714658153584196,0,0.12189840742222725,10.53969650469886,0,0,
+alter,0.1,93,55833,True,296.521000051,0.16199999999997772,0,0.037368083832533885,7.535746629346317,0,0,
+alter,0.1,94,55662,True,296.465000051,0.10599999999999454,0,0.1536252532521482,8.902744143683172,0,0,
+alter,0.1,95,55685,True,297.01094827301915,0.6519482220191435,0,0.04672976864190231,4.562431453597853,0,0,
+alter,0.1,96,56722,True,296.457000051,0.09800000000001319,0,0.056261761117196996,8.560000002000002,0,0,
+alter,0.1,97,56095,True,296.58600005100004,0.2270000000000323,0,0.045301984386105276,7.194237945893541,0,0,
+alter,0.1,98,55961,True,296.41600005099997,0.05699999999995953,0,0.03217319088942989,8.530000001999994,0,0,
+alter,0.1,99,56261,True,298.962000053,2.6030000019999875,0,0.07095988177081942,8.597000001999998,0,0,
+alter,0.2,0,111533,True,299.86406796667956,3.505067915679547,0,0.35032037532586635,18.212663827021736,0,0,
+alter,0.2,1,111680,True,297.8074564434993,1.4484563924992813,0,0.30982237584403727,9.39007637139862,0,0,
+alter,0.2,2,112381,True,299.16700005300004,2.8080000020000284,0,0.4212700522603646,14.179551995757635,0,0,
+alter,0.2,3,112278,True,297.71067282035443,1.3516727693544226,0,0.20791121160263296,9.047697226969376,0,0,
+alter,0.2,4,112136,True,298.52804562260854,2.1690455716085353,0,0.17327505812256527,8.663732465034599,0,0,
+alter,0.2,5,112641,True,296.8754865385293,0.5164864875292778,0,0.24142794830532388,8.830994877084272,0,0,
+alter,0.2,6,111977,True,299.6711799815229,3.312179930522916,0,0.3867746212630136,14.214594445790699,0,0,
+alter,0.2,7,112066,True,296.576000051,0.21699999999998454,0,0.3045358596807503,9.110157220030906,0,0,
+alter,0.2,8,112178,True,296.6690653307409,0.31006527974091114,0,0.259103439007401,13.575510303948313,0,0,
+alter,0.2,9,112490,True,296.69400005100005,0.3350000000000364,0,0.24834135717119016,11.041124218583274,0,0,
+alter,0.2,10,112339,True,299.07105064394733,2.712050592947321,0,0.28251683592991744,11.861018170811374,0,0,
+alter,0.2,11,112638,True,296.838476310619,0.4794762596189912,0,0.28061321490808094,10.199367080452532,0,0,
+alter,0.2,12,112359,True,298.3766558472215,2.0176557962215043,0,0.2281786999887425,9.570000002,0,0,
+alter,0.2,13,112136,True,296.5480000510001,0.18900000000007822,0,0.31919148050315715,9.643930420170651,0,0,
+alter,0.2,14,111681,True,297.38204006286134,1.023040011861326,0,0.2769255350846426,11.721500946863813,0,0,
+alter,0.2,15,112309,True,300.40091286290055,4.041912811900545,0,0.3247165379579863,9.173216194371083,0,0,
+alter,0.2,16,112123,True,296.594000051,0.23500000000001364,0,0.2872113133675462,9.406363056970662,0,0,
+alter,0.2,17,112119,True,297.8576137034455,1.4986136524454992,0,0.17846445332043956,12.473474995185747,0,0,
+alter,0.2,18,112050,True,298.268255626648,1.9092555756479896,0,0.3175945493547223,10.480604608081023,0,0,
+alter,0.2,19,112526,True,297.9681293390961,1.609129288096085,0,0.18139445440660606,9.896405754975536,0,0,
+alter,0.2,20,112701,True,296.48300005100003,0.12400000000002365,0,0.26865883064496177,9.16623297530591,0,0,
+alter,0.2,21,112578,True,297.01455174714727,0.6555516961472563,0,0.26480781170313994,13.314309332537931,0,0,
+alter,0.2,22,112802,True,297.22907717123377,0.8700771202337592,0,0.1657213068109476,8.326593956653976,0,0,
+alter,0.2,23,112274,True,297.64178101017336,1.2827809591733512,0,0.23250838873535684,10.451606758130815,0,0,
+alter,0.2,24,112011,True,296.46300005100005,0.10400000000004184,0,0.29334999464059136,12.109078540088642,0,0,
+alter,0.2,25,112152,True,297.0038185050919,0.644818454091876,0,0.15192755204636765,8.524000001999994,0,0,
+alter,0.2,26,112315,True,297.87015559396184,1.5111555429618306,0,0.2527972607245373,9.302224471400283,0,0,
+alter,0.2,27,111946,True,296.692000051,0.33299999999997,0,0.275338069173727,9.10751031209248,0,0,
+alter,0.2,28,112251,True,297.4177539761043,1.05875392510427,0,0.2605232657618699,11.461024946700263,0,0,
+alter,0.2,29,112149,True,297.2172051277987,0.8582050767986971,0,0.42711070021521885,14.754257170081615,0,0,
+alter,0.2,30,112297,True,299.18600005300004,2.827000002000034,0,0.21128685315292983,9.462607821700953,0,0,
+alter,0.2,31,112000,True,296.611000051,0.25200000000000955,0,0.29224715826789593,8.58700000200001,0,0,
+alter,0.2,32,112358,True,299.5502287922099,3.1912287412098976,0,0.30140190764440006,12.522443932171214,0,0,
+alter,0.2,33,112038,True,296.462000051,0.10300000000000864,0,0.16100593379838016,6.8742751776950115,0,0,
+alter,0.2,34,112074,True,296.85300889017776,0.4940088391777522,0,0.2718634604766741,9.746684772304715,0,0,
+alter,0.2,35,112378,True,297.6663763202698,1.3073762692698097,0,0.15233752725284805,8.53000000199999,0,0,
+alter,0.2,36,111833,True,296.55500005100004,0.19600000000002638,0,0.16904058732753272,9.081794924944788,0,0,
+alter,0.2,37,112398,True,298.2807506242441,1.9217505732440827,0,0.3053203370448447,14.1190817913267,0,0,
+alter,0.2,38,112450,True,298.25043755873304,1.8914375077330305,0,0.31568633421719056,9.887243903620899,0,0,
+alter,0.2,39,112577,True,296.59100005100004,0.23200000000002774,0,0.3499177884829458,10.349359167768988,0,0,
+alter,0.2,40,112008,True,296.486000051,0.12700000000000955,0,0.13377717054123567,8.737247302351228,0,0,
+alter,0.2,41,112479,True,300.76926047347456,4.4102604224745505,0,0.1404545057569578,9.496380802449456,0,0,
+alter,0.2,42,112304,True,297.35506824618835,0.996068195188343,0,0.3300955857180248,9.169265804335375,0,0,
+alter,0.2,43,112445,True,296.599000051,0.2400000000000091,0,0.23652437231051743,12.943554595132575,0,0,
+alter,0.2,44,112252,True,297.3974562623512,1.0384562113512175,0,0.2126426142406464,11.264703282944012,0,0,
+alter,0.2,45,112643,True,297.2422610973674,0.8832610463674087,0,0.275648243743364,13.72135228694917,0,0,
+alter,0.2,46,112270,True,297.3272433805295,0.9682433295295141,0,0.1908570145669875,9.830397506359375,0,0,
+alter,0.2,47,112184,True,299.1418733053913,2.7828732543912906,0,0.33724254971396145,9.982767207780618,0,0,
+alter,0.2,48,112439,True,297.00226626210787,0.6432662111078571,0,0.24505724062828996,13.450578948717364,0,0,
+alter,0.2,49,112141,True,300.36534687844375,4.0063468274437355,0,0.3792719953622869,12.806890615300311,0,0,
+alter,0.2,50,111969,True,297.5536163036281,1.194616252628066,0,0.2811137647933673,12.087312167624802,0,0,
+alter,0.2,51,111665,True,299.56410387880914,3.2051038278091255,0,0.28687790054513257,11.116584772669349,0,0,
+alter,0.2,52,112572,True,297.0324731722065,0.6734731212064844,0,0.25234307346900825,9.525159873680849,0,0,
+alter,0.2,53,112129,True,297.0650253226795,0.7060252716794935,0,0.2927520879697064,9.558156665230658,0,0,
+alter,0.2,54,112215,True,297.06806104205486,0.7090609910548551,0,0.2081312339255335,9.399767400536053,0,0,
+alter,0.2,55,112555,True,296.523000051,0.16399999999998727,0,0.2799077899342964,9.433119825521956,0,0,
+alter,0.2,56,111699,True,296.72700005100006,0.36800000000005184,0,0.20913465899096384,8.781341710605187,0,0,
+alter,0.2,57,112292,True,296.82528221071567,0.4662821597156608,0,0.1972265117331334,9.614249461288225,0,0,
+alter,0.2,58,112335,True,296.8751880754706,0.5161880244705799,0,0.1425677767002649,9.617701361153728,0,0,
+alter,0.2,59,111985,True,298.92283124756756,2.5638311965675484,0,0.29685838625133937,14.58398816938486,0,0,
+alter,0.2,60,112252,True,296.7502695531469,0.3912695021468835,0,0.18437870567517245,8.922924162207174,0,0,
+alter,0.2,61,112627,True,296.63844086065416,0.2794408096541474,0,0.2467960312631863,17.14654427159745,0,0,
+alter,0.2,62,111821,True,296.974000051,0.6150000000000091,0,0.26559530644072293,10.942274364862671,0,0,
+alter,0.2,63,111810,True,296.565000051,0.20600000000001728,0,0.14887324196689014,9.427081792061895,0,0,
+alter,0.2,64,111593,True,296.494000051,0.1349999999999909,0,0.35396206483398857,11.688074915930962,0,0,
+alter,0.2,65,112060,True,296.467000051,0.10800000000000409,0,0.2150743533533503,8.752000002000003,0,0,
+alter,0.2,66,112309,True,299.9517013110263,3.592701260026274,0,0.22877698494107152,9.080312242094372,0,0,
+alter,0.2,67,112222,True,299.0672418152445,2.7082417642444625,0,0.26674519453780143,11.500389931832437,0,0,
+alter,0.2,68,112145,True,296.72800005100004,0.3690000000000282,0,0.42584576984383715,14.203758520678726,0,0,
+alter,0.2,69,112135,True,296.427000051,0.06799999999998363,0,0.21836601430182762,8.894800687756472,0,0,
+alter,0.2,70,112133,True,297.1103037519629,0.7513037009628647,0,0.2746297393296753,9.18563218419095,0,0,
+alter,0.2,71,112417,True,298.6361933140249,2.2771932630249125,0,0.26014056942402625,8.746000001999995,0,0,
+alter,0.2,72,112443,True,297.0129305616079,0.6539305106078928,0,0.3378366888670321,11.796025601503565,0,0,
+alter,0.2,73,112158,True,300.5509580678765,4.19195801687647,0,0.32359322689842207,15.200835565844109,0,0,
+alter,0.2,74,112085,True,296.58900005099997,0.22999999999996135,0,0.18101850012235532,10.00590052795096,0,0,
+alter,0.2,75,112116,True,297.2191493228726,0.8601492718726149,0,0.20154321938413097,7.667836157986407,0,0,
+alter,0.2,76,112525,True,296.67600005099996,0.31699999999995043,0,0.20237521944740886,10.867953922608045,0,0,
+alter,0.2,77,112393,True,299.1452184244733,2.7862183734732753,0,0.23081292052463842,11.897594393094266,0,0,
+alter,0.2,78,112023,True,297.03457997298267,0.6755799219826599,0,0.2517362960913987,12.324460268487663,0,0,
+alter,0.2,79,112172,True,296.43700005100004,0.07800000000003138,0,0.19348985743116906,7.785038692314103,0,0,
+alter,0.2,80,112446,True,299.3864605160896,3.0274604650895753,0,0.23470174673826172,13.00315744848784,0,0,
+alter,0.2,81,111857,True,296.715000051,0.35599999999999454,0,0.1895060965308099,9.141585740791587,0,0,
+alter,0.2,82,111585,True,297.1016464953883,0.7426464443882992,0,0.30868501619183447,10.678653007368396,0,0,
+alter,0.2,83,111968,True,299.5556198022869,3.196619751286903,0,0.15295005060098554,8.634000002,0,0,
+alter,0.2,84,112303,True,300.56469164190537,4.20569159090536,0,0.21579307284110766,10.756724995427398,0,0,
+alter,0.2,85,111849,True,296.996688887792,0.6376888367919946,0,0.3186835808445574,11.42601809201824,0,0,
+alter,0.2,86,112591,True,296.81929688523195,0.46029683423194,0,0.19394815200010299,11.527445683759794,0,0,
+alter,0.2,87,112013,True,296.473000051,0.1139999999999759,0,0.16468481110281502,7.753267568769168,0,0,
+alter,0.2,88,111922,True,296.40400005099997,0.04499999999995907,0,0.1815757167535228,8.525000002000013,0,0,
+alter,0.2,89,112470,True,299.8187226920794,3.459722641079395,0,0.2208550777956922,9.695954148717192,0,0,
+alter,0.2,90,112102,True,296.88073023868543,0.5217301876854208,0,0.2456117286110069,8.557013622178971,0,0,
+alter,0.2,91,111838,True,296.436000051,0.07699999999999818,0,0.25695811546092334,10.276924542216229,0,0,
+alter,0.2,92,112117,True,300.75478710590914,4.395787054909135,0,0.24638371662354877,11.21520542870833,0,0,
+alter,0.2,93,112390,True,297.9803421246036,1.6213420736036142,0,0.21050864807032368,14.894595434826556,0,0,
+alter,0.2,94,112230,True,298.2993828145512,1.940382763551213,0,0.24430985579301395,9.597033281147375,0,0,
+alter,0.2,95,112381,True,296.486000051,0.12700000000000955,0,0.21672958623346392,9.480223729705383,0,0,
+alter,0.2,96,112335,True,298.1546089973403,1.7956089463402805,0,0.24067432325761834,11.491594087813084,0,0,
+alter,0.2,97,112313,True,296.8492278525551,0.49022780155507917,0,0.2644477846333034,9.847798766457295,0,0,
+alter,0.2,98,112135,True,296.554000051,0.19499999999999318,0,0.18766929284866227,13.782511999081898,0,0,
+alter,0.2,99,112279,True,297.45213883396366,1.0931387829636492,0,0.4901304809765662,15.170129222302059,0,0,
+alter,0.3,0,167975,True,297.4171095439804,1.0581094929804067,0,0.6559417623810226,14.357392185991344,0,0,
+alter,0.3,1,168045,True,301.69874690343204,5.339746852432029,0,0.6813876627597265,13.966000002000008,0,0,
+alter,0.3,2,168186,True,297.97849585737714,1.619495806377131,0,0.6771755875635266,11.559622587076536,0,0,
+alter,0.3,3,168012,True,298.2122445886949,1.8532445376948772,0,0.5720953609366031,13.66657240422478,0,0,
+alter,0.3,4,167858,True,299.16473228189636,2.8057322308963535,0,0.6814596044385786,13.676512150636434,0,0,
+alter,0.3,5,168327,True,297.1890235848246,0.8300235338246011,0,0.6142614308359521,15.9425760398688,0,0,
+alter,0.3,6,168286,True,298.401494675886,2.0424946248859897,0,0.5335494938317606,14.607223707207368,0,0,
+alter,0.3,7,168237,True,298.52707209892566,2.168072047925648,0,0.7031821643994134,17.0966097463417,0,0,
+alter,0.3,8,167765,True,297.19091458642964,0.8319145354296325,0,0.37239797096725985,12.880155161289487,0,0,
+alter,0.3,9,168051,True,296.7754904248468,0.4164903738467842,0,0.5233959753602719,12.773369249086155,0,0,
+alter,0.3,10,169003,True,300.1212486752137,3.762248624213669,0,0.6817198645655227,13.05660315102162,0,0,
+alter,0.3,11,168051,True,298.581960317873,2.222960266872974,0,0.7633157578419917,23.025794863285483,0,0,
+alter,0.3,12,168735,True,298.53627786492933,2.1772778139293223,0,0.5926250650885257,15.432560861374945,0,0,
+alter,0.3,13,168505,True,297.6035290727085,1.2445290217085017,0,0.6097263654342212,15.058451328643542,0,0,
+alter,0.3,14,168537,True,298.04312323185843,1.6841231808584212,0,0.586672060857171,16.51973859538912,0,0,
+alter,0.3,15,167936,True,299.6773225577088,3.318322506708796,0,0.6257756988015771,17.63199228526902,0,0,
+alter,0.3,16,167794,True,297.1403672201178,0.7813671691178001,0,0.5127684723706435,12.958680049925015,0,0,
+alter,0.3,17,167850,True,297.0175510033761,0.6585509523761175,0,0.45691210312532826,15.316424958957,0,0,
+alter,0.3,18,167828,True,300.6775342046471,4.318534153647079,0,0.6357856024198287,12.361082994053817,0,0,
+alter,0.3,19,168287,True,299.53370045529067,3.174700404290661,0,0.47991608488941373,10.213620400191338,0,0,
+alter,0.3,20,167932,True,297.1573212430448,0.7983211920447957,0,0.697440546632989,14.305198871033383,0,0,
+alter,0.3,21,168645,True,296.9272208555277,0.568220804527698,0,0.6442924193303817,14.75398467812471,0,0,
+alter,0.3,22,168618,True,301.0882696518069,4.7292696008069015,0,0.8483902659761495,17.901012986764727,0,0,
+alter,0.3,23,168848,True,297.6316446732646,1.272644622264579,0,0.7351897789433427,14.940878801801663,0,0,
+alter,0.3,24,168317,True,298.33890943905635,1.9799093880563419,0,0.700898489254133,18.208439083558268,0,0,
+alter,0.3,25,167622,True,303.26251921987256,6.903519168872549,0,0.6970519921344994,18.37507924225175,0,0,
+alter,0.3,26,168332,True,297.15271572942015,0.793715678420142,0,0.6277318283394823,13.7975859889109,0,0,
+alter,0.3,27,168315,True,300.20819311167725,3.849193060677237,0,0.6730028317641594,17.758117577644057,0,0,
+alter,0.3,28,168360,True,300.08949678818635,3.7304967371863427,0,0.564883588764878,17.89576507366076,0,0,
+alter,0.3,29,168056,True,297.62727064100665,1.2682705900066367,0,0.6951142361473289,15.636415760590264,0,0,
+alter,0.3,30,168360,True,297.86117855748813,1.5021785064881215,0,0.7526765181282151,15.778703159738022,0,0,
+alter,0.3,31,168168,True,299.24726096997534,2.888260918975334,0,0.5046371352110759,9.782001905097982,0,0,
+alter,0.3,32,168130,True,299.64533695310286,3.286336902102846,0,0.8089448266920951,16.70312842297436,0,0,
+alter,0.3,33,168071,True,300.46891804807393,4.1099179970739215,0,0.7310264365829952,14.596557119534246,0,0,
+alter,0.3,34,168107,True,301.00045208902577,4.641452038025761,0,0.7261749175294684,17.26240002599225,0,0,
+alter,0.3,35,168598,True,297.49144014378936,1.132440092789352,0,0.7750077540169656,17.007387545627466,0,0,
+alter,0.3,36,168430,True,298.232999162953,1.873999111952969,0,0.5920386345342177,14.30315832460741,0,0,
+alter,0.3,37,168459,True,297.70924042608374,1.3502403750837288,0,0.7154886306349426,15.328135395240757,0,0,
+alter,0.3,38,168199,True,298.4157290524458,2.056729001445774,0,0.4835037291277607,11.547918893227596,0,0,
+alter,0.3,39,167556,True,300.318214676562,3.9592146255619696,0,0.5907139929482302,19.571812483849328,0,0,
+alter,0.3,40,168276,True,298.5282697721059,2.169269721105877,0,0.488276713282712,12.62934182185382,0,0,
+alter,0.3,41,168518,True,300.48116777568714,4.122167724687131,0,0.5678036759208619,12.64024463087446,0,0,
+alter,0.3,42,168606,True,297.8172827846912,1.4582827336911919,0,0.5713143062894849,16.9052280145798,0,0,
+alter,0.3,43,167999,True,299.30133608093666,2.942336029936655,0,0.5192131911282548,11.281139145915894,0,0,
+alter,0.3,44,168064,True,296.8721346576168,0.5131346066168021,0,0.4616940452504901,14.013234764996056,0,0,
+alter,0.3,45,167996,True,297.58415855650776,1.2251585055077499,0,0.45431424975800344,16.789444208618,0,0,
+alter,0.3,46,167956,True,301.9565086026942,5.5975085516942045,0,0.6451266240225837,14.01326525179421,0,0,
+alter,0.3,47,168054,True,298.03897984216553,1.6799797911655219,0,0.5464247597466964,18.079158358429307,0,0,
+alter,0.3,48,168333,True,299.60738457442255,3.248384523422544,0,0.6528115096352776,17.013646314416743,0,0,
+alter,0.3,49,168423,True,296.77378494820914,0.41478489720913103,0,0.9322602673896648,15.817252902453781,0,0,
+alter,0.3,50,168294,True,298.18995373681565,1.8309536858156434,0,0.7938421055729189,14.842068140930962,0,0,
+alter,0.3,51,168243,True,298.1221956855348,1.7631956345347817,0,0.5862777824155005,13.574073550397507,0,0,
+alter,0.3,52,168135,True,296.8274437594621,0.4684437084620754,0,0.6445256237278947,18.364200914962893,0,0,
+alter,0.3,53,168195,True,297.4832986082718,1.1242985572717998,0,0.8115630689900033,13.849154792051142,0,0,
+alter,0.3,54,168395,True,298.0093248405731,1.6503247895730624,0,0.5559073685038874,10.473338676042626,0,0,
+alter,0.3,55,167740,True,299.03793469868333,2.6789346476833202,0,0.61262057691612,15.0894002136681,0,0,
+alter,0.3,56,167998,True,297.1403439061686,0.7813438551685863,0,0.7489403432894671,13.649350372930193,0,0,
+alter,0.3,57,168339,True,300.7453904102209,4.386390359220911,0,0.6773482328823358,14.216311934504944,0,0,
+alter,0.3,58,167983,True,299.31512754061913,2.9561274896191208,0,0.7620444455445744,18.710445149071717,0,0,
+alter,0.3,59,167889,True,296.64100005099993,0.2819999999999254,0,0.5201749915566873,12.943297169216144,0,0,
+alter,0.3,60,168125,True,297.88078774083124,1.5217876898312284,0,0.4374657753731972,13.345150975926728,0,0,
+alter,0.3,61,168052,True,297.29548971491903,0.9364896639190192,0,0.577134991287453,12.999727687926665,0,0,
+alter,0.3,62,168192,True,296.516000051,0.15699999999998226,0,0.5530460533310886,14.992341291070495,0,0,
+alter,0.3,63,167917,True,296.55900005100006,0.20000000000004547,0,0.46761124628069406,17.76052865749139,0,0,
+alter,0.3,64,168180,True,301.1090458817718,4.750045830771796,0,0.6426895457001763,14.5143987305947,0,0,
+alter,0.3,65,167974,True,296.8007387112266,0.4417386602265765,0,0.7013917289368596,16.45333544025044,0,0,
+alter,0.3,66,167730,True,298.0504431253148,1.6914430743148046,0,0.5965685748793588,17.727690778524845,0,0,
+alter,0.3,67,168447,True,300.0488220066567,3.6898219556566687,0,0.6591730323377368,13.632000002000005,0,0,
+alter,0.3,68,168795,True,298.73954593992846,2.3805458889284523,0,0.5534985822001481,15.544365294137112,0,0,
+alter,0.3,69,167826,True,298.0028985709054,1.643898519905406,0,0.5375445365432185,15.187213783313812,0,0,
+alter,0.3,70,168375,True,297.2342820601058,0.8752820091057743,0,0.5358165483332544,14.47107698685366,0,0,
+alter,0.3,71,168257,True,297.3455057155304,0.986505664530398,0,0.5039859641294588,13.190545885326472,0,0,
+alter,0.3,72,168189,True,299.36499976762633,3.00599971662632,0,0.5970450649028686,13.60205866107204,0,0,
+alter,0.3,73,167810,True,302.8868011444262,6.527801093426206,0,0.6216171386892982,16.799567341407965,0,0,
+alter,0.3,74,168502,True,298.46964748905486,2.1106474380548548,0,0.5238449849350995,9.996567803971772,0,0,
+alter,0.3,75,167922,True,297.2887561032403,0.9297560522402932,0,0.4387198053707535,11.903246434500879,0,0,
+alter,0.3,76,168175,True,296.80224445205357,0.4432444010535619,0,0.6262015186589167,17.997659233792785,0,0,
+alter,0.3,77,168226,True,297.79286502967915,1.4338649786791393,0,0.5061499624069775,13.49531002470555,0,0,
+alter,0.3,78,168296,True,298.41313206706894,2.054132016068934,0,0.9265795583408839,17.11857562749454,0,0,
+alter,0.3,79,168690,True,297.95826053772913,1.599260486729122,0,0.7800256081340998,15.397674710419842,0,0,
+alter,0.3,80,168496,True,297.1677736813502,0.8087736303501742,0,0.7238831917389897,17.956198563593535,0,0,
+alter,0.3,81,168205,True,300.5051159774348,4.146115926434788,0,0.5271752106891137,17.454258421402773,0,0,
+alter,0.3,82,167914,True,297.85894421940935,1.4999441684093426,0,0.6804015426760449,13.209447166714497,0,0,
+alter,0.3,83,168563,True,299.04279824246817,2.6837981914681563,0,0.6847760840104202,14.162580249418376,0,0,
+alter,0.3,84,168493,True,297.84108563784247,1.4820855868424587,0,0.6178904699347996,15.004761949550023,0,0,
+alter,0.3,85,168234,True,298.8368473134905,2.4778472624905135,0,0.66042010300279,16.921770164129995,0,0,
+alter,0.3,86,167929,True,297.781612563334,1.4226125123340125,0,0.7960039652159052,15.271974882456039,0,0,
+alter,0.3,87,167977,True,298.1946731414408,1.835673090440764,0,0.5697826015937546,12.932539881301754,0,0,
+alter,0.3,88,167777,True,297.5629354694024,1.2039354184024091,0,0.8516832808532298,15.806352185640954,0,0,
+alter,0.3,89,168333,True,303.9231038730552,7.564103822055188,0,0.6992204132005865,14.60867894730761,0,0,
+alter,0.3,90,167806,True,304.14147208795015,7.782472036950139,0,0.8911373996499198,17.099352875591812,0,0,
+alter,0.3,91,167953,True,303.253086441314,6.894086390313987,0,0.7890373473111824,17.5661581453871,0,0,
+alter,0.3,92,167980,True,300.291646097057,3.932646046057016,0,0.6451621653830881,14.474250086806364,0,0,
+alter,0.3,93,168332,True,298.321115496849,1.9621154458490082,0,0.5854478966707265,14.993425232161663,0,0,
+alter,0.3,94,168093,True,299.08839130118497,2.7293912501849604,0,0.662948546875555,11.720607261299136,0,0,
+alter,0.3,95,168206,True,297.55711429071647,1.1981142397164604,0,0.6152079460195279,13.025136167008029,0,0,
+alter,0.3,96,167963,True,298.64561379974947,2.2866137487494598,0,0.4982944266137879,12.86234891173153,0,0,
+alter,0.3,97,168739,True,296.87097684958013,0.5119767985801218,0,0.707260442133608,12.464492214735131,0,0,
+alter,0.3,98,168378,True,296.9170084446883,0.5580083936882829,0,0.5569275555972226,12.312567092549152,0,0,
+alter,0.3,99,168046,True,299.9180663333809,3.559066282380911,0,0.5741951589231263,11.392247331476689,0,0,

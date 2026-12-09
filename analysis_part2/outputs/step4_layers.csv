@@ -1,0 +1,7 @@
+scenario,lead_time_days,added_days
+baseline,296.359000051,0.0
+manufacturing +25%,358.609000051,62.25
+transport +25%,308.198750051,11.839749999999981
+both +25%,370.448750051,74.08974999999998
+critical path: manufacturing days,249.0,
+critical path: transport days,47.37,
