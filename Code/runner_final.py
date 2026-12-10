@@ -217,8 +217,8 @@ def analyze_vendor_network() -> None:
 
 
 def main() -> None:
+    analyze_vendor_network()
     analyze_master_state_graph()
-    # analyze_vendor_network()
 
 
 if __name__ == "__main__":
