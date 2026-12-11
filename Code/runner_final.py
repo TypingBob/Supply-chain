@@ -43,7 +43,7 @@ def analyze_master_state_graph() -> None:
     print("=== Master Supply Chain State-Transition Graph ===")
     master_filename = (
         "master_supply_chain_graph_3.json"
-        if Path(__file__).with_name("master_supply_chain_graph_3.json").exists()
+        if Path(__file__).with_name("master_supply_chain_graph_weighted.json").exists()
         else "master_supply_chain_graph.json"
     )
     master_data = load_json_relative(master_filename)
