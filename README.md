@@ -1,5 +1,5 @@
 # General Structure:
-Final code and work are in the folders called Code, analysis, analysis_part2, network_stats, part3_edge_percolation. Data analysis on the structure of the network, in terms of the basic graph statistics, we will be using Tian's code or the network_stats folder. For structural analysis sections, Robby's code was used to analyze Pagerank, Betweenness Centrality, and Max-Flow/Min-Cut.
+Final code and work are in the folders called Code, analysis, analysis_part2, network_stats, part3_edge_percolation. Data analysis on the structure of the network, in terms of the basic graph statistics, we will be using Tian's code or the network_stats folder. For structural analysis sections, Robby's code was used to analyze Pagerank, Betweenness Centrality, and Max-Flow/Min-Cut. Robby's code is in Code folder with files runner_final and graph_ops_final.
 
 Data creation for the supply chain is in the Data folder
 # Supply-chain
