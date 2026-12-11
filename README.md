@@ -2,7 +2,7 @@
 Final code and work are in the folders called Code, analysis, analysis_part2, network_stats, part3_edge_percolation. Data analysis on the structure of the network, in terms of the basic graph statistics, we will be using Tian's code or the network_stats folder. For structural analysis sections, Robby's code was used to analyze Pagerank, Betweenness Centrality, and Max-Flow/Min-Cut. Robby's code is in Code folder with files runner_final and graph_ops_final.
 
 # AI Usage:
-Data construction: used Gemini and Claude to help compile the necessary nodes, edges, and edge weights of manufacturing facilities, components, vendors to help build out a master supply chain graph, with help of Gemini for the weights of the graph.
+Data construction: used Gemini and Claude to help compile the necessary nodes, edges, and edge weights of manufacturing facilities, components, vendors from reputable sources (BOM wiki, company public filings and websites, and thinktank reports) to help build out a master supply chain graph, with help of Gemini for the weights of the graph.
 
 Robby: Used Gemini to help with formulating a graph from the Json to a usable graph for networkx. Used Gemini for result visualization and graph visualization. Was helped by Gemini on how to implement pagerank on unweighted edges when edges are weighted by a lead time.
 
