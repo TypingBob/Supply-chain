@@ -6,7 +6,7 @@ Data construction: used Gemini and Claude to help compile the necessary nodes, e
 
 Robby: Used Gemini to help with formulating a graph from the Json to a usable graph for networkx. Used Gemini for result visualization and graph visualization. Was helped by Gemini on how to implement pagerank on unweighted edges when edges are weighted by a lead time.
 
-Tian: Used Claude (Anthropic) as an assistant on my parts of the project. Used Claude to help find and check data sources for facility locations and suppliers, to help write and debug Python code for the lead-time analysis (Dijkstra shipping times, the BOM recursion, slack, and the disruption scenarios) and for the network statistics, and to proofread the report and slides against our data. I chose the methods, scenarios and assumptions, reviewed and edited the outputs, and checked that the results made sense. I'm responsible for the final content.
+Tian: Used Claude to help find and check data sources for facility locations and suppliers, to help write and debug Python code for the lead-time analysis (Dijkstra shipping times, the BOM recursion, slack, and the disruption scenarios) and for the network statistics, and to proofread the report and slides against our data.
 
 Data creation for the supply chain is in the Data folder
 # Supply-chain
